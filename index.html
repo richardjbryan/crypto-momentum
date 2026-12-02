@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Momentum Dashboard</title>
+<style>
+  :root {
+    --bg: #f3f4f8; --surface: #ffffff; --ink: #0b0b0b; --ink2: #5a5a5a; --line: #e4e5ea;
+    --good: #0a8f1e; --goodSoft: #e3f6e6; --goodText: #006c10;
+    --crit: #d23536; --critSoft: #fde8e8;
+    --warn: #fbb315; --warnSoft: #fff3d6; --serious: #e8743b; --seriousSoft: #fdebe1;
+    --hotBg: #fff3d6; --chip: #eef0f4; --waitSoft: #eef0f4;
+    --head1: #2a1a6e; --head2: #6d28d9; --head3: #db2777;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0f14; --surface: #181a21; --ink: #f2f2f2; --ink2: #a6a8b3; --line: #2c2f3a;
+      --goodSoft: #10301a; --goodText: #53c556; --critSoft: #3a1718; --warnSoft: #3a2c08; --seriousSoft: #3a2114;
+      --hotBg: #3a2c08; --chip: #252833; --waitSoft: #20232c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 16px 16px 48px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 14px; padding: 18px 20px; border-radius: 16px; color: #fff;
+    background: linear-gradient(110deg, var(--head1), var(--head2) 55%, var(--head3)); }
+  h1 { font-size: 22px; margin: 0; font-weight: 700; letter-spacing: -0.01em; }
+  .meta { color: rgba(255,255,255,0.85); font-size: 12.5px; }
+  .meta .err { color: #ffd7d7; font-weight: 600; }
+  .spacer { flex: 1; }
+  button, input, select { font: inherit; color: inherit; }
+  button { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+  button:hover { border-color: var(--ink2); }
+  header button { background: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.4); color: #fff; font-weight: 600; }
+  header button:hover { background: rgba(255,255,255,0.26); border-color: #fff; }
+  .controls button[type=submit] { background: var(--head2); border-color: var(--head2); color: #fff; font-weight: 600; }
+  input[type=text], input[type=number] { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px; }
+  @media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+  .tile { border-radius: 12px; padding: 12px 14px; border: 1px solid var(--line); border-left-width: 6px; background: var(--surface); }
+  .tile .n { font-size: 28px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tile .l { font-size: 13px; color: var(--ink2); font-weight: 600; }
+  .t-buy { border-left-color: var(--warn); background: var(--warnSoft); }
+  .t-run { border-left-color: var(--good); background: var(--goodSoft); }
+  .t-watch { border-left-color: var(--serious); background: var(--seriousSoft); }
+  .t-wait { border-left-color: var(--ink2); background: var(--waitSoft); }
+  .banner { border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; background: var(--surface); border: 1px solid var(--line); }
+  .banner.hot { background: linear-gradient(100deg, #ffb300, #ff7a18); border-color: #ff7a18; color: #1a1000; }
+  .banner .big { font-size: 18px; font-weight: 700; }
+  .banner .sub { color: var(--ink2); font-size: 13px; margin-top: 2px; }
+  .banner.hot .sub { color: #3a2400; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 12px; }
+  .controls label { color: var(--ink2); font-size: 13px; display: inline-flex; align-items: center; gap: 6px; }
+  .controls input[type=number] { width: 64px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; min-width: 940px; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; white-space: nowrap; }
+  th { font-size: 12px; font-weight: 700; color: var(--ink2); text-transform: uppercase; letter-spacing: 0.04em; background: var(--chip); }
+  tr:last-child td { border-bottom: 0; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody td:first-child { border-left: 6px solid transparent; }
+  tr.hot td { background: var(--hotBg); } tr.hot td:first-child { border-left-color: var(--warn); }
+  tr.r-run td:first-child { border-left-color: var(--good); }
+  tr.r-watch td:first-child { border-left-color: var(--serious); }
+  tr.r-wait td:first-child { border-left-color: var(--line); }
+  td.coin { font-weight: 700; }
+  td.wrap { white-space: normal; min-width: 170px; }
+  th, td { padding: 10px 10px; }
+  .cw { display: flex; gap: 10px; align-items: center; }
+  .av { width: 30px; height: 30px; border-radius: 50%; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; flex: none; }
+  .small { font-size: 12px; color: var(--ink2); font-weight: 400; }
+  .tf { display: inline-block; border-radius: 6px; padding: 2px 9px; font-weight: 700; font-size: 13px; color: #fff; }
+  .tf.up { background: var(--good); } .tf.down { background: var(--crit); } .tf.na { background: var(--chip); color: var(--ink2); }
+  .tf .dot { display: none; }
+  .pill { display: inline-block; border-radius: 999px; padding: 4px 12px; font-weight: 700; font-size: 13px; border: 1px solid var(--line); background: var(--chip); }
+  .pill.buy { background: linear-gradient(100deg, #ffb300, #ff7a18); color: #1a1000; border-color: #ff7a18; box-shadow: 0 0 0 3px rgba(255, 122, 24, 0.25); }
+  .pill.run { background: var(--goodSoft); border-color: var(--good); color: var(--goodText); }
+  .pill.watch { background: var(--seriousSoft); border-color: var(--serious); }
+  .pos { color: var(--goodText); font-weight: 600; } .neg { color: var(--crit); font-weight: 600; }
+  .x { border: 0; background: transparent; color: var(--ink2); padding: 2px 8px; font-size: 16px; }
+  .x:hover { color: var(--crit); }
+  details { margin-top: 16px; color: var(--ink2); font-size: 13px; }
+  details p, details li { max-width: 80ch; }
+  .err { color: var(--crit); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Crypto Momentum Dashboard</h1>
+    <span class="meta" id="status">Loading…</span>
+    <span class="spacer"></span>
+    <button id="refresh" type="button">Refresh now</button>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+  <div class="banner" id="banner"><div class="big">Loading prices…</div></div>
+
+  <form class="controls" id="addForm">
+    <input type="text" id="addInput" placeholder="Add a coin, e.g. SOL" size="18" autocomplete="off" aria-label="Coin symbol to add">
+    <button type="submit">Add</button>
+    <label>“Buy now” stays lit for <input type="number" id="fresh" min="0" max="60" step="1"> days after all three line up</label>
+    <button type="button" id="reset">Reset list</button>
+  </form>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Coin</th><th class="num">Price</th><th class="num">Today</th>
+          <th>Day</th><th>Week</th><th>Month</th><th>Signal</th>
+          <th>Past times all three lined up</th><th></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <details>
+    <summary>How the signal works</summary>
+    <ul>
+      <li>Momentum on each timeframe is the same rule as your indicator: a SuperTrend with factor 3.0 and ATR length 10 (Sensitivity 30, Agility 10). Up means price is above the trail.</li>
+      <li>Day uses the last fully closed daily candle. Week and Month include the current, still-forming week and month as of that close, so they can flip back before that week or month ends.</li>
+      <li><b>BUY NOW</b> lights up when Day, Week and Month are all up and that line-up began within the number of days you set. After that it reads "All up, day N" so an older move is not shown as a fresh trigger.</li>
+      <li>Stage (Early / Mid / Late) compares how long the current up-run has lasted with the typical length of that coin's past up-runs on that timeframe.</li>
+      <li>"Past times all three lined up" counts every earlier line-up for that coin and the price change from the day it began to the day it ended, using only what was known on each day.</li>
+      <li>Prices are daily candles fetched by your browser from Coinbase (USD pairs). A coin Coinbase does not list, or has little history for, falls back to Bitstamp or Binance.US; the source is shown under each coin. The page re-checks every 5 minutes while it is open.</li>
+      <li>This is a rule-based signal from past prices. It is not a prediction and not financial advice.</li>
+    </ul>
+  </details>
+</main>
+
+<script id="engine">
+// Momentum engine (same maths as the Pine indicator)
+window.MRA = (function () {
+  function step(s, b, f, n) {
+    const tr = s.k === 0 ? b.h - b.l : Math.max(b.h - b.l, Math.abs(b.h - s.pc), Math.abs(b.l - s.pc));
+    const k = s.k + 1, mid = (b.h + b.l) / 2;
+    if (k < n) return { k, trSum: s.trSum + tr, atr: null, up: null, pc: b.c };
+    if (k === n) { const atr = (s.trSum + tr) / n; return { k, atr, ub: mid + f * atr, lb: mid - f * atr, up: false, pc: b.c }; }
+    const atr = (s.atr * (n - 1) + tr) / n, u = mid + f * atr, w = mid - f * atr;
+    const lb = (w > s.lb || s.pc < s.lb) ? w : s.lb, ub = (u < s.ub || s.pc > s.ub) ? u : s.ub;
+    const up = s.up ? !(b.c < lb) : (b.c > ub);
+    return { k, atr, ub, lb, up, pc: b.c };
+  }
+  function tracker(f, n) {
+    return { f, n, s: { k: 0, trSum: 0, pc: 0 }, idx: -1, flipIdx: null, runStart: null, durs: [] };
+  }
+  function commit(t, b) {
+    const ns = step(t.s, b, t.f, t.n); t.idx++;
+    if (t.s.up !== null && t.s.up !== undefined && ns.up !== t.s.up) {
+      t.flipIdx = t.idx;
+      if (ns.up) t.runStart = t.idx; else if (t.runStart !== null) { t.durs.push(t.idx - t.runStart); t.runStart = null; }
+    }
+    t.s = ns;
+  }
+  function peek(t, b) {
+    const ns = step(t.s, b, t.f, t.n);
+    const flipped = t.s.up !== null && t.s.up !== undefined && ns.up !== t.s.up;
+    const age = ns.up === null ? null : flipped ? 0 : (t.flipIdx === null ? null : t.idx + 1 - t.flipIdx);
+    return { up: ns.up, age };
+  }
+  function median(a) { if (!a.length) return null; const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
+  function stage(up, age, med) { if (!up) return ''; if (med === null || age === null) return ''; return age <= med / 3 ? 'Early' : age <= med ? 'Mid' : 'Late'; }
+  const weekKey = t => Math.floor((t / 86400000 + 3) / 7);
+  const monthKey = t => { const d = new Date(t); return d.getUTCFullYear() * 12 + d.getUTCMonth(); };
+
+  // bars: closed daily candles, oldest first: {t (open ms), o, h, l, c}
+  function analyze(bars, factor, atrLen) {
+    const D = tracker(factor, atrLen), W = tracker(factor, atrLen), M = tracker(factor, atrLen);
+    let wp = null, wk = null, mp = null, mk = null;
+    const all = [], dUpS = [];
+    let last = null;
+    for (let i = 0; i < bars.length; i++) {
+      const b = bars[i];
+      commit(D, b);
+      const k1 = weekKey(b.t), k2 = monthKey(b.t);
+      if (wk !== k1) { if (wp) commit(W, wp); wp = { h: b.h, l: b.l, c: b.c }; wk = k1; } else { wp.h = Math.max(wp.h, b.h); wp.l = Math.min(wp.l, b.l); wp.c = b.c; }
+      if (mk !== k2) { if (mp) commit(M, mp); mp = { h: b.h, l: b.l, c: b.c }; mk = k2; } else { mp.h = Math.max(mp.h, b.h); mp.l = Math.min(mp.l, b.l); mp.c = b.c; }
+      const w = peek(W, wp), m = peek(M, mp);
+      const dUp = D.s.up === undefined ? null : D.s.up;
+      dUpS.push(dUp);
+      all.push(dUp === null || w.up === null || m.up === null ? null : (dUp && w.up && m.up));
+      if (i === bars.length - 1) {
+        const dAge = D.flipIdx === null ? null : D.idx - D.flipIdx;
+        last = {
+          d: { up: dUp, age: dAge, stage: stage(dUp, dAge, median(D.durs)), med: median(D.durs) },
+          w: { up: w.up, age: w.age, stage: stage(w.up, w.age, median(W.durs)), med: median(W.durs) },
+          m: { up: m.up, age: m.age, stage: stage(m.up, m.age, median(M.durs)), med: median(M.durs) }
+        };
+      }
+    }
+    // Past line-ups: from the day all three turn up to the day that ends.
+    const rets = []; let entry = null, since = null;
+    for (let i = 1; i < all.length; i++) {
+      if (all[i] === true && all[i - 1] === false) { entry = bars[i].c; since = i; }
+      else if (all[i] === false && all[i - 1] === true && entry !== null) { rets.push((bars[i].c / entry - 1) * 100); entry = null; since = null; }
+    }
+    const n = all.length, aligned = n > 0 && all[n - 1] === true;
+    const alignedDays = aligned && since !== null ? n - 1 - since : (aligned ? null : null);
+    const dFlips = []; for (let i = 1; i < dUpS.length; i++) if (dUpS[i] !== null && dUpS[i - 1] !== null && dUpS[i] !== dUpS[i - 1]) dFlips.push({ t: bars[i].t, up: dUpS[i] });
+    return {
+      last, aligned, alignedDays, enough: n > 0 && all[n - 1] !== null,
+      openGain: aligned && entry !== null ? (bars[n - 1].c / entry - 1) * 100 : null,
+      hist: { n: rets.length, win: rets.length ? 100 * rets.filter(r => r > 0).length / rets.length : null, avg: rets.length ? rets.reduce((a, b) => a + b, 0) / rets.length : null },
+      dFlips
+    };
+  }
+  return { analyze };
+})();
+</script>
+
+<script>
+// Data + page
+const DEFAULTS = ['BTC', 'ETH', 'SOL', 'XRP', 'BNB', 'DOGE', 'ADA', 'LINK', 'AVAX'];
+const FACTOR = 3.0, ATR_LEN = 10, REFRESH_MS = 5 * 60 * 1000, DAY = 86400000;
+let coins = [], fresh = 3;
+const data = {};   // coin -> { bars: [...all daily incl. today's forming candle], src } or { error }
+
+function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+function load(k, d) { try { const v = JSON.parse(localStorage.getItem(k)); return v === null || v === undefined ? d : v; } catch (e) { return d; } }
+const baseOf = c => c.length > 4 ? c.replace(/(USDT|USDC|USD)$/, '') : c;
+const el = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function getJSON(url, tries = 3) {
+  for (let i = 0; ; i++) {
+    const r = await fetch(url);
+    if (r.status === 429 && i < tries) { await sleep(1200 * (i + 1)); continue; }
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }
+}
+// Price sources, tried in this order. Each returns daily candles, oldest first.
+const ADAPTERS = [
+  { name: 'Coinbase', label: b => b + '-USD',
+    async page(b, endMs) { const q = endMs ? '&start=' + new Date(endMs - 299 * DAY).toISOString() + '&end=' + new Date(endMs).toISOString() : ''; const k = await getJSON('https://api.exchange.coinbase.com/products/' + b + '-USD/candles?granularity=86400' + q); return k.map(x => ({ t: x[0] * 1000, o: x[3], h: x[2], l: x[1], c: x[4], closeT: x[0] * 1000 + DAY - 1 })).reverse(); },
+    maxPages: 22, full: 290 },
+  { name: 'Bitstamp', label: b => b + '/USD',
+    async page(b, endMs) { const j = await getJSON('https://www.bitstamp.net/api/v2/ohlc/' + b.toLowerCase() + 'usd/?step=86400&limit=1000' + (endMs ? '&end=' + Math.floor(endMs / 1000) : '')); return j.data.ohlc.map(x => ({ t: x.timestamp * 1000, o: +x.open, h: +x.high, l: +x.low, c: +x.close, closeT: x.timestamp * 1000 + DAY - 1 })); },
+    maxPages: 8, full: 990 },
+  { name: 'Binance.US', label: b => b + 'USDT',
+    async page(b, endMs) { const k = await getJSON('https://api.binance.us/api/v3/klines?symbol=' + b + 'USDT&interval=1d&limit=1000' + (endMs ? '&endTime=' + endMs : '')); return k.map(x => ({ t: x[0], o: +x[1], h: +x[2], l: +x[3], c: +x[4], closeT: x[6] })); },
+    maxPages: 6, full: 990 }
+];
+async function fetchHistory(a, b) {
+  let out = await a.page(b, null);
+  if (!out.length) throw new Error('empty');
+  for (let p = 1; p < a.maxPages; p++) {
+    const k = await a.page(b, out[0].t - DAY);
+    const older = k.filter(x => x.t < out[0].t);
+    if (!older.length) break;
+    out = older.concat(out);
+    if (k.length < a.full) break;
+  }
+  return out;
+}
+// Use the first source that lists the coin; if it has under ~3 years of history, see whether another has more.
+async function fetchCoin(b) {
+  let best = null;
+  for (const a of ADAPTERS) {
+    try { const bars = await fetchHistory(a, b); if (bars.length && (!best || bars.length > best.bars.length)) best = { bars, src: a }; } catch (e) {}
+    if (best && best.bars.length >= 1100) break;
+  }
+  if (!best) throw new Error('not found');
+  return best;
+}
+async function loadCoin(c, full) {
+  const b = baseOf(c);
+  try {
+    const cur = data[c];
+    if (!full && cur && cur.bars && cur.bars.length) {
+      const k = await cur.src.page(b, null);
+      if (k.length) data[c] = { bars: cur.bars.filter(x => x.t < k[0].t).concat(k), src: cur.src };
+    } else data[c] = await fetchCoin(b);
+  } catch (e) { if (!(data[c] && data[c].bars)) data[c] = { error: 'No price history found for ' + b + ' on Coinbase, Bitstamp or Binance.US' }; }
+}
+
+const hue = c => { let h = 0; for (const ch of c) h = (h * 31 + ch.charCodeAt(0)) % 360; return h; };
+function fmtPrice(p) { return p >= 1000 ? p.toLocaleString('en-US', { maximumFractionDigits: 0 }) : p >= 1 ? p.toLocaleString('en-US', { maximumFractionDigits: 2 }) : p.toPrecision(4); }
+function pct(v, d = 1) { return v === null || v === undefined || isNaN(v) ? 'n/a' : (v > 0 ? '+' : '') + v.toFixed(d) + '%'; }
+function tfCell(x, unit) {
+  if (!x || x.up === null || x.up === undefined) return '<span class="tf na"><span class="dot"></span>n/a</span>';
+  const age = x.age === null ? '' : x.age + ' ' + unit;
+  const sub = [age, x.stage].filter(Boolean).join(' · ');
+  return '<span class="tf ' + (x.up ? 'up' : 'down') + '">' + (x.up ? '▲ Up' : '▼ Down') + '</span>' + (sub ? '<div class="small">' + esc(sub) + '</div>' : '');
+}
+
+function render() {
+  const now = Date.now(), rows = [];
+  for (const c of coins) {
+    const d = data[c];
+    if (!d) { rows.push({ c, rank: -2, html: '<td class="coin">' + esc(c) + '</td><td colspan="7" class="small">Loading…</td>' }); continue; }
+    if (d.error) { rows.push({ c, rank: -1, html: '<td class="coin">' + esc(c) + '</td><td colspan="7" class="err">' + esc(d.error) + '</td>' }); continue; }
+    const closed = d.bars.filter(b => b.closeT < now), lastBar = d.bars[d.bars.length - 1];
+    const a = MRA.analyze(closed, FACTOR, ATR_LEN);
+    const prev = closed.length ? closed[closed.length - 1].c : null;
+    const today = prev ? (lastBar.c / prev - 1) * 100 : null;
+    const ups = a.last ? [a.last.d, a.last.w, a.last.m].filter(x => x.up === true).length : 0;
+    let pill, why, rank, hot = false;
+    if (!a.enough) { pill = '<span class="pill">Not enough history</span>'; why = 'Needs about 11 months of prices'; rank = 0; }
+    else if (a.aligned && a.alignedDays !== null && a.alignedDays <= fresh) { hot = true; rank = 4; pill = '<span class="pill buy">🔥 BUY NOW</span>'; why = 'All three lined up ' + (a.alignedDays === 0 ? 'at the last daily close' : a.alignedDays + ' day' + (a.alignedDays === 1 ? '' : 's') + ' ago'); }
+    else if (a.aligned) { rank = 3; pill = '<span class="pill run">✓ All up, day ' + (a.alignedDays === null ? '?' : a.alignedDays) + '</span>'; why = 'Already running' + (a.openGain !== null ? ', ' + pct(a.openGain) + ' since it lined up' : ''); }
+    else if (ups === 2) { rank = 2; pill = '<span class="pill watch">◐ 2 of 3 up</span>'; const miss = !a.last.d.up ? 'Day' : !a.last.w.up ? 'Week' : 'Month'; why = 'Waiting on ' + miss; }
+    else { rank = 1; pill = '<span class="pill">– Wait</span>'; why = ups + ' of 3 up'; }
+    const h = a.hist;
+    const hist = h.n ? h.n + ' times · ' + Math.round(h.win) + '% ended higher · avg ' + pct(h.avg) : 'None yet';
+    rows.push({ c, rank, hot, cls: ['', 'r-wait', 'r-watch', 'r-run', 'hot'][rank], html:
+      '<td class="coin"><div class="cw"><span class="av" style="background:hsl(' + hue(c) + ' 65% 42%)">' + esc(baseOf(c).slice(0, 1)) + '</span><span>' + esc(baseOf(c)) + '<div class="small">' + esc(d.src.name + ' ' + d.src.label(baseOf(c))) + '</div></span></div></td>' +
+      '<td class="num">' + fmtPrice(lastBar.c) + '</td>' +
+      '<td class="num ' + (today > 0 ? 'pos' : today < 0 ? 'neg' : '') + '">' + pct(today, 2) + '</td>' +
+      '<td>' + tfCell(a.last && a.last.d, 'd') + '</td><td>' + tfCell(a.last && a.last.w, 'wk') + '</td><td>' + tfCell(a.last && a.last.m, 'mo') + '</td>' +
+      '<td>' + pill + '<div class="small">' + esc(why) + '</div></td>' +
+      '<td class="small wrap">' + esc(hist) + '</td>' });
+  }
+  rows.sort((x, y) => y.rank - x.rank || coins.indexOf(x.c) - coins.indexOf(y.c));
+  el('rows').innerHTML = rows.map(r => '<tr class="' + (r.cls || '') + '">' + r.html + '<td><button class="x" type="button" data-rm="' + esc(r.c) + '" title="Remove ' + esc(r.c) + '" aria-label="Remove ' + esc(r.c) + '">×</button></td></tr>').join('') ||
+    '<tr><td colspan="9" class="small">No coins yet. Add one above.</td></tr>';
+  const hotList = rows.filter(r => r.hot).map(r => r.c), running = rows.filter(r => r.rank === 3).map(r => r.c);
+  const cnt = k => rows.filter(r => r.rank === k).length;
+  el('tiles').innerHTML =
+    '<div class="tile t-buy"><div class="n">' + cnt(4) + '</div><div class="l">🔥 Buy now</div></div>' +
+    '<div class="tile t-run"><div class="n">' + cnt(3) + '</div><div class="l">✓ All up, already running</div></div>' +
+    '<div class="tile t-watch"><div class="n">' + cnt(2) + '</div><div class="l">◐ 2 of 3 up</div></div>' +
+    '<div class="tile t-wait"><div class="n">' + cnt(1) + '</div><div class="l">– Wait</div></div>';
+  const b = el('banner');
+  b.className = 'banner' + (hotList.length ? ' hot' : '');
+  b.innerHTML = hotList.length
+    ? '<div class="big">🔥 BUY NOW: ' + esc(hotList.join(', ')) + '</div><div class="sub">Day, Week and Month momentum all turned up within the last ' + fresh + ' day' + (fresh === 1 ? '' : 's') + '.</div>'
+    : '<div class="big">No fresh buy trigger right now</div><div class="sub">' + (running.length ? 'Already all up (older line-ups): ' + esc(running.join(', ')) + '.' : 'No coin on your list has Day, Week and Month all up.') + '</div>';
+  document.title = (hotList.length ? '🔥 BUY NOW: ' + hotList.join(', ') + ' · ' : '') + 'Crypto Momentum Dashboard';
+}
+
+let busy = false;
+async function refresh(full) {
+  if (busy) return; busy = true;
+  el('status').textContent = 'Updating…';
+  await Promise.all(coins.map(c => loadCoin(c, full || !data[c] || !data[c].bars).then(render)));
+  const ok = coins.filter(c => data[c] && data[c].bars).length;
+  if (coins.length && !ok) {
+    el('status').innerHTML = '<span class="err">Could not load prices</span>';
+    el('banner').className = 'banner';
+    el('banner').innerHTML = '<div class="big">Could not load prices</div><div class="sub">This page has to be opened as a downloaded file in Chrome, Edge or Safari with an internet connection. It cannot load prices inside a chat preview. Press Refresh now to try again.</div>';
+  } else el('status').textContent = 'Updated ' + new Date().toLocaleTimeString() + ' · live prices in USD · re-checks every 5 min';
+  busy = false;
+}
+
+coins = load('mra_coins', DEFAULTS.slice());
+fresh = load('mra_fresh', 3);
+el('fresh').value = fresh;
+el('fresh').addEventListener('change', e => { const v = Math.max(0, Math.min(60, parseInt(e.target.value, 10) || 0)); fresh = v; e.target.value = v; store('mra_fresh', v); render(); });
+el('addForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const c = baseOf(el('addInput').value.toUpperCase().replace(/[^A-Z0-9]/g, ''));
+  if (c && !coins.includes(c)) { coins.push(c); store('mra_coins', coins); render(); loadCoin(c, true).then(render); }
+  el('addInput').value = '';
+});
+el('rows').addEventListener('click', e => { const c = e.target.getAttribute && e.target.getAttribute('data-rm'); if (c) { coins = coins.filter(x => x !== c); delete data[c]; store('mra_coins', coins); render(); } });
+el('reset').addEventListener('click', () => { coins = DEFAULTS.slice(); store('mra_coins', coins); render(); refresh(false); });
+el('refresh').addEventListener('click', () => refresh(false));
+render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS);
+</script>
+</body>
+</html>
