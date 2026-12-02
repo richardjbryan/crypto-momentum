@@ -136,6 +136,9 @@ const pct = v => v === null || v === undefined ? 'n/a' : (v > 0 ? '+' : '') + v.
 const rows = [], changes = [], state = { updated: new Date(now).toISOString(), coins: {} }, hot = [], newHot = [];
 let asOf = '';
 
+const preview = [];
+const kindOf = a => !a.enough ? 'Not enough history' : a.aligned && a.alignedDays !== null && a.alignedDays <= FRESH ? 'BUY NOW' : a.aligned ? 'All up' : [a.last.d, a.last.w, a.last.m].filter(x => x.up === true).length === 2 ? '2 of 3 up' : 'Wait';
+
 for (const c of coins) {
   let r;
   try { r = await fetchCoin(c); } catch (e) { rows.push('| ' + c + ' | no price data found | | | | |'); if (prev.coins[c]) state.coins[c] = prev.coins[c]; continue; }
@@ -152,6 +155,11 @@ for (const c of coins) {
   const kind = signal.startsWith('All up') ? 'All up' : signal;
   const cur = { d: dir(L.d.up), w: dir(L.w.up), m: dir(L.m.up), signal: kind };
   state.coins[c] = cur;
+  if (r.bars.length > closed.length) {
+    const la = MRA.analyze(r.bars, FACTOR, ATR_LEN), LL = la.last, lk = kindOf(la);
+    for (const [k, name] of [['d', 'Day'], ['w', 'Week'], ['m', 'Month']]) if (dir(LL[k].up) !== cur[k]) preview.push(c + ': ' + name + ' would turn ' + dir(LL[k].up).toUpperCase());
+    if (lk !== cur.signal) preview.push(c + ': signal would be ' + lk);
+  }
   const p = prev.coins[c];
   if (p) {
     for (const [k, name] of [['d', 'Day'], ['w', 'Week'], ['m', 'Month']]) if (p[k] !== cur[k]) changes.push(c + ': ' + name + ' momentum turned ' + cur[k].toUpperCase() + ' (was ' + p[k] + ')');
@@ -168,6 +176,7 @@ const first = !fs.existsSync('state.json');
 const head = hot.length ? '🔥 BUY NOW: ' + hot.join(', ') : 'No fresh buy trigger';
 let body = '## ' + head + '\n\nAs of the daily close on ' + asOf + ' (UTC).\n\n';
 body += '### What changed since the last check\n\n' + (first ? '_First run, nothing to compare yet._' : changes.length ? changes.map(x => '- ' + x).join('\n') : '_No change._') + '\n\n';
+body += '### Live preview (if today closed at the current price)\n\n' + (preview.length ? preview.map(x => '- ' + x).join('\n') : '_Same as the last close._') + '\n\n';
 body += '| Coin | Close | Day | Week | Month | Signal | Past times all three lined up |\n|---|---|---|---|---|---|---|\n' + rows.join('\n') + '\n\n';
 body += 'BUY NOW means Day, Week and Month momentum are all up and that line-up began within the last ' + FRESH + ' days. It is a rule based on past prices, not a prediction or financial advice.\n';
 if (OWNER) body += '\ncc @' + OWNER + '\n';
