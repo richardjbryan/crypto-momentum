@@ -1,0 +1,10 @@
+# One coin per line. Edit this list to change which coins the daily email covers.
+BTC
+ETH
+SOL
+XRP
+BNB
+DOGE
+ADA
+LINK
+AVAX
