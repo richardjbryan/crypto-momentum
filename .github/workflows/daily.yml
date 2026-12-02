@@ -1,0 +1,49 @@
+name: Daily crypto momentum check
+
+on:
+  schedule:
+    - cron: '20 0 * * *'   # every day at 00:20 UTC, just after the daily candle closes
+  workflow_dispatch:        # lets you press "Run workflow" to test it
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run the check
+        id: check
+        run: node check.mjs
+        env:
+          FRESH_DAYS: '3'       # how many days "BUY NOW" stays lit after all three line up
+          EMAIL_MODE: 'daily'   # 'daily' = email every day, 'changes' = only when something changed
+      - name: Save state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "Update momentum state"
+          git push
+      - name: Post the status (GitHub emails it to you)
+        if: steps.check.outputs.notify == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          THREAD: ${{ steps.check.outputs.thread }}
+          NEWHOT: ${{ steps.check.outputs.newhot }}
+        run: |
+          gh label create daily-status --color 6d28d9 --force
+          num=$(gh issue list --state open --label daily-status --limit 50 --json number,title --jq ".[] | select(.title == \"$THREAD\") | .number" | head -n 1)
+          if [ -z "$num" ]; then
+            gh issue create --title "$THREAD" --body-file report.md --label daily-status
+          else
+            gh issue comment "$num" --body-file report.md
+          fi
+          if [ -n "$NEWHOT" ]; then
+            gh issue create --title "$NEWHOT" --body-file report.md --label daily-status
+          fi
