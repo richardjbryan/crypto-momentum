@@ -83,6 +83,18 @@
   details { margin-top: 16px; color: var(--ink2); font-size: 13px; }
   details p, details li { max-width: 80ch; }
   .err { color: var(--crit); }
+  .calc { margin-top: 16px; padding: 16px; overflow: visible; }
+  .calc h2 { font-size: 17px; margin: 0 0 10px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
+  .seg button { border: 0; border-radius: 0; background: var(--surface); font-weight: 600; padding: 7px 16px; }
+  .seg button.on { background: var(--head2); color: #fff; }
+  .cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px 14px; margin-bottom: 14px; }
+  .cgrid label { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; color: var(--ink2); font-weight: 600; }
+  .cgrid input, .cgrid select { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; width: 100%; }
+  .calc.spot .lev { display: none; }
+  .cout { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+  .cout .tile .n { font-size: 20px; }
+  .cwarn { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--critSoft); border: 1px solid var(--crit); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -116,6 +128,25 @@
       <tbody id="rows"></tbody>
     </table>
   </div>
+
+  <section class="card calc spot" id="calc">
+    <h2>Trade calculator</h2>
+    <div class="seg"><button type="button" data-mode="spot" class="on">Spot</button><button type="button" data-mode="lev">Leveraged</button></div>
+    <div class="cgrid">
+      <label>Coin <select id="cCoin"></select></label>
+      <label>Entry price ($) <input type="number" id="cEntry" step="any" min="0"></label>
+      <label><span id="cAmtL">Amount to invest ($)</span> <input type="number" id="cAmt" value="1000" step="any" min="0"></label>
+      <label class="lev">Leverage (x) <input type="number" id="cLev" value="5" min="1" max="125" step="1"></label>
+      <label class="lev">Direction <select id="cDir"><option value="long">Long (gains if price rises)</option><option value="short">Short (gains if price falls)</option></select></label>
+      <label>Target price ($) <input type="number" id="cTarget" step="any" min="0"></label>
+      <label>Stop price ($) <input type="number" id="cStop" step="any" min="0"></label>
+      <label>Fee per side (%) <input type="number" id="cFee" value="0.6" step="any" min="0"></label>
+      <label class="lev">Maintenance margin (%) <input type="number" id="cMM" value="0.5" step="any" min="0"></label>
+    </div>
+    <div class="cout" id="cOut"></div>
+    <div id="cWarn"></div>
+    <p class="small">Estimates only. Set the fee and maintenance margin to your exchange's actual rates. Leveraged results leave out funding or borrowing costs, and the liquidation price is a simple isolated-margin estimate; your exchange's own figure is the one that counts.</p>
+  </section>
 
   <details>
     <summary>How the signal works</summary>
@@ -331,7 +362,52 @@ function render() {
     ? '<div class="big">🔥 BUY NOW: ' + esc(hotList.join(', ')) + '</div><div class="sub">Day, Week and Month momentum all turned up within the last ' + fresh + ' day' + (fresh === 1 ? '' : 's') + '.</div>'
     : '<div class="big">No fresh buy trigger right now</div><div class="sub">' + (running.length ? 'Already all up (older line-ups): ' + esc(running.join(', ')) + '.' : 'No coin on your list has Day, Week and Month all up.') + '</div>';
   document.title = (hotList.length ? '🔥 BUY NOW: ' + hotList.join(', ') + ' · ' : '') + 'Crypto Momentum Dashboard';
+  calcSync();
 }
+
+// Trade calculator
+let cMode = 'spot', cList = '', cTouched = false;
+const cv = id => parseFloat(el(id).value);
+const money = v => (v < 0 ? '-$' : '$') + Math.abs(v).toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+const cTile = (label, big, sub, cls) => '<div class="tile ' + (cls || '') + '"><div class="n">' + big + '</div><div class="l">' + label + '</div>' + (sub ? '<div class="small">' + sub + '</div>' : '') + '</div>';
+function calcDefaults(force) {
+  const c = el('cCoin').value, d = data[c];
+  if (!d || !d.bars) return;
+  const p = d.bars[d.bars.length - 1].c, short = cMode === 'lev' && el('cDir').value === 'short';
+  const r = v => +v.toPrecision(5);
+  if (force || !el('cEntry').value) { el('cEntry').value = r(p); el('cTarget').value = r(p * (short ? 0.9 : 1.1)); el('cStop').value = r(p * (short ? 1.05 : 0.95)); }
+}
+function calcSync() {
+  const have = coins.filter(c => data[c] && data[c].bars), key = have.join(',');
+  if (key !== cList) { const cur = el('cCoin').value; el('cCoin').innerHTML = have.map(c => '<option>' + esc(c) + '</option>').join(''); if (cTouched && have.includes(cur)) el('cCoin').value = cur; cList = key; if (!cTouched) calcDefaults(true); }
+  calcDefaults(false); calc();
+}
+function calc() {
+  const E = cv('cEntry'), A = cv('cAmt'), T = cv('cTarget'), S = cv('cStop'), f = (cv('cFee') || 0) / 100, lev = cMode === 'lev';
+  const L = lev ? Math.max(1, cv('cLev') || 1) : 1, short = lev && el('cDir').value === 'short', mm = (cv('cMM') || 0) / 100, coin = el('cCoin').value || 'coin';
+  el('cWarn').innerHTML = '';
+  if (!(E > 0) || !(A > 0)) { el('cOut').innerHTML = '<div class="small">Enter an entry price and an amount.</div>'; return; }
+  const notional = lev ? A * L : A / (1 + f), qty = notional / E, sgn = short ? -1 : 1;
+  const liq = lev ? (short ? E * (1 + 1 / L - mm) : E * (1 - 1 / L + mm)) : 0;
+  const gone = P => lev && liq > 0 && (short ? P >= liq : P <= liq);
+  const pnl = P => gone(P) ? -A : lev ? Math.max(-A, sgn * qty * (P - E) - notional * f - qty * P * f) : qty * P * (1 - f) - A;
+  const be = short ? E * (1 - f) / (1 + f) : E * (1 + f) / (1 - f);
+  const res = P => { const v = pnl(P); return [money(v), (gone(P) ? 'Liquidated first · ' : '') + pct(v / A * 100) + ' on your ' + money(A) + ' · price move ' + pct((P / E - 1) * 100), v >= 0 ? 't-run' : 't-watch']; };
+  let h = cTile('Position size', qty.toPrecision(5) + ' ' + esc(coin), money(notional) + (lev ? ' controlled with ' + money(A) + ' margin' : ' after the buy fee'));
+  if (T > 0) { const [a, b, c] = res(T); h += cTile('If the target is hit', a, b, c); }
+  if (S > 0) { const [a, b, c] = res(S); h += cTile('If the stop is hit', a, b, c); }
+  if (T > 0 && S > 0 && pnl(T) > 0 && pnl(S) < 0) h += cTile('Reward to risk', (pnl(T) / -pnl(S)).toFixed(2) + ' : 1', 'Gain at target for each $1 lost at the stop');
+  h += cTile('Break-even price', '$' + fmtPrice(be), 'Covers fees both ways (' + money(notional * f + qty * be * f) + ')');
+  let warn = '';
+  if (lev) {
+    h += cTile('Estimated liquidation price', liq > 0 ? '$' + fmtPrice(liq) : 'none', liq > 0 ? 'A ' + pct((liq / E - 1) * 100) + ' move loses the whole ' + money(A) + ' margin' : '', 't-buy');
+    if (S > 0 && liq > 0 && (short ? S >= liq : S <= liq)) warn = 'Your stop is beyond the estimated liquidation price, so the position would be liquidated before the stop is reached.';
+  }
+  el('cOut').innerHTML = h;
+  if (warn) el('cWarn').innerHTML = '<div class="cwarn">' + warn + '</div>';
+}
+document.querySelector('.seg').addEventListener('click', e => { const m = e.target.getAttribute('data-mode'); if (!m) return; cMode = m; el('calc').classList.toggle('spot', m === 'spot'); for (const b of document.querySelectorAll('.seg button')) b.classList.toggle('on', b === e.target); el('cAmtL').textContent = m === 'lev' ? 'Margin you put up ($)' : 'Amount to invest ($)'; calcDefaults(true); calc(); });
+el('calc').addEventListener('input', e => { cTouched = true; if (e.target.id === 'cCoin' || e.target.id === 'cDir') calcDefaults(true); calc(); });
 
 let busy = false;
 async function refresh(full) {
