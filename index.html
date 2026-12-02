@@ -80,6 +80,11 @@
   .pos { color: var(--goodText); font-weight: 600; } .neg { color: var(--crit); font-weight: 600; }
   .x { border: 0; background: transparent; color: var(--ink2); padding: 2px 8px; font-size: 16px; }
   .x:hover { color: var(--crit); }
+  .x.mv { padding: 2px 4px; }
+  .x.mv:hover { color: var(--head2); }
+  th, td { padding: 10px 7px; }
+  td.wrap { min-width: 150px; }
+  tbody td:last-child .x { padding: 2px 4px; }
   details { margin-top: 16px; color: var(--ink2); font-size: 13px; }
   details p, details li { max-width: 80ch; }
   .err { color: var(--crit); }
@@ -114,6 +119,7 @@
     <button type="submit">Add</button>
     <label>“Buy now” stays lit for <input type="number" id="fresh" min="0" max="60" step="1"> days after all three line up</label>
     <button type="button" id="reset">Reset list</button>
+    <label><input type="checkbox" id="bySig"> Strongest signals first</label>
   </form>
 
   <div class="card">
@@ -346,8 +352,8 @@ function render() {
       '<td>' + pill + '<div class="small">' + esc(why) + '</div></td>' +
       '<td class="small wrap">' + esc(hist) + '</td>' });
   }
-  rows.sort((x, y) => y.rank - x.rank || coins.indexOf(x.c) - coins.indexOf(y.c));
-  el('rows').innerHTML = rows.map(r => '<tr class="' + (r.cls || '') + '">' + r.html + '<td><button class="x" type="button" data-rm="' + esc(r.c) + '" title="Remove ' + esc(r.c) + '" aria-label="Remove ' + esc(r.c) + '">×</button></td></tr>').join('') ||
+  if (bySignal) rows.sort((x, y) => y.rank - x.rank || coins.indexOf(x.c) - coins.indexOf(y.c));
+  el('rows').innerHTML = rows.map(r => '<tr class="' + (r.cls || '') + '">' + r.html + '<td><button class="x mv" type="button" data-up="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' up" aria-label="Move ' + esc(r.c) + ' up">↑</button><button class="x mv" type="button" data-down="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' down" aria-label="Move ' + esc(r.c) + ' down">↓</button><button class="x" type="button" data-rm="' + esc(r.c) + '" title="Remove ' + esc(r.c) + '" aria-label="Remove ' + esc(r.c) + '">×</button></td></tr>').join('') ||
     '<tr><td colspan="9" class="small">No coins yet. Add one above.</td></tr>';
   const hotList = rows.filter(r => r.hot).map(r => r.c), running = rows.filter(r => r.rank === 3).map(r => r.c);
   const cnt = k => rows.filter(r => r.rank === k).length;
@@ -423,6 +429,7 @@ async function refresh(full) {
   busy = false;
 }
 
+let bySignal = load('mra_bysig', false);
 coins = load('mra_coins', DEFAULTS.slice());
 fresh = load('mra_fresh', 3);
 el('fresh').value = fresh;
@@ -434,6 +441,9 @@ el('addForm').addEventListener('submit', e => {
   el('addInput').value = '';
 });
 el('rows').addEventListener('click', e => { const c = e.target.getAttribute && e.target.getAttribute('data-rm'); if (c) { coins = coins.filter(x => x !== c); delete data[c]; store('mra_coins', coins); render(); } });
+el('rows').addEventListener('click', e => { const t = e.target, up = t.getAttribute && t.getAttribute('data-up'), dn = t.getAttribute && t.getAttribute('data-down'), c = up || dn; if (!c) return; const i = coins.indexOf(c), j = i + (up ? -1 : 1); if (i < 0 || j < 0 || j >= coins.length) return; coins.splice(j, 0, coins.splice(i, 1)[0]); store('mra_coins', coins); render(); });
+el('bySig').checked = bySignal;
+el('bySig').addEventListener('change', e => { bySignal = e.target.checked; store('mra_bysig', bySignal); render(); });
 el('reset').addEventListener('click', () => { coins = DEFAULTS.slice(); store('mra_coins', coins); render(); refresh(false); });
 el('refresh').addEventListener('click', () => refresh(false));
 render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS);
