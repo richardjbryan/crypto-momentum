@@ -2,7 +2,8 @@ name: Daily crypto momentum check
 
 on:
   schedule:
-    - cron: '20 0 * * *'   # every day at 00:20 UTC, just after the daily candle closes
+    - cron: '3 14 * * *'   # about 9 am Eastern (10 am during daylight saving time)
+    - cron: '3 2 * * *'    # about 9 pm Eastern (10 pm during daylight saving time)
   workflow_dispatch:        # lets you press "Run workflow" to test it
 
 permissions:
