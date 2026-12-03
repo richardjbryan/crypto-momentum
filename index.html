@@ -236,6 +236,10 @@
   .ib .in { color: var(--goodText); } .ib .out { color: var(--crit); }
   .ib svg { width: 100%; max-width: 640px; height: 110px; display: block; margin: 4px 0 2px; }
   .ib h3 { font-size: 14px; margin: 14px 0 2px; }
+  .sy svg.sl { height: 170px; max-width: 760px; margin: 6px 0 2px; } .sy svg.sl text { font-size: 11px; fill: var(--ink2); }
+  .optbox { display: none; } .calc.opt .optbox { display: block; }
+  .calc.opt > .cgrid, .calc.opt > #cOut, .calc.opt > #cWarn, .calc.opt > p.small { display: none; }
+  .optbox .pfw { margin-top: 12px; } .optbox .pfw table { min-width: 460px; }
 </style>
 </head>
 <body>
@@ -257,6 +261,7 @@
     <button type="button" data-tab="pf">💼 My trades and balances</button>
     <button type="button" data-tab="halv">⏳ Halving clock</button>
     <button type="button" data-tab="ibit">🏦 BlackRock ETF</button>
+    <button type="button" data-tab="saylor">🟠 Saylor / MSTR</button>
   </nav>
   <section class="card calc eco panel" id="eco">
     <h2>Economy watch</h2>
@@ -269,7 +274,7 @@
 
   <section class="card calc spot panel" id="calc">
     <h2>Trade calculator</h2>
-    <div class="seg"><button type="button" data-mode="spot" class="on">Spot</button><button type="button" data-mode="lev">Leveraged</button></div>
+    <div class="seg"><button type="button" data-mode="spot" class="on">Spot</button><button type="button" data-mode="lev">Leveraged</button><button type="button" data-mode="opt">Options</button></div>
     <div class="cgrid">
       <label>Coin <select id="cCoin"></select></label>
       <label>Entry price ($) <input type="number" id="cEntry" step="any" min="0"></label>
@@ -284,6 +289,23 @@
     <div class="cout" id="cOut"></div>
     <div id="cWarn"></div>
     <p class="small">Estimates only. Set the fee and maintenance margin to your exchange's actual rates. Leveraged results leave out funding or borrowing costs, and the liquidation price is a simple isolated-margin estimate; your exchange's own figure is the one that counts.</p>
+    <div class="optbox">
+      <div class="cgrid">
+        <label>Type <select id="oType"><option value="call">Call (gains if the price rises)</option><option value="put">Put (gains if the price falls)</option></select></label>
+        <label>Side <select id="oSide"><option value="buy">Buy (you pay the premium)</option><option value="sell">Sell (you collect the premium)</option></select></label>
+        <label>Stock or coin price now ($) <input type="number" id="oU" step="any" min="0"></label>
+        <label>Strike price ($) <input type="number" id="oK" step="any" min="0"></label>
+        <label>Premium, per share ($) <input type="number" id="oP" step="any" min="0" placeholder="the quoted option price"></label>
+        <label>Contracts <input type="number" id="oN" value="1" step="1" min="1"></label>
+        <label>Shares per contract <input type="number" id="oM" value="100" step="any" min="0"></label>
+        <label>Fee per contract ($) <input type="number" id="oFee" value="0.65" step="any" min="0"></label>
+        <label>Price at expiration to test ($) <input type="number" id="oX" step="any" min="0"></label>
+      </div>
+      <div class="cout" id="oOut"></div>
+      <div id="oWarn"></div>
+      <div class="pfw" id="oTable"></div>
+      <p class="small">These are results at expiration only. Before expiration an option's price also depends on the time left and on how jumpy the market is, so it can lose value even when the stock moves your way. US stock options (MSTR, IBIT) cover 100 shares per contract; for crypto options quoted per coin, set "Shares per contract" to 1. The stock price is filled in with MSTR when the page has it; type over it for anything else. Estimates only, not advice.</p>
+    </div>
   </section>
 
   <section class="card calc k-buy panel" id="pf">
@@ -329,6 +351,16 @@
     <p class="small" style="margin-bottom:0"><b>How it works.</b> IBIT is a fund that holds real bitcoin. When investors buy more of the fund than sellers offer, new fund shares are created and BlackRock adds bitcoin to back them: that is an inflow. When shares are handed back, bitcoin leaves the fund: an outflow. BlackRock publishes the fund's bitcoin and share count once per trading day, usually in the evening US time, and this page records it. The flow for a day is the change in share count times the bitcoin behind each share, valued at that day's price. The bitcoin balance also slips by a few coins a day because the fund's fee is paid out of it; that is not counted as an outflow. No figures on weekends or market holidays. BlackRock only publishes the latest day, so the history here starts on the first day this page recorded. Inflows show demand from fund investors; they do not predict the price.</p>
   </section>
 
+  <section class="card calc panel ib sy" id="saylor">
+    <h2>Saylor's company: Strategy (MSTR)</h2>
+    <div class="small">The bitcoin held by Strategy, the company Michael Saylor runs (it used to be called MicroStrategy), and its stock price</div>
+    <div id="saylorBody"><p class="small">Loading…</p></div>
+    <details class="hvd"><summary>Every purchase and sale</summary>
+    <div class="pfw"><table><thead><tr><th>Date announced</th><th class="num">BTC bought or sold</th><th class="num">Price per BTC</th><th class="num">Amount</th><th class="num">Total held after</th></tr></thead><tbody id="saylorRows"></tbody></table></div>
+    </details>
+    <p class="small" style="margin-bottom:0"><b>How it works.</b> Strategy is a company whose shares trade under the ticker MSTR, not a fund. It raises money by selling new shares and by borrowing, and uses it to buy bitcoin. It usually announces the past week's buying on Monday morning US time, so this list changes about once a week, not every day. The bitcoin total, the bitcoin price and the stock price are read live from the company's own site when you open this page; the purchase list is the company's published ledger. "Paper gain or loss" compares what the bitcoin is worth now with everything the company paid for it; nothing is gained or lost for real until it sells. mNAV compares what the stock market says the whole company is worth with the value of its bitcoin: above 1 means the stock costs more than the bitcoin behind it, below 1 means less. The stock usually moves more sharply than bitcoin, up and down. A company buying bitcoin does not predict the price.</p>
+  </section>
+
   <div class="sech">
     <h2>Your coins</h2>
   <form class="controls" id="addForm">
@@ -354,6 +386,8 @@
       <li>Support and resistance are price levels where the coin turned around before. The page finds daily swing highs and lows and groups ones that sit close together. The regular levels come from the last 250 days; the major levels come from bigger turning points over about the last four years. Levels below the price are listed as support and levels above as resistance, with the distance from the current price.</li>
       <li>Bitfinex whales shows the total leveraged long and short positions that the Bitfinex exchange publishes for a coin, collected every 6 hours. The reading is Longs rising when longs grew more than 2% in 7 days, Longs falling when they shrank more than 2%, and Little change otherwise. Bitfinex publishes this for only some coins. It does not change the BUY NOW signal.</li>
       <li>BlackRock ETF shows the bitcoin held by BlackRock’s iShares Bitcoin Trust (IBIT) and the daily inflow or outflow, recorded from the holdings BlackRock publishes each trading day. History starts on the first day the page recorded.</li>
+      <li>Saylor / MSTR shows the bitcoin held by Strategy (Michael Saylor’s company), what it paid, every purchase and sale it has announced, and the MSTR share price. The totals and prices are read live from the company’s site; the purchase list is its published ledger.</li>
+      <li>The Options tab of the calculator works out cost, break-even, and profit or loss at expiration for buying or selling a call or a put.</li>
       <li>This is a rule-based signal from past prices. It is not a prediction and not financial advice.</li>
     </ul>
   </details>
@@ -666,6 +700,7 @@ const GLOSS = [
 function scAnswer(raw) {
   const q = raw.toLowerCase(), b = scCoin(raw), noAdvice = ' I can show you what the rules on this page say, but I can not tell you whether to buy or sell. That decision is yours.';
   if (/halving|halvening/.test(q)) return halvText();
+  if (/saylor|mstr|microstrategy|micro strategy/.test(q)) return saylorText();
   if (/blackrock|black rock|ibit|\betfs?\b|inflow|outflow/.test(q)) return ibitText();
   if (b) {
     const f = INFO[b];
@@ -812,6 +847,79 @@ function ibitText() {
   return 'BlackRock’s Bitcoin fund (IBIT) held <b>' + iBtc(L.btc) + ' BTC</b>, worth ' + iBig(L.mv) + ', as of ' + iDay(L.date) + '. ' + (L.fb === null ? 'Flows will show once a second day is recorded.' : f('Latest day', L.fb, L.fu) + (I.n7 ? '. ' + f('Last 7 days', I.n7.b, I.n7.u) : '') + (I.n30 ? '. ' + f('Last 30 days', I.n30.b, I.n30.u) : '') + '.') + ' An inflow means investors put new money into the fund and it added bitcoin. It shows demand; it does not predict the price. The BlackRock ETF tab at the top has the details.';
 }
 
+let saylor = null, sLive = null;
+const sNum = v => parseFloat(String(v).replace(/,/g, ''));
+async function loadSaylor() {
+  try { const r = await fetch('saylor.json?t=' + Date.now()); if (!r.ok) throw 0; saylor = await r.json(); } catch (e) { if (!saylor) saylor = { error: true }; }
+  saylorRender();
+  try {
+    const k = (await (await fetch('https://api.strategy.com/btc/bitcoinKpis')).json()).results || {};
+    let m = {}; try { const j = await (await fetch('https://api.strategy.com/btc/mstrKpiData')).json(); m = (Array.isArray(j) ? j[0] : Array.isArray(j.results) ? j.results[0] : Array.isArray(j.data) ? j.data[0] : j.results || j) || {}; } catch (e) {}
+    const L = { total: sNum(k.btcHoldings), px: sNum(k.latestPrice), mnav: sNum(k.mNav), stock: sNum(m.price), chg: sNum(m.priceVarPerc), at: m.timeStamp ? String(m.timeStamp) : '' };
+    if (L.total > 100000 || L.stock > 0) sLive = L;
+  } catch (e) {}
+  saylorRender();
+  if (sLive && sLive.stock > 0 && !el('oU').value) { el('oU').value = sLive.stock; if (!el('oK').value) el('oK').value = Math.max(1, Math.round(sLive.stock / 5) * 5); optCalc(); }
+}
+function saylorInfo() {
+  const R = saylor && saylor.rows; if (!R || !R.length) return null;
+  const last = R[R.length - 1], total = sLive && sLive.total > 100000 ? sLive.total : last.total;
+  let ref = null; for (let i = R.length - 1; i >= 0 && !ref; i--) if (R[i].avg) ref = R[i];
+  const avg = ref ? ref.avg : null, cost = total === last.total && last.cost ? last.cost : avg ? avg * total : null;
+  const px = sLive && sLive.px > 0 ? sLive.px : ibit && ibit.days && ibit.days.length ? ibit.days[ibit.days.length - 1].mv / ibit.days[ibit.days.length - 1].btc : null;
+  const worth = px ? total * px : null, now = Date.now();
+  const net = f => { const xs = R.filter(f); return { b: xs.reduce((a, x) => a + x.btc, 0), u: xs.reduce((a, x) => a + (x.usd === null ? 0 : (x.btc < 0 ? -1 : 1) * x.usd), 0), n: xs.length }; };
+  const since = d => net(x => now - Date.parse(x.date) < d * 86400000), yr = String(new Date().getFullYear());
+  return { R, last, total, extra: total - last.total, avg, cost, px, worth, pl: worth !== null && cost ? worth - cost : null, n30: since(30), n90: since(90), ny: net(x => x.date.slice(0, 4) === yr), yr };
+}
+const sT = (lab, big, sub, cls) => '<div class="it' + (cls ? ' ' + cls : '') + '"><span>' + lab + '</span><b>' + big + '</b><em>' + sub + '</em></div>';
+const sSign = (v, txt) => '<i style="font-style:normal" class="' + (v > 0 ? 'in' : v < 0 ? 'out' : '') + '">' + (v > 0 ? '+' : v < 0 ? '−' : '') + txt + '</i>';
+function saylorLine(R) {
+  const W = 760, H = 170, x0 = 6, x1 = W - 96, y0 = 12, y1 = H - 24, t0 = Date.parse(R[0].date), t1 = Math.max(Date.now(), Date.parse(R[R.length - 1].date)), mx = Math.max(...R.map(r => r.total));
+  const X = t => x0 + (t - t0) / (t1 - t0) * (x1 - x0), Y = v => y1 - v / mx * (y1 - y0);
+  let d = '', dots = '', yrs = '';
+  R.forEach((r, i) => { const x = X(Date.parse(r.date)).toFixed(1), y = Y(r.total).toFixed(1); d += (i ? ' H' + x + ' V' + y : 'M' + x + ' ' + y); dots += '<circle cx="' + x + '" cy="' + y + '" r="6" fill="transparent"><title>' + iDay(r.date) + ': ' + (r.btc < 0 ? 'sold ' : 'bought ') + iBtc(r.btc) + ' BTC, total ' + iBtc(r.total) + ' BTC</title></circle>'; });
+  d += ' H' + x1;
+  for (let y = new Date(t0).getUTCFullYear() + 1; y <= new Date(t1).getUTCFullYear(); y++) { const x = X(Date.UTC(y, 0, 1)).toFixed(1); yrs += '<line x1="' + x + '" x2="' + x + '" y1="' + y0 + '" y2="' + y1 + '" stroke="var(--line)" stroke-width="1"/><text x="' + x + '" y="' + (H - 8) + '" text-anchor="middle">' + y + '</text>'; }
+  const last = R[R.length - 1];
+  return '<svg class="sl" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Bitcoin held by Strategy over time, from ' + iBtc(R[0].total) + ' BTC in ' + R[0].date.slice(0, 4) + ' to ' + iBtc(last.total) + ' BTC now">' + yrs + '<line x1="' + x0 + '" x2="' + x1 + '" y1="' + y1 + '" y2="' + y1 + '" stroke="var(--line)" stroke-width="1"/><path d="' + d + '" fill="none" stroke="var(--link)" stroke-width="2" stroke-linejoin="round"/><text x="' + (x1 + 6) + '" y="' + (Y(last.total) + 4).toFixed(1) + '">' + iBtc(last.total) + ' BTC</text>' + dots + '</svg>';
+}
+function saylorRender() {
+  const box = el('saylorBody'); if (!box) return;
+  const I = saylorInfo();
+  if (!I) { box.innerHTML = '<p class="small">' + (saylor && saylor.error ? 'The Strategy figures are not available right now. Try again later.' : 'Loading…') + '</p>'; el('saylorRows').innerHTML = ''; return; }
+  const L = I.last, flow = (lab, x, sub) => sT(lab, sSign(x.b, iBtc(x.b) + ' BTC'), (x.n ? (x.b < 0 ? 'Net sold' : 'Net bought') + (x.u ? ', about ' + iBig(x.u) : '') + ' · ' + x.n + ' announcement' + (x.n === 1 ? '' : 's') : 'No purchases or sales announced') + sub);
+  let h = '<div class="ig">' + sT('Bitcoin held', iBtc(I.total) + ' BTC', (I.total / 21e6 * 100).toFixed(2) + '% of all 21 million bitcoin', 'hero') + (I.cost ? sT('Paid in total', iBig(I.cost), 'average about $' + Math.round(I.avg).toLocaleString('en-US') + ' per bitcoin') : '') + (I.worth !== null ? sT('Worth now', iBig(I.worth), 'at about $' + Math.round(I.px).toLocaleString('en-US') + ' per bitcoin') : '') + (I.pl !== null ? sT('Paper ' + (I.pl < 0 ? 'loss' : 'gain'), sSign(I.pl, iBig(I.pl)), (I.pl < 0 ? '' : '+') + (I.pl / I.cost * 100).toFixed(1) + '% against what was paid') : '') + '</div>';
+  if (I.extra) h += '<div class="small">The company’s live total is ' + iBtc(I.extra) + ' BTC ' + (I.extra > 0 ? 'higher' : 'lower') + ' than the last entry in the list below, so a new ' + (I.extra > 0 ? 'purchase' : 'sale') + ' has been announced and will be added shortly.</div>';
+  h += '<h3>MSTR stock</h3><div class="ig">' + (sLive && sLive.stock > 0 ? sT('MSTR share price', '$' + sLive.stock.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }), (isFinite(sLive.chg) ? sSign(sLive.chg, Math.abs(sLive.chg).toFixed(2) + '%') + ' on the day' : '') + (sLive.at ? ' · as of ' + esc(sLive.at) + ' New York time' : '')) + (sLive.mnav > 0 ? sT('mNAV', sLive.mnav.toFixed(2) + '×', 'company value compared with its bitcoin') : '') : sT('MSTR share price', '—', 'Not available right now')) + sT('Chart', '<a href="https://www.tradingview.com/chart/?symbol=NASDAQ%3AMSTR" target="_blank" rel="noopener" style="font-size:15px">MSTR on TradingView ↗</a>', 'opens in a new tab') + '</div>';
+  h += '<h3>Buying and selling</h3><div class="ig">' + sT('Latest, ' + iDay(L.date), sSign(L.btc, iBtc(L.btc) + ' BTC'), (L.btc < 0 ? 'Sold' : 'Bought') + (L.price ? ' at about $' + Math.round(L.price).toLocaleString('en-US') + ' each' : '') + (L.usd ? ', ' + iBig(L.usd) : '')) + flow('Last 30 days', I.n30, '') + flow('Last 90 days', I.n90, '') + flow('This year, ' + I.yr, I.ny, '') + '</div>';
+  h += '<h3>Bitcoin held over time</h3>' + saylorLine(I.R) + '<div class="small">Each step is one announcement. Point at the line for the figures.</div>';
+  h += '<div class="small" style="margin-top:8px">Purchase list through ' + iDay(L.date) + ', from the company’s published ledger. <a href="https://www.strategy.com/ledger" target="_blank" rel="noopener">Strategy’s ledger ↗</a></div>';
+  box.innerHTML = h;
+  el('saylorRows').innerHTML = I.R.slice().reverse().map(x => '<tr><td>' + iDay(x.date) + (x.est ? ' <span class="small">(spotted from the live total, details to follow)</span>' : '') + '</td><td class="num"><span class="' + (x.btc < 0 ? 'out' : 'in') + '">' + (x.btc < 0 ? '−' : '+') + iBtc(x.btc) + '</span></td><td class="num">' + (x.price ? '$' + Math.round(x.price).toLocaleString('en-US') : '') + '</td><td class="num">' + (x.usd ? iBig(x.usd) : '') + '</td><td class="num">' + iBtc(x.total) + '</td></tr>').join('');
+}
+function saylorText() {
+  const I = saylorInfo(); if (!I) return 'The Strategy figures have not loaded yet. Open the Saylor / MSTR tab at the top in a moment.';
+  const L = I.last;
+  return 'Strategy, Michael Saylor’s company (ticker MSTR), holds <b>' + iBtc(I.total) + ' BTC</b>' + (I.cost ? ', bought for about ' + iBig(I.cost) + ' in total, an average of about $' + Math.round(I.avg).toLocaleString('en-US') + ' each' : '') + '.' + (I.pl !== null ? ' At today’s price that is worth ' + iBig(I.worth) + ', a paper ' + (I.pl < 0 ? 'loss' : 'gain') + ' of ' + iBig(I.pl) + '.' : '') + ' Its latest announcement, on ' + iDay(L.date) + ', was ' + (L.btc < 0 ? 'a sale of ' : 'a purchase of ') + iBtc(L.btc) + ' BTC.' + (sLive && sLive.stock > 0 ? ' MSTR stock is at $' + sLive.stock.toFixed(2) + (isFinite(sLive.chg) ? ' (' + (sLive.chg > 0 ? '+' : '') + sLive.chg.toFixed(2) + '% on the day)' : '') + '.' : '') + ' A company buying bitcoin does not predict the price. The Saylor / MSTR tab at the top has the details.';
+}
+function optCalc() {
+  const call = el('oType').value === 'call', buy = el('oSide').value === 'buy', K = cv('oK'), P = cv('oP'), N = Math.max(1, Math.round(cv('oN') || 1)), M = cv('oM') > 0 ? cv('oM') : 100, U = cv('oU'), X = cv('oX'), fee = (cv('oFee') || 0) * N;
+  el('oWarn').innerHTML = ''; el('oTable').innerHTML = '';
+  if (!(K > 0) || !(P > 0)) { el('oOut').innerHTML = '<div class="small">Enter the strike price and the premium (the option’s quoted price per share).</div>'; return; }
+  const units = N * M, prem = P * units, inv = S => Math.max(0, call ? S - K : K - S), pl = S => buy ? inv(S) * units - prem - fee : prem - fee - inv(S) * units;
+  const netPer = buy ? P + fee / units : P - fee / units, be = call ? K + netPer : K - netPer, base = buy ? prem + fee : prem - fee, word = call ? 'call' : 'put';
+  let h = buy ? cTile('Cost to open', money(prem + fee), N + ' contract' + (N === 1 ? '' : 's') + ' × ' + M + ' × $' + P + ' premium' + (fee ? ' + ' + money(fee) + ' fees' : '') + '. This is the most you can lose.') : cTile('Cash collected', money(prem - fee), N + ' contract' + (N === 1 ? '' : 's') + ' × ' + M + ' × $' + P + ' premium' + (fee ? ' − ' + money(fee) + ' fees' : '') + '. This is the most you can gain.');
+  h += cTile('Break-even at expiration', '$' + fmtPrice(be), U > 0 ? ((call ? be > U : be < U) ? 'The price has to ' + (call ? 'rise' : 'fall') + ' ' + Math.abs((be / U - 1) * 100).toFixed(1) + '% from $' + fmtPrice(U) + ' to ' + (buy ? 'reach it' : 'put you at a loss') : 'The price is already ' + (call ? 'above' : 'below') + ' it') : (buy ? 'You profit ' : 'You lose money ') + (call ? 'above' : 'below') + ' this price');
+  h += buy ? (call ? cTile('Most you can gain', 'No limit', 'Grows as the price rises above $' + fmtPrice(be), 't-run') : cTile('Most you can gain', money(pl(0)), 'If the price fell all the way to zero', 't-run')) : (call ? cTile('Most you can lose', 'No limit', 'Grows as the price rises above $' + fmtPrice(be), 't-watch') : cTile('Most you can lose', money(-pl(0)), 'If the price fell all the way to zero', 't-watch'));
+  if (X > 0) { const v = pl(X); h += cTile('If the price is $' + fmtPrice(X) + ' at expiration', money(v), pct(v / base * 100) + (buy ? ' on what you paid' : ' of the cash collected') + ' · each ' + word + ' worth ' + money(inv(X)) + ' per share', v >= 0 ? 't-run' : 't-watch'); }
+  if (U > 0) h += cTile('Right now', inv(U) > 0 ? 'In the money' : 'Out of the money', inv(U) > 0 ? 'By ' + money(Math.abs(U - K)) + ' per share. Of the $' + P + ' premium, ' + money(Math.min(P, inv(U))) + ' is real value and the rest is time value.' : 'By ' + money(Math.abs(U - K)) + ' per share. The whole $' + P + ' premium is time value.');
+  el('oOut').innerHTML = h;
+  if (!buy && call) el('oWarn').innerHTML = '<div class="cwarn">Selling a call without owning the shares has no limit on the loss. If you own ' + units.toLocaleString('en-US') + ' shares it is a covered call: the loss is capped, but so is your gain on the shares.</div>';
+  const ps = [...new Set([0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4].map(f => +(K * f).toPrecision(4)).concat(X > 0 ? [X] : []))].sort((a, b) => a - b);
+  el('oTable').innerHTML = '<table><thead><tr><th class="num">Price at expiration</th><th class="num">Each ' + word + ' worth, per share</th><th class="num">Your profit or loss</th><th class="num">Return</th></tr></thead><tbody>' + ps.map(S => { const v = pl(S); return '<tr><td class="num">$' + fmtPrice(S) + (S === K ? ' (strike)' : '') + '</td><td class="num">' + money(inv(S)) + '</td><td class="num"><span style="color:var(' + (v >= 0 ? '--goodText' : '--crit') + ')">' + (v >= 0 ? '+' : '') + money(v) + '</span></td><td class="num">' + pct(v / base * 100) + '</td></tr>'; }).join('') + '</tbody></table>';
+}
+
 let tab = load('mra_tab', 'eco'), openCoin = load('mra_open', null), justOpened = null;
 const lastPx = {}, seenCoin = new Set();
 function tabSync() { for (const b of el('tabs').children) { const k = b.getAttribute('data-tab'), on = k === tab; b.classList.toggle('on', on); b.setAttribute('aria-expanded', String(on)); el(k).classList.toggle('on', on); } }
@@ -926,8 +1034,8 @@ function calc() {
   el('cOut').innerHTML = h;
   if (warn) el('cWarn').innerHTML = '<div class="cwarn">' + warn + '</div>';
 }
-document.querySelector('.seg').addEventListener('click', e => { const m = e.target.getAttribute('data-mode'); if (!m) return; cMode = m; el('calc').classList.toggle('spot', m === 'spot'); for (const b of document.querySelectorAll('.seg button')) b.classList.toggle('on', b === e.target); el('cAmtL').textContent = m === 'lev' ? 'Margin you put up ($)' : 'Amount to invest ($)'; calcDefaults(true); calc(); });
-el('calc').addEventListener('input', e => { cTouched = true; if (e.target.id === 'cCoin' || e.target.id === 'cDir') calcDefaults(true); calc(); });
+document.querySelector('.seg').addEventListener('click', e => { const m = e.target.getAttribute('data-mode'); if (!m) return; cMode = m; el('calc').classList.toggle('spot', m !== 'lev'); el('calc').classList.toggle('opt', m === 'opt'); if (m === 'opt') optCalc(); for (const b of document.querySelectorAll('.seg button')) b.classList.toggle('on', b === e.target); el('cAmtL').textContent = m === 'lev' ? 'Margin you put up ($)' : 'Amount to invest ($)'; calcDefaults(true); calc(); });
+el('calc').addEventListener('input', e => { if (e.target.closest('.optbox')) { optCalc(); return; } cTouched = true; if (e.target.id === 'cCoin' || e.target.id === 'cDir') calcDefaults(true); calc(); });
 
 // Trade tracker (manual entries, saved in this browser)
 let trades = load('mra_trades', []);
@@ -1067,7 +1175,7 @@ el('bySig').checked = bySignal;
 el('bySig').addEventListener('change', e => { bySignal = e.target.checked; store('mra_bysig', bySignal); render(); });
 el('reset').addEventListener('click', () => { coins = DEFAULTS.slice(); store('mra_coins', coins); render(); refresh(false); });
 el('refresh').addEventListener('click', () => refresh(false));
-render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000); loadWhales(); setInterval(loadWhales, 60 * 60 * 1000); halvRender(true); loadTip(); setInterval(loadTip, 10 * 60 * 1000); loadIbit(); setInterval(loadIbit, 60 * 60 * 1000);
+render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000); loadWhales(); setInterval(loadWhales, 60 * 60 * 1000); halvRender(true); loadTip(); setInterval(loadTip, 10 * 60 * 1000); loadIbit(); setInterval(loadIbit, 60 * 60 * 1000); loadSaylor(); setInterval(loadSaylor, 15 * 60 * 1000);
 </script>
 </body>
 </html>
