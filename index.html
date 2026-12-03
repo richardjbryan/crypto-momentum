@@ -210,6 +210,10 @@
   .chipc { border-radius: 999px; font-weight: 700; padding: 4px 12px; }
   .chipc:hover { border-color: var(--head2); color: var(--link); }
   .pickb .x { margin-left: auto; font-size: 13px; }
+  .wh { margin-top: 10px; padding: 10px 14px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+  .wh .wg { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px 18px; align-items: start; margin-bottom: 8px; }
+  .wh .v { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; } .wh .v span { display: block; font-size: 12px; font-weight: 400; color: var(--ink2); }
+  .wh svg { width: 100%; max-width: 240px; height: 46px; display: block; }
 </style>
 </head>
 <body>
@@ -302,6 +306,7 @@
       <li>"Past times all three lined up" counts every earlier line-up for that coin and the price change from the day it began to the day it ended, using only what was known on each day.</li>
       <li>Prices are daily candles fetched by your browser from Coinbase (USD pairs). A coin Coinbase does not list, or has little history for, falls back to Bitstamp or Binance.US; the source is shown under each coin. The page re-checks every 5 minutes while it is open.</li>
       <li>Support and resistance are price levels where the coin turned around before. The page finds daily swing highs and lows and groups ones that sit close together. The regular levels come from the last 250 days; the major levels come from bigger turning points over about the last four years. Levels below the price are listed as support and levels above as resistance, with the distance from the current price.</li>
+      <li>Bitfinex whales shows the total leveraged long and short positions that the Bitfinex exchange publishes for a coin, collected every 6 hours. The reading is Longs rising when longs grew more than 2% in 7 days, Longs falling when they shrank more than 2%, and Little change otherwise. Bitfinex publishes this for only some coins. It does not change the BUY NOW signal.</li>
       <li>This is a rule-based signal from past prices. It is not a prediction and not financial advice.</li>
     </ul>
   </details>
@@ -596,6 +601,7 @@ function scLevels(b) {
   return 'Support: ' + f(i.s) + '. Resistance: ' + f(i.r) + '. Major support: ' + f(i.ms) + '. Major resistance: ' + f(i.mr) + '.';
 }
 const GLOSS = [
+  [/whale|bitfinex/, 'Bitfinex whales are the large traders on the Bitfinex exchange who hold leveraged positions with borrowed money. The exchange publishes the total size of their longs and shorts. Rising longs are often read as big players building up and falling longs as them selling. It is one clue, not a signal by itself. Open a coin tile to see its numbers, or ask me, for example: BTC whales.'],
   [/support/, 'Support is a price level below the current price where the coin stopped falling and turned back up before. Buyers showed up there in the past; it can still break.'],
   [/resistance/, 'Resistance is a price level above the current price where the coin stopped rising and turned back down before. Sellers showed up there in the past; it can still break.'],
   [/liquidat/, 'Liquidation is when an exchange force-closes a leveraged position because the loss has used up the margin. At 10x, a move of roughly 10% against you does it.'],
@@ -617,6 +623,7 @@ function scAnswer(raw) {
     if (/\b(what is|what's|whats|about|uses?|used|do|explain)\b/.test(q) && f && !/doing|signal|price/.test(q)) return '<b>' + esc(f.n) + '</b>: ' + esc(f.what) + '<ul>' + f.uses.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul>';
     if (/news|headline/.test(q)) { const hs = coinNews(b, 4); return hs.length ? 'Latest headlines mentioning ' + esc(b) + ':<ul>' + hs.map(newsLi).join('') + '</ul>' : 'I do not see recent headlines mentioning ' + esc(b) + '.'; }
     if (!view[b]) return (f ? '<b>' + esc(f.n) + '</b>: ' + esc(f.what) + ' ' : '') + esc(b) + ' is not on your list, so I have no live signal for it. Add it with the box above the table and ask again.';
+    if (/whale|bitfinex/.test(q)) return whaleText(b);
     if (/support|resistance|level|floor|ceiling/.test(q)) return scLevels(b);
     const h = view[b].a.hist, tr = h.n ? ' In the past, all three lined up ' + h.n + ' times and ' + Math.round(h.win) + '% of those ended higher (average ' + pct(h.avg) + ').' : '';
     return scStatus(b) + ' ' + scLevels(b) + tr + (/\b(should|buy|sell|good|worth|invest|long|short)\b/.test(q) ? noAdvice : '');
@@ -647,6 +654,40 @@ el('scBtn').addEventListener('click', () => scToggle(!el('scBox').classList.cont
 el('scX').addEventListener('click', () => scToggle(false));
 el('rows').addEventListener('click', e => { const c = e.target.getAttribute && e.target.getAttribute('data-ab'); if (c) { if (openAbout.has(c)) openAbout.delete(c); else openAbout.add(c); } });
 
+// Bitfinex whales: margin long and short totals published by the Bitfinex exchange
+let whales = null;
+async function loadWhales() { try { const r = await fetch('whales.json?t=' + Date.now()); if (!r.ok) throw 0; whales = await r.json(); } catch (e) { if (!whales) whales = { error: true }; } render(); }
+const wNum = v => Math.abs(v) >= 1000 ? Math.round(v).toLocaleString('en-US') : qf(v);
+function whaleInfo(b) {
+  const w = whales && whales.coins && whales.coins[b]; if (!w || !w.long || w.long.length < 2) return null;
+  const L = w.long, S = w.short || [], now = L[L.length - 1][1], sNow = S.length ? S[S.length - 1][1] : 0;
+  const at = days => { const t = L[L.length - 1][0] - days * 86400000; let v = L[0][1]; for (const p of L) { if (p[0] <= t) v = p[1]; else break; } return v; };
+  const a7 = at(7), a30 = at(30), p7 = a7 ? (now / a7 - 1) * 100 : 0, p30 = a30 ? (now / a30 - 1) * 100 : 0;
+  return { L, now, sNow, d7: now - a7, p7, d30: now - a30, p30, share: now + sNow > 0 ? now / (now + sNow) * 100 : null, label: p7 > 2 ? 'Longs rising' : p7 < -2 ? 'Longs falling' : 'Little change', cls: p7 > 2 ? 'up' : p7 < -2 ? 'down' : 'na' };
+}
+function whaleSpark(L) {
+  const pts = L.slice(-90), vs = pts.map(p => p[1]), lo = Math.min(...vs), hi = Math.max(...vs), W = 240, H = 46, x = i => (4 + i / Math.max(1, pts.length - 1) * (W - 12)).toFixed(1), y = v => (H - 6 - (hi > lo ? (v - lo) / (hi - lo) : 0.5) * (H - 12)).toFixed(1);
+  return '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Bitfinex longs over the last ' + pts.length + ' days, from ' + wNum(vs[0]) + ' to ' + wNum(vs[vs.length - 1]) + '"><polyline fill="none" stroke="var(--link)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="' + pts.map((p, i) => x(i) + ',' + y(p[1])).join(' ') + '"/><circle cx="' + x(pts.length - 1) + '" cy="' + y(vs[vs.length - 1]) + '" r="3.5" fill="var(--link)"/></svg>';
+}
+function whaleBlock(c) {
+  const b = baseOf(c), head = '<div class="wh"><h4>🐋 Bitfinex whales</h4>', note = '<div class="small">Large traders on the Bitfinex exchange use borrowed money to hold these positions, and the exchange publishes the totals. Rising longs are often read as big players building up, and falling longs as them selling. Treat it as one clue: a long can also be one half of a hedge, and the data covers a single exchange.</div></div>';
+  if (!whales) return head + '<div class="small">Loading…</div></div>';
+  const i = whaleInfo(b);
+  if (!i) return head + '<div class="small">' + (whales.error ? 'Not available right now.' : 'Bitfinex does not publish margin positions for ' + esc(b) + ', or none have been collected yet.') + '</div></div>';
+  const v = (big, sub) => '<div class="v">' + big + (sub ? ' <span>' + sub + '</span>' : '') + '</div>';
+  return head + '<div class="wg">' +
+    '<div><h4>Reading</h4><span class="tf ' + i.cls + '">' + i.label + '</span></div>' +
+    '<div><h4>Longs now</h4>' + v(wNum(i.now) + ' ' + esc(b)) + '</div>' +
+    '<div><h4>Last 7 days</h4>' + v(pct(i.p7), (i.d7 >= 0 ? '+' : '-') + wNum(Math.abs(i.d7)) + ' ' + esc(b)) + '</div>' +
+    '<div><h4>Last 30 days</h4>' + v(pct(i.p30), (i.d30 >= 0 ? '+' : '-') + wNum(Math.abs(i.d30)) + ' ' + esc(b)) + '</div>' +
+    '<div><h4>Shorts now</h4>' + v(wNum(i.sNow) + ' ' + esc(b), i.share === null ? '' : 'longs are ' + i.share.toFixed(1) + '% of the total') + '</div>' +
+    '<div><h4>Longs, last ' + Math.min(90, i.L.length) + ' days</h4>' + whaleSpark(i.L) + '</div></div>' + note;
+}
+function whaleText(b) {
+  const i = whaleInfo(b); if (!i) return 'I have no Bitfinex margin data for ' + esc(b) + '. Bitfinex only publishes it for some coins.';
+  return 'Bitfinex whales on <b>' + esc(b) + '</b>: ' + i.label.toLowerCase() + '. Longs are ' + wNum(i.now) + ' ' + esc(b) + ', ' + pct(i.p7) + ' over 7 days and ' + pct(i.p30) + ' over 30 days. Shorts are ' + wNum(i.sNow) + ' ' + esc(b) + '. Rising longs are often read as big players building up, but it is one clue, not a signal by itself.';
+}
+
 // Tool tabs and coin tiles
 let tab = load('mra_tab', 'eco'), openCoin = load('mra_open', null), justOpened = null;
 const lastPx = {}, seenCoin = new Set();
@@ -667,7 +708,7 @@ function cardHtml(r, i) {
     '<span class="dots">' + dot(L && L.d, 'Day') + dot(L && L.w, 'Week') + dot(L && L.m, 'Month') + '</span>' + r.pill + '<span class="chev" aria-hidden="true">▾</span></button>';
   if (open) h += '<div class="ccb' + (justOpened === r.c ? ' anim' : '') + '">' +
     '<div class="mom"><div><h4>Day</h4>' + tfCell(L && L.d, 'd') + '</div><div><h4>Week</h4>' + tfCell(L && L.w, 'wk') + '</div><div><h4>Month</h4>' + tfCell(L && L.m, 'mo') + '</div><div><h4>Signal</h4><div>' + esc(r.why) + '</div></div><div><h4>Past times all three lined up</h4><div>' + esc(r.hist) + '</div></div></div>' +
-    srRow(r.c, r.d, r.price) +
+    srRow(r.c, r.d, r.price) + whaleBlock(r.c) +
     '<div class="acts"><span class="small">Prices from ' + esc(r.d.src.name + ' ' + r.d.src.label(b)) + '</span><button type="button" data-up="' + esc(r.c) + '">← Move earlier</button><button type="button" data-down="' + esc(r.c) + '">Move later →</button><button type="button" data-rm="' + esc(r.c) + '">Remove ' + esc(b) + '</button></div></div>';
   return h + '</div>';
 }
@@ -903,7 +944,7 @@ el('bySig').checked = bySignal;
 el('bySig').addEventListener('change', e => { bySignal = e.target.checked; store('mra_bysig', bySignal); render(); });
 el('reset').addEventListener('click', () => { coins = DEFAULTS.slice(); store('mra_coins', coins); render(); refresh(false); });
 el('refresh').addEventListener('click', () => refresh(false));
-render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000);
+render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000); loadWhales(); setInterval(loadWhales, 60 * 60 * 1000);
 </script>
 </body>
 </html>
