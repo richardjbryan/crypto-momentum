@@ -203,6 +203,13 @@
   .tiles .tile { transition: transform .16s ease; } .tiles .tile:hover { transform: translateY(-2px); }
   .banner.hot { animation: glow 1.8s ease-in-out infinite; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+  .tiles .tile { cursor: pointer; text-align: left; font: inherit; color: inherit; }
+  .tiles .tile span { display: block; }
+  .tiles .tile.sel { outline: 3px solid var(--head2); outline-offset: 2px; }
+  .pickb { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: -2px 0 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); animation: drop .25s ease; }
+  .chipc { border-radius: 999px; font-weight: 700; padding: 4px 12px; }
+  .chipc:hover { border-color: var(--head2); color: var(--link); }
+  .pickb .x { margin-left: auto; font-size: 13px; }
 </style>
 </head>
 <body>
@@ -215,6 +222,7 @@
   </header>
 
   <div class="tiles" id="tiles"></div>
+  <div id="pickBox" aria-live="polite"></div>
   <div class="banner" id="banner"><div class="big">Loading prices…</div></div>
 
   <nav class="tabs" id="tabs" aria-label="Tools">
@@ -669,6 +677,10 @@ el('rows').addEventListener('click', e => {
   const n = el('rows').querySelector('.cc.open'); if (n) n.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 });
 
+// Clicking a count tile at the top lists the coins in that group
+let pick = 0;
+document.addEventListener('click', e => { const t = e.target.closest('[data-pick]'); if (!t) return; const k = +t.getAttribute('data-pick'); pick = pick === k ? 0 : k; render(); });
+el('pickBox').addEventListener('click', e => { const t = e.target.closest('[data-open]'); if (!t) return; openCoin = t.getAttribute('data-open'); justOpened = openCoin; store('mra_open', openCoin); render(); const n = el('rows').querySelector('.cc.open'); if (n) n.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
 function render() {
   const now = Date.now(), rows = [];
   for (const c of coins) {
@@ -692,15 +704,14 @@ function render() {
     rows.push({ c, rank, hot, cls: ['', 'r-wait', 'r-watch', 'r-run', 'hot'][rank], pill, why, hist, a, d, price: lastBar.c, today });
   }
   if (bySignal) rows.sort((x, y) => y.rank - x.rank || coins.indexOf(x.c) - coins.indexOf(y.c));
-  el('rows').innerHTML = rows.map(cardHtml).join('') || '<p class="small">No coins yet. Add one above.</p>';
+  el('rows').innerHTML = rows.filter(r => !pick || r.rank === pick).map(cardHtml).join('') || '<p class="small">' + (pick ? 'No coins in this group right now.' : 'No coins yet. Add one above.') + '</p>';
   justOpened = null;
   const hotList = rows.filter(r => r.hot).map(r => r.c), running = rows.filter(r => r.rank === 3).map(r => r.c);
   const cnt = k => rows.filter(r => r.rank === k).length;
-  el('tiles').innerHTML =
-    '<div class="tile t-buy"><div class="n">' + cnt(4) + '</div><div class="l">🔥 Buy now</div></div>' +
-    '<div class="tile t-run"><div class="n">' + cnt(3) + '</div><div class="l">✓ All up, already running</div></div>' +
-    '<div class="tile t-watch"><div class="n">' + cnt(2) + '</div><div class="l">◐ 2 of 3 up</div></div>' +
-    '<div class="tile t-wait"><div class="n">' + cnt(1) + '</div><div class="l">– Wait</div></div>';
+  const TL = [[4, 't-buy', '🔥 Buy now'], [3, 't-run', '✓ All up, already running'], [2, 't-watch', '◐ 2 of 3 up'], [1, 't-wait', '– Wait']];
+  el('tiles').innerHTML = TL.map(t => '<button type="button" class="tile ' + t[1] + (pick === t[0] ? ' sel' : '') + '" data-pick="' + t[0] + '" aria-pressed="' + (pick === t[0]) + '" title="Show these coins"><span class="n">' + cnt(t[0]) + '</span><span class="l">' + t[2] + '</span></button>').join('');
+  const pk = TL.find(t => t[0] === pick), pc = pk ? rows.filter(r => r.rank === pick).map(r => r.c) : [];
+  el('pickBox').innerHTML = pk ? '<div class="pickb"><b>' + pk[2] + ':</b> ' + (pc.length ? pc.map(c => '<button type="button" class="chipc" data-open="' + esc(c) + '">' + esc(c) + '</button>').join('') : '<span class="small">no coins in this group right now</span>') + '<button type="button" class="x" data-pick="' + pick + '">Show all coins ×</button></div>' : '';
   const b = el('banner');
   b.className = 'banner' + (hotList.length ? ' hot' : '');
   b.innerHTML = hotList.length
