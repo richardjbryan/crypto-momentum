@@ -160,6 +160,49 @@
   .pfx { width: 90px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
   .pfb { padding: 3px 8px; font-size: 12px; }
   .cwarn { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--critSoft); border: 1px solid var(--crit); font-weight: 600; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .tabs button { border-radius: 999px; padding: 9px 16px; font-weight: 650; transition: transform .15s, background .2s, color .2s, box-shadow .2s; }
+  .tabs button:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+  .tabs button.on { background: linear-gradient(110deg, var(--head2), var(--head3)); color: #fff; border-color: transparent; }
+  .panel { display: none; margin-top: 0; margin-bottom: 16px; }
+  .panel.on { display: block; animation: drop .28s ease; }
+  @keyframes drop { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+  @keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.97); } to { opacity: 1; transform: none; } }
+  @keyframes glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,122,24,.55); } 50% { box-shadow: 0 0 0 10px rgba(255,122,24,0); } }
+  @keyframes flup { from { background: var(--goodSoft); } to { background: transparent; } }
+  @keyframes fldn { from { background: var(--critSoft); } to { background: transparent; } }
+  .sech { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 6px 0 10px; }
+  .sech h2 { font-size: 17px; margin: 0; }
+  .sech .controls { margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 12px; grid-auto-flow: dense; }
+  .cc { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--line); border-radius: 14px; overflow: hidden; transition: transform .16s ease, box-shadow .16s ease; }
+  .cc.in { animation: pop .35s ease backwards; }
+  .cc:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.14); }
+  .cc.open { grid-column: 1 / -1; transform: none; box-shadow: 0 10px 28px rgba(0,0,0,.16); }
+  .cc.r-run { border-top-color: var(--good); } .cc.r-watch { border-top-color: var(--serious); }
+  .cc.hot { border-top-color: var(--warn); animation: glow 1.8s ease-in-out infinite; }
+  .cc.hot.in { animation: pop .35s ease backwards, glow 1.8s ease-in-out infinite; }
+  .cch { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; padding: 14px; position: relative; }
+  .cch:focus-visible { outline: 3px solid var(--head2); outline-offset: -3px; border-radius: 12px; }
+  .cch .nm { font-weight: 700; font-size: 16px; line-height: 1.15; } .cch .nm small { display: block; font-weight: 400; font-size: 12px; color: var(--ink2); }
+  .cch .pr { grid-column: 1 / -1; font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; border-radius: 6px; } .cch .pr small { font-size: 13px; margin-left: 8px; }
+  .cch .pr.fl-up { animation: flup 1.2s ease; } .cch .pr.fl-dn { animation: fldn 1.2s ease; }
+  .dots { grid-column: 1 / -1; display: flex; gap: 5px; }
+  .dots i { font-style: normal; min-width: 32px; height: 24px; padding: 0 5px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; background: var(--ink2); }
+  .dots i.up { background: var(--good); } .dots i.down { background: var(--crit); }
+  .cch .pill { grid-column: 1 / -1; justify-self: start; }
+  .chev { position: absolute; right: 12px; top: 14px; color: var(--ink2); transition: transform .2s; } .cc.open .chev { transform: rotate(180deg); }
+  .cc.open .cch { display: flex; flex-wrap: wrap; gap: 10px 18px; padding-right: 40px; } .cc.open .cch .pr { font-size: 20px; }
+  .ccb { padding: 4px 14px 14px; border-top: 1px solid var(--line); } .ccb.anim { animation: drop .3s ease; }
+  .ccb .mom { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px 18px; padding: 12px 0; }
+  .ccb h4 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink2); }
+  .ccb .srw { margin-left: 0; }
+  .ccb .abt summary { display: none; }
+  .ccb .acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; } .ccb .acts span { margin-right: auto; } .ccb .acts button { font-size: 12.5px; padding: 5px 10px; }
+  .cc.bad .cch { cursor: default; display: flex; }
+  .tiles .tile { transition: transform .16s ease; } .tiles .tile:hover { transform: translateY(-2px); }
+  .banner.hot { animation: glow 1.8s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -174,28 +217,12 @@
   <div class="tiles" id="tiles"></div>
   <div class="banner" id="banner"><div class="big">Loading prices…</div></div>
 
-  <form class="controls" id="addForm">
-    <input type="text" id="addInput" placeholder="Add a coin, e.g. SOL" size="18" autocomplete="off" aria-label="Coin symbol to add">
-    <button type="submit">Add</button>
-    <label>“Buy now” stays lit for <input type="number" id="fresh" min="0" max="60" step="1"> days after all three line up</label>
-    <button type="button" id="reset">Reset list</button>
-    <label><input type="checkbox" id="bySig"> Strongest signals first</label>
-  </form>
-
-  <div class="card">
-    <table>
-      <thead>
-        <tr>
-          <th>Coin</th><th class="num">Price</th><th class="num">Today</th>
-          <th>Day</th><th>Week</th><th>Month</th><th>Signal</th>
-          <th>Past times all three lined up</th><th></th>
-        </tr>
-      </thead>
-      <tbody id="rows"></tbody>
-    </table>
-  </div>
-
-  <section class="card calc eco" id="eco">
+  <nav class="tabs" id="tabs" aria-label="Tools">
+    <button type="button" data-tab="eco">📰 News and calendar</button>
+    <button type="button" data-tab="calc">🧮 Trade calculator</button>
+    <button type="button" data-tab="pf">💼 My trades and balances</button>
+  </nav>
+  <section class="card calc eco panel" id="eco">
     <h2>Economy watch</h2>
     <div class="cols">
       <div><h4>Coming up</h4><div id="ecoEv"></div></div>
@@ -204,7 +231,7 @@
     <p class="small" style="margin-bottom:0">Dates are from the published <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a> and <a href="https://www.bls.gov/schedule/news_release/" target="_blank" rel="noopener">Bureau of Labor Statistics</a> schedules and can change. Times are Eastern. Headlines refresh every few hours.</p>
   </section>
 
-  <section class="card calc spot" id="calc">
+  <section class="card calc spot panel" id="calc">
     <h2>Trade calculator</h2>
     <div class="seg"><button type="button" data-mode="spot" class="on">Spot</button><button type="button" data-mode="lev">Leveraged</button></div>
     <div class="cgrid">
@@ -223,7 +250,7 @@
     <p class="small">Estimates only. Set the fee and maintenance margin to your exchange's actual rates. Leveraged results leave out funding or borrowing costs, and the liquidation price is a simple isolated-margin estimate; your exchange's own figure is the one that counts.</p>
   </section>
 
-  <section class="card calc k-buy" id="pf">
+  <section class="card calc k-buy panel" id="pf">
     <h2>My trades and balances</h2>
     <div class="cout" id="pfTiles"></div>
     <form id="pfForm" class="cgrid" style="margin-top:14px">
@@ -244,10 +271,23 @@
     <p class="small">Your entries are saved only in this browser on this device; nothing is sent anywhere, and the page never connects to an exchange. Clearing browser data erases them, so download a backup now and then. Balances come from what you type in: record a deposit first so cash does not show as negative. Leveraged values are estimates that leave out funding costs.</p>
   </section>
 
+  <div class="sech">
+    <h2>Your coins</h2>
+  <form class="controls" id="addForm">
+      <input type="text" id="addInput" placeholder="Add a coin, e.g. SOL" size="18" autocomplete="off" aria-label="Coin symbol to add">
+      <button type="submit">Add</button>
+      <label>“Buy now” stays lit for <input type="number" id="fresh" min="0" max="60" step="1"> days after all three line up</label>
+      <button type="button" id="reset">Reset list</button>
+      <label><input type="checkbox" id="bySig"> Strongest signals first</label>
+    </form>
+  </div>
+  <div class="grid" id="rows"></div>
+
   <details>
     <summary>How the signal works</summary>
     <ul>
       <li>Momentum on each timeframe is the same rule as your indicator: a SuperTrend with factor 3.0 and ATR length 10 (Sensitivity 30, Agility 10). Up means price is above the trail.</li>
+      <li>Click a coin tile to open its details: momentum on each timeframe, support and resistance, what the coin is, and its news. Click it again to close.</li>
       <li>Day uses the last fully closed daily candle. Week and Month include the current, still-forming week and month as of that close, so they can flip back before that week or month ends.</li>
       <li><b>BUY NOW</b> lights up when Day, Week and Month are all up and that line-up began within the number of days you set. After that it reads "All up, day N" so an older move is not shown as a fresh trigger.</li>
       <li>Stage (Early / Mid / Late) compares how long the current up-run has lasted with the typical length of that coin's past up-runs on that timeframe.</li>
@@ -519,7 +559,7 @@ function aboutBlock(c) {
   const what = f ? esc(f.what) : 'No description on file for this coin yet.';
   const uses = f ? '<ul>' + f.uses.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul>' : '<span class="small">None on file.</span>';
   const nw = !news ? 'Loading…' : news.error ? '<span class="small">News is not available right now.</span>' : hs.length ? '<ul>' + hs.map(newsLi).join('') + '</ul>' : '<span class="small">No recent headlines mention ' + esc(b) + '.</span>';
-  return '<details class="abt"' + (openAbout.has(c) ? ' open' : '') + '><summary data-ab="' + esc(c) + '">About ' + esc(f ? f.n : b) + ': what it is, what it is used for, and news</summary><div class="cols"><div><h4>What it is</h4>' + what + '</div><div><h4>Examples of use</h4>' + uses + '</div><div><h4>Latest headlines</h4>' + nw + '</div></div></details>';
+  return '<details class="abt"' + ' open' + '><summary data-ab="' + esc(c) + '">About ' + esc(f ? f.n : b) + ': what it is, what it is used for, and news</summary><div class="cols"><div><h4>What it is</h4>' + what + '</div><div><h4>Examples of use</h4>' + uses + '</div><div><h4>Latest headlines</h4>' + nw + '</div></div></details>';
 }
 const upcoming = n => { const t = today(); return EVENTS.filter(e => e[0] >= t).slice(0, n); };
 const dayDiff = d => Math.round((new Date(d + 'T12:00:00') - new Date(today() + 'T12:00:00')) / 86400000);
@@ -599,12 +639,42 @@ el('scBtn').addEventListener('click', () => scToggle(!el('scBox').classList.cont
 el('scX').addEventListener('click', () => scToggle(false));
 el('rows').addEventListener('click', e => { const c = e.target.getAttribute && e.target.getAttribute('data-ab'); if (c) { if (openAbout.has(c)) openAbout.delete(c); else openAbout.add(c); } });
 
+// Tool tabs and coin tiles
+let tab = load('mra_tab', 'eco'), openCoin = load('mra_open', null), justOpened = null;
+const lastPx = {}, seenCoin = new Set();
+function tabSync() { for (const b of el('tabs').children) { const k = b.getAttribute('data-tab'), on = k === tab; b.classList.toggle('on', on); b.setAttribute('aria-expanded', String(on)); el(k).classList.toggle('on', on); } }
+el('tabs').addEventListener('click', e => { const t = e.target.closest('[data-tab]'); if (!t) return; const k = t.getAttribute('data-tab'); tab = tab === k ? null : k; store('mra_tab', tab); tabSync(); });
+tabSync();
+const dot = (x, l) => { const s = !x || x.up === null || x.up === undefined ? 'na' : x.up ? 'up' : 'down'; return '<i class="' + s + '" title="' + l + ' momentum: ' + (s === 'na' ? 'not enough history' : s) + '">' + l[0] + (s === 'up' ? '↑' : s === 'down' ? '↓' : '') + '</i>'; };
+function cardHtml(r, i) {
+  const b = baseOf(r.c), nm = INFO[b] ? INFO[b].n : '', av = '<span class="av" style="background:hsl(' + hue(r.c) + ' 65% 42%)">' + esc(b.slice(0, 1)) + '</span>';
+  if (r.msg) return '<div class="cc' + (r.bad ? ' bad' : '') + '"><div class="cch">' + av + '<span class="nm">' + esc(b) + '<small class="' + (r.bad ? 'err' : '') + '">' + esc(r.msg) + '</small></span>' + (r.bad ? '<button class="x" type="button" data-rm="' + esc(r.c) + '" aria-label="Remove ' + esc(r.c) + '">×</button>' : '') + '</div></div>';
+  const open = openCoin === r.c, fresh1 = !seenCoin.has(r.c), L = r.a.last;
+  const flash = lastPx[r.c] !== undefined && lastPx[r.c] !== r.price ? (r.price > lastPx[r.c] ? ' fl-up' : ' fl-dn') : '';
+  lastPx[r.c] = r.price; seenCoin.add(r.c);
+  let h = '<div class="cc ' + r.cls + (open ? ' open' : '') + (fresh1 ? ' in' : '') + '"' + (fresh1 ? ' style="animation-delay:' + i * 45 + 'ms"' : '') + '>' +
+    '<button type="button" class="cch" data-open="' + esc(r.c) + '" aria-expanded="' + open + '" title="' + (open ? 'Hide details' : 'Show details') + '">' + av +
+    '<span class="nm">' + esc(b) + '<small>' + esc(nm) + '</small></span>' +
+    '<span class="pr' + flash + '">$' + fmtPrice(r.price) + '<small class="' + (r.today > 0 ? 'pos' : r.today < 0 ? 'neg' : '') + '">' + pct(r.today, 2) + '</small></span>' +
+    '<span class="dots">' + dot(L && L.d, 'Day') + dot(L && L.w, 'Week') + dot(L && L.m, 'Month') + '</span>' + r.pill + '<span class="chev" aria-hidden="true">▾</span></button>';
+  if (open) h += '<div class="ccb' + (justOpened === r.c ? ' anim' : '') + '">' +
+    '<div class="mom"><div><h4>Day</h4>' + tfCell(L && L.d, 'd') + '</div><div><h4>Week</h4>' + tfCell(L && L.w, 'wk') + '</div><div><h4>Month</h4>' + tfCell(L && L.m, 'mo') + '</div><div><h4>Signal</h4><div>' + esc(r.why) + '</div></div><div><h4>Past times all three lined up</h4><div>' + esc(r.hist) + '</div></div></div>' +
+    srRow(r.c, r.d, r.price) +
+    '<div class="acts"><span class="small">Prices from ' + esc(r.d.src.name + ' ' + r.d.src.label(b)) + '</span><button type="button" data-up="' + esc(r.c) + '">← Move earlier</button><button type="button" data-down="' + esc(r.c) + '">Move later →</button><button type="button" data-rm="' + esc(r.c) + '">Remove ' + esc(b) + '</button></div></div>';
+  return h + '</div>';
+}
+el('rows').addEventListener('click', e => {
+  const t = e.target.closest('[data-open]'); if (!t) return;
+  const c = t.getAttribute('data-open'); openCoin = openCoin === c ? null : c; justOpened = openCoin; store('mra_open', openCoin); render();
+  const n = el('rows').querySelector('.cc.open'); if (n) n.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+});
+
 function render() {
   const now = Date.now(), rows = [];
   for (const c of coins) {
     const d = data[c];
-    if (!d) { rows.push({ c, rank: -2, html: '<td class="coin">' + esc(c) + '</td><td colspan="7" class="small">Loading…</td>' }); continue; }
-    if (d.error) { rows.push({ c, rank: -1, html: '<td class="coin">' + esc(c) + '</td><td colspan="7" class="err">' + esc(d.error) + '</td>' }); continue; }
+    if (!d) { rows.push({ c, rank: -2, msg: 'Loading…' }); continue; }
+    if (d.error) { rows.push({ c, rank: -1, msg: d.error, bad: true }); continue; }
     const closed = d.bars.filter(b => b.closeT < now), lastBar = d.bars[d.bars.length - 1];
     const a = MRA.analyze(closed, FACTOR, ATR_LEN);
     const prev = closed.length ? closed[closed.length - 1].c : null;
@@ -619,17 +689,11 @@ function render() {
     view[c] = { a, rank, price: lastBar.c, today, why, signal: ['Not enough history', 'Wait', '2 of 3 up', 'All up, already running', 'BUY NOW'][rank] };
     const h = a.hist;
     const hist = h.n ? h.n + ' times · ' + Math.round(h.win) + '% ended higher · avg ' + pct(h.avg) : 'None yet';
-    rows.push({ c, rank, hot, cls: ['', 'r-wait', 'r-watch', 'r-run', 'hot'][rank], html:
-      '<td class="coin"><div class="cw"><span class="av" style="background:hsl(' + hue(c) + ' 65% 42%)">' + esc(baseOf(c).slice(0, 1)) + '</span><span>' + esc(baseOf(c)) + '<div class="small">' + esc(d.src.name + ' ' + d.src.label(baseOf(c))) + '</div></span></div></td>' +
-      '<td class="num">' + fmtPrice(lastBar.c) + '</td>' +
-      '<td class="num ' + (today > 0 ? 'pos' : today < 0 ? 'neg' : '') + '">' + pct(today, 2) + '</td>' +
-      '<td>' + tfCell(a.last && a.last.d, 'd') + '</td><td>' + tfCell(a.last && a.last.w, 'wk') + '</td><td>' + tfCell(a.last && a.last.m, 'mo') + '</td>' +
-      '<td>' + pill + '<div class="small">' + esc(why) + '</div></td>' +
-      '<td class="small wrap">' + esc(hist) + '</td>', sub: srRow(c, d, lastBar.c) });
+    rows.push({ c, rank, hot, cls: ['', 'r-wait', 'r-watch', 'r-run', 'hot'][rank], pill, why, hist, a, d, price: lastBar.c, today });
   }
   if (bySignal) rows.sort((x, y) => y.rank - x.rank || coins.indexOf(x.c) - coins.indexOf(y.c));
-  el('rows').innerHTML = rows.map(r => '<tr class="' + (r.cls || '') + (r.sub ? ' hs' : '') + '">' + r.html + '<td><button class="x mv" type="button" data-up="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' up" aria-label="Move ' + esc(r.c) + ' up">↑</button><button class="x mv" type="button" data-down="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' down" aria-label="Move ' + esc(r.c) + ' down">↓</button><button class="x" type="button" data-rm="' + esc(r.c) + '" title="Remove ' + esc(r.c) + '" aria-label="Remove ' + esc(r.c) + '">×</button></td></tr>' + (r.sub ? '<tr class="sr ' + (r.cls || '') + '"><td colspan="9">' + r.sub + '</td></tr>' : '')).join('') ||
-    '<tr><td colspan="9" class="small">No coins yet. Add one above.</td></tr>';
+  el('rows').innerHTML = rows.map(cardHtml).join('') || '<p class="small">No coins yet. Add one above.</p>';
+  justOpened = null;
   const hotList = rows.filter(r => r.hot).map(r => r.c), running = rows.filter(r => r.rank === 3).map(r => r.c);
   const cnt = k => rows.filter(r => r.rank === k).length;
   el('tiles').innerHTML =
@@ -758,7 +822,7 @@ function pfRender() {
   el('pfTables').innerHTML = h;
 }
 function pfKindSync() {
-  const k = el('pfKind').value; el('pf').className = 'card calc k-' + k;
+  const k = el('pfKind').value; el('pf').className = el('pf').className.replace(/k-[a-z]+/, 'k-' + k);
   el('pfAmtL').textContent = k === 'long' || k === 'short' ? 'Margin you put up ($)' : k === 'dep' || k === 'wd' ? 'Amount ($)' : 'Total ($)';
 }
 el('pfKind').addEventListener('change', pfKindSync);
