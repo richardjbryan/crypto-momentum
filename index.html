@@ -369,7 +369,9 @@
       <label>“Buy now” stays lit for <input type="number" id="fresh" min="0" max="60" step="1"> days after all three line up</label>
       <button type="button" id="reset">Reset list</button>
       <label><input type="checkbox" id="bySig"> Strongest signals first</label>
+      <button type="button" id="copyList">Copy link for my other devices</button>
     </form>
+    <div class="small" id="listNote" style="margin-top:6px">Your coin list is saved in this browser on this device. A phone or another browser keeps its own list: press “Copy link for my other devices”, open that link there once, and it will use this list too.</div>
   </div>
   <div class="grid" id="rows"></div>
 
@@ -1159,7 +1161,17 @@ async function refresh(full) {
 }
 
 let bySignal = load('mra_bysig', false);
+const hadList = (() => { try { return localStorage.getItem('mra_coins') !== null; } catch (e) { return false; } })();
 coins = load('mra_coins', DEFAULTS.slice());
+const cleanList = a => [...new Set(a.map(x => baseOf(String(x).toUpperCase().replace(/[^A-Z0-9]/g, ''))).filter(Boolean))].slice(0, 40);
+const qList = (() => { try { return cleanList((new URLSearchParams(location.search).get('coins') || '').split(',')); } catch (e) { return []; } })();
+if (qList.length) { coins = qList; store('mra_coins', coins); try { history.replaceState(null, '', location.pathname); } catch (e) {} }
+else if (!hadList) fetch('coins.txt?t=' + Date.now()).then(r => r.ok ? r.text() : '').then(t => { const l = cleanList(t.split(/\r?\n/).map(x => x.trim()).filter(x => x && x[0] !== '#')); if (l.length && !(() => { try { return localStorage.getItem('mra_coins') !== null; } catch (e) { return false; } })()) { coins = l; render(); refresh(false); } }).catch(() => {});
+el('copyList').addEventListener('click', async () => {
+  const u = location.origin + location.pathname + '?coins=' + coins.join(','), n = el('listNote');
+  try { await navigator.clipboard.writeText(u); n.innerHTML = '<b>Link copied.</b> Send it to yourself and open it once on the other device. It carries this list: ' + esc(coins.join(', ')) + '.'; }
+  catch (e) { n.innerHTML = 'Copy this link and open it once on the other device: <a href="' + esc(u) + '">' + esc(u) + '</a>'; }
+});
 fresh = load('mra_fresh', 3);
 el('fresh').value = fresh;
 el('fresh').addEventListener('change', e => { const v = Math.max(0, Math.min(60, parseInt(e.target.value, 10) || 0)); fresh = v; e.target.value = v; store('mra_fresh', v); render(); });
