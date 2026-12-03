@@ -1,0 +1,27 @@
+name: Record Strategy (Saylor) bitcoin purchases
+
+on:
+  schedule:
+    - cron: '41 1,13,15,19 * * *'   # four times a day; Strategy usually announces buys on Monday mornings US time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  saylor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node saylor.mjs
+      - name: Save purchases
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add saylor.json
+          git diff --cached --quiet || git commit -m "Record Strategy (Saylor) bitcoin purchases"
+          git pull --rebase
+          git push
