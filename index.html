@@ -111,6 +111,35 @@
   .srg .none { font-size: 12.5px; color: var(--ink2); }
   a.tv { align-self: center; justify-self: end; white-space: nowrap; text-decoration: none; font-weight: 600; font-size: 12.5px; color: var(--link); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; background: var(--surface); }
   a.tv:hover { border-color: var(--link); }
+  .abt { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 8px; font-size: 13px; white-space: normal; }
+  .abt summary { cursor: pointer; font-weight: 600; color: var(--link); }
+  .abt .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px 24px; margin-top: 8px; }
+  .abt h4, .eco h4 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink2); }
+  .abt ul, .eco ul { margin: 0; padding-left: 18px; } .abt li, .eco li { margin-bottom: 4px; }
+  .abt a, .eco a { color: var(--link); }
+  .eco .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px 28px; }
+  .eco .ev { display: flex; gap: 10px; align-items: baseline; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .eco .ev:last-child { border-bottom: 0; }
+  .eco .ev .d { font-weight: 700; min-width: 92px; font-variant-numeric: tabular-nums; }
+  .eco .ev .w { margin-left: auto; white-space: nowrap; }
+  .tag { display: inline-block; border-radius: 6px; padding: 1px 7px; font-size: 11px; font-weight: 700; color: #fff; background: var(--head2); }
+  .tag.cpi { background: #b45309; } .tag.jobs { background: #0f766e; }
+  #scBtn { position: fixed; right: 18px; bottom: 18px; z-index: 20; border: 0; border-radius: 999px; padding: 12px 18px; font-weight: 700; color: #fff; background: linear-gradient(110deg, var(--head2), var(--head3)); box-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+  #scBox { position: fixed; right: 18px; bottom: 74px; z-index: 20; width: min(380px, calc(100vw - 24px)); height: min(520px, calc(100vh - 110px)); display: none; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 40px rgba(0,0,0,0.3); overflow: hidden; }
+  #scBox.on { display: flex; }
+  #scBox .hd { padding: 12px 14px; color: #fff; font-weight: 700; background: linear-gradient(110deg, var(--head1), var(--head2)); display: flex; align-items: center; }
+  #scBox .hd span { font-weight: 400; font-size: 12px; opacity: 0.85; margin-left: 8px; }
+  #scBox .hd button { margin-left: auto; background: transparent; border: 0; color: #fff; font-size: 18px; padding: 0 4px; }
+  #scLog { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; }
+  .scm { max-width: 88%; padding: 8px 11px; border-radius: 12px; background: var(--chip); align-self: flex-start; white-space: normal; }
+  .scm.me { align-self: flex-end; background: var(--head2); color: #fff; }
+  .scm ul { margin: 4px 0 0; padding-left: 18px; } .scm a { color: var(--link); }
+  #scChips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 12px 8px; }
+  #scChips button { font-size: 12px; padding: 4px 9px; border-radius: 999px; }
+  #scForm { display: flex; gap: 6px; padding: 10px 12px; border-top: 1px solid var(--line); }
+  #scForm input { flex: 1; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; min-width: 0; }
+  #scForm button { background: var(--head2); border-color: var(--head2); color: #fff; font-weight: 600; }
+  #scBox .ft { font-size: 11px; color: var(--ink2); padding: 0 12px 10px; }
   .calc { margin-top: 16px; padding: 16px; overflow: visible; }
   .calc h2 { font-size: 17px; margin: 0 0 10px; }
   .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
@@ -166,6 +195,15 @@
     </table>
   </div>
 
+  <section class="card calc eco" id="eco">
+    <h2>Economy watch</h2>
+    <div class="cols">
+      <div><h4>Coming up</h4><div id="ecoEv"></div></div>
+      <div><h4>Economy headlines</h4><div id="ecoNews">Loading…</div></div>
+    </div>
+    <p class="small" style="margin-bottom:0">Dates are from the published <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a> and <a href="https://www.bls.gov/schedule/news_release/" target="_blank" rel="noopener">Bureau of Labor Statistics</a> schedules and can change. Times are Eastern. Headlines refresh every few hours.</p>
+  </section>
+
   <section class="card calc spot" id="calc">
     <h2>Trade calculator</h2>
     <div class="seg"><button type="button" data-mode="spot" class="on">Spot</button><button type="button" data-mode="lev">Leveraged</button></div>
@@ -219,6 +257,14 @@
       <li>This is a rule-based signal from past prices. It is not a prediction and not financial advice.</li>
     </ul>
   </details>
+  <button type="button" id="scBtn" aria-expanded="false" aria-controls="scBox">💬 Ask Scout</button>
+  <div id="scBox" role="dialog" aria-label="Scout, the dashboard helper">
+    <div class="hd">Scout <span>your dashboard helper</span><button type="button" id="scX" aria-label="Close Scout">×</button></div>
+    <div id="scLog" aria-live="polite"></div>
+    <div id="scChips"></div>
+    <form id="scForm"><input type="text" id="scIn" placeholder="Ask about a coin, a level, the Fed…" autocomplete="off" aria-label="Your question for Scout"><button type="submit">Send</button></form>
+    <div class="ft">Scout is a built-in helper that reads this dashboard. It is not an AI model and does not give financial advice.</div>
+  </div>
 </main>
 
 <script id="engine">
@@ -406,8 +452,152 @@ function srRow(c, d, price) {
   const lvl = x => '<div class="v">$' + fmtPrice(x.p) + ' <span>' + pct((x.p / price - 1) * 100) + (x.n > 1 ? ' · ' + x.n + ' touches' : '') + '</span></div>';
   const cell = (label, a, cls, none) => '<div class="' + cls + '"><div class="k">' + label + '</div>' + (a.length ? a.map(lvl).join('') : '<div class="none">' + none + '</div>') + '</div>';
   const tv = { 'Coinbase': 'COINBASE:' + b + 'USD', 'Bitstamp': 'BITSTAMP:' + b + 'USD', 'Binance.US': 'BINANCEUS:' + b + 'USDT' }[d.src.name] || b + 'USD';
-  return '<div class="srw">' + bar + '<div class="srg">' + cell('Support', i.s, 'sup', 'None in the last 250 days') + cell('Resistance', i.r, 'res', 'None in the last 250 days') + cell('Major support', i.ms, 'sup', 'None found') + cell('Major resistance', i.mr, 'res', 'None above · all-time high $' + fmtPrice(i.ath)) + '<a class="tv" href="https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(tv) + '" target="_blank" rel="noopener">' + esc(b) + ' chart on TradingView ↗</a></div></div>';
+  return '<div class="srw">' + bar + '<div class="srg">' + cell('Support', i.s, 'sup', 'None in the last 250 days') + cell('Resistance', i.r, 'res', 'None in the last 250 days') + cell('Major support', i.ms, 'sup', 'None found') + cell('Major resistance', i.mr, 'res', 'None above · all-time high $' + fmtPrice(i.ath)) + '<a class="tv" href="https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(tv) + '" target="_blank" rel="noopener">' + esc(b) + ' chart on TradingView ↗</a></div>' + aboutBlock(c) + '</div>';
 }
+
+// Coin facts, economy calendar, news and the Scout helper
+const INFO = {
+  BTC: { n: 'Bitcoin', what: 'The first and largest cryptocurrency, launched in 2009. It is a digital currency that runs without a central bank or company, and its supply is capped at 21 million coins.', uses: ['A store of value that some investors treat like digital gold', 'Sending money to anyone without going through a bank', 'Held by funds and companies, including through spot exchange-traded funds', 'Collateral for crypto loans'] },
+  ETH: { n: 'Ethereum', alt: ['Ether'], what: 'A programmable blockchain launched in 2015. Its coin, ether (ETH), pays for transactions and helps secure the network through staking.', uses: ['Running apps for lending, borrowing and trading without a middleman (DeFi)', 'The network many stablecoins and tokenized assets are issued on', 'Staking ETH to earn rewards for helping secure the network', 'NFTs and other digital collectibles'] },
+  SOL: { n: 'Solana', what: 'A smart-contract blockchain launched in 2020 that is built for high speed and very low fees.', uses: ['Low-cost payments and stablecoin transfers', 'Decentralized exchanges and trading apps', 'NFTs, games and consumer apps', 'Staking SOL to help secure the network'] },
+  XRP: { n: 'XRP', alt: ['Ripple'], what: 'The coin of the XRP Ledger, created in 2012 and closely associated with the company Ripple.', uses: ['Moving money across borders quickly and cheaply', 'A bridge between two currencies in a payment', 'Settlement between banks and payment companies'] },
+  BNB: { n: 'BNB', alt: ['Binance Coin'], what: 'The coin of BNB Chain, created in 2017 by the exchange Binance.', uses: ['Paying transaction fees on BNB Chain', 'Trading-fee discounts on Binance', 'Lending, trading and other apps built on BNB Chain'] },
+  DOGE: { n: 'Dogecoin', what: 'Started in 2013 as a joke based on an internet meme. It has no cap on supply and trades largely on community interest.', uses: ['Tipping and small payments', 'Accepted as payment by some merchants', 'Mostly traded as a sentiment-driven coin'] },
+  ADA: { n: 'Cardano', what: 'A proof-of-stake smart-contract blockchain launched in 2017 that develops its technology through peer-reviewed research.', uses: ['Staking ADA to earn rewards', 'Apps for lending and trading', 'Identity and record-keeping projects'] },
+  LINK: { n: 'Chainlink', what: 'A network of data providers, called oracles, that brings outside information such as prices onto blockchains.', uses: ['Price feeds that lending and trading apps depend on', 'Sending data and tokens between different blockchains', 'Paying the operators who supply the data', 'Proving that reserves backing a token really exist'] },
+  AVAX: { n: 'Avalanche', what: 'A smart-contract platform launched in 2020 that lets projects run their own custom blockchains.', uses: ['Lending and trading apps', 'Custom blockchains for games and institutions', 'Tokenized versions of real-world assets', 'Paying fees and staking on the network'] },
+  HYPE: { n: 'Hyperliquid', what: 'The coin of Hyperliquid, a blockchain built around a decentralized exchange for trading perpetual futures.', uses: ['Staking to help secure the Hyperliquid network', 'Paying fees on the network', 'Tied to activity on the Hyperliquid exchange'] },
+  LTC: { n: 'Litecoin', what: 'A 2011 spin-off of Bitcoin with faster transactions and a supply capped at 84 million coins.', uses: ['Everyday payments', 'Moving funds between exchanges cheaply'] },
+  BCH: { n: 'Bitcoin Cash', what: 'A 2017 split from Bitcoin that uses larger blocks to fit more transactions.', uses: ['Low-fee payments', 'Merchant payments in some regions'] },
+  XLM: { n: 'Stellar', what: 'A payments-focused blockchain launched in 2014.', uses: ['Cross-border payments and remittances', 'Issuing stablecoins and tokenized assets'] },
+  DOT: { n: 'Polkadot', what: 'A network launched in 2020 that connects many specialized blockchains so they can share security and data.', uses: ['Staking DOT to secure the network', 'Voting on network decisions', 'Running connected blockchains'] },
+  UNI: { n: 'Uniswap', what: 'The governance token of Uniswap, the largest decentralized exchange on Ethereum.', uses: ['Voting on changes to the Uniswap exchange', 'Tied to trading activity on Uniswap'] },
+  AAVE: { n: 'Aave', what: 'The token of Aave, one of the largest crypto lending and borrowing apps.', uses: ['Voting on changes to the Aave lending app', 'Staked as a backstop for the lending pools'] },
+  SHIB: { n: 'Shiba Inu', what: 'A meme coin launched in 2020 on Ethereum, inspired by Dogecoin.', uses: ['Mostly traded as a sentiment-driven coin', 'Used inside its own set of apps'] },
+  TRX: { n: 'TRON', alt: ['Tron'], what: 'A smart-contract blockchain launched in 2017, known for carrying a large share of stablecoin transfers.', uses: ['Sending stablecoins such as USDT with low fees', 'Staking to pay for network use'] },
+  SUI: { n: 'Sui', what: 'A smart-contract blockchain launched in 2023 that is designed for speed.', uses: ['Trading and lending apps', 'Games and consumer apps', 'Staking and paying fees'] }
+};
+const EVENTS = [
+  ['2026-12-09', '2:00 pm', 'Fed interest-rate decision, with new forecasts and a press conference', 'fed'],
+  ['2026-12-10', '8:30 am', 'Inflation report (CPI) for November', 'cpi'],
+  ['2027-01-08', '8:30 am', 'Jobs report for December', 'jobs'],
+  ['2027-01-13', '8:30 am', 'Inflation report (CPI) for December', 'cpi'],
+  ['2027-01-27', '2:00 pm', 'Fed interest-rate decision', 'fed'],
+  ['2027-02-05', '8:30 am', 'Jobs report for January', 'jobs'],
+  ['2027-02-11', '8:30 am', 'Inflation report (CPI) for January', 'cpi'],
+  ['2027-03-05', '8:30 am', 'Jobs report for February', 'jobs'],
+  ['2027-03-10', '8:30 am', 'Inflation report (CPI) for February', 'cpi'],
+  ['2027-03-17', '2:00 pm', 'Fed interest-rate decision', 'fed'],
+  ['2027-04-02', '8:30 am', 'Jobs report for March', 'jobs'],
+  ['2027-04-13', '8:30 am', 'Inflation report (CPI) for March', 'cpi'],
+  ['2027-04-28', '2:00 pm', 'Fed interest-rate decision', 'fed'],
+  ['2027-05-07', '8:30 am', 'Jobs report for April', 'jobs'],
+  ['2027-05-12', '8:30 am', 'Inflation report (CPI) for April', 'cpi'],
+  ['2027-06-04', '8:30 am', 'Jobs report for May', 'jobs'],
+  ['2027-06-09', '2:00 pm', 'Fed interest-rate decision', 'fed'],
+  ['2027-06-10', '8:30 am', 'Inflation report (CPI) for May', 'cpi'],
+  ['2027-07-02', '8:30 am', 'Jobs report for June', 'jobs'],
+  ['2027-07-14', '8:30 am', 'Inflation report (CPI) for June', 'cpi'],
+  ['2027-07-28', '2:00 pm', 'Fed interest-rate decision', 'fed'],
+  ['2027-09-15', '2:00 pm', 'Fed interest-rate decision', 'fed'],
+  ['2027-11-17', '2:00 pm', 'Fed interest-rate decision', 'fed']
+];
+let news = null;
+const openAbout = new Set(), view = {};
+async function loadNews() { try { const r = await fetch('news.json?t=' + Date.now()); if (!r.ok) throw 0; news = await r.json(); } catch (e) { if (!news) news = { error: true }; } render(); }
+const ago = iso => { const h = (Date.now() - new Date(iso).getTime()) / 3600000; return h < 1 ? 'just now' : h < 24 ? Math.round(h) + 'h ago' : Math.round(h / 24) + 'd ago'; };
+const safeUrl = u => /^https:\/\//.test(u) ? u : '#';
+const newsLi = x => '<li><a href="' + esc(safeUrl(x.link)) + '" target="_blank" rel="noopener">' + esc(x.title) + '</a> <span class="small">' + esc(x.source) + ' · ' + ago(x.date) + '</span></li>';
+function coinNews(c, n) {
+  if (!news || !news.crypto) return [];
+  const b = baseOf(c), f = INFO[b], names = f ? [f.n].concat(f.alt || []) : [];
+  const sym = new RegExp('\\b' + b.replace(/[^A-Z0-9]/g, '') + '\\b'), nm = names.length ? new RegExp('\\b(' + names.join('|') + ')\\b', 'i') : null;
+  return news.crypto.filter(x => sym.test(x.title) || (nm && nm.test(x.title))).slice(0, n);
+}
+function aboutBlock(c) {
+  const b = baseOf(c), f = INFO[b], hs = coinNews(c, 4);
+  const what = f ? esc(f.what) : 'No description on file for this coin yet.';
+  const uses = f ? '<ul>' + f.uses.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul>' : '<span class="small">None on file.</span>';
+  const nw = !news ? 'Loading…' : news.error ? '<span class="small">News is not available right now.</span>' : hs.length ? '<ul>' + hs.map(newsLi).join('') + '</ul>' : '<span class="small">No recent headlines mention ' + esc(b) + '.</span>';
+  return '<details class="abt"' + (openAbout.has(c) ? ' open' : '') + '><summary data-ab="' + esc(c) + '">About ' + esc(f ? f.n : b) + ': what it is, what it is used for, and news</summary><div class="cols"><div><h4>What it is</h4>' + what + '</div><div><h4>Examples of use</h4>' + uses + '</div><div><h4>Latest headlines</h4>' + nw + '</div></div></details>';
+}
+const upcoming = n => { const t = today(); return EVENTS.filter(e => e[0] >= t).slice(0, n); };
+const dayDiff = d => Math.round((new Date(d + 'T12:00:00') - new Date(today() + 'T12:00:00')) / 86400000);
+const evWhen = d => { const n = dayDiff(d); return n === 0 ? 'today' : n === 1 ? 'tomorrow' : 'in ' + n + ' days'; };
+const evDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+const TAGS = { fed: ['Fed', ''], cpi: ['Inflation', 'cpi'], jobs: ['Jobs', 'jobs'] };
+function ecoRender() {
+  el('ecoEv').innerHTML = upcoming(6).map(e => '<div class="ev"><span class="d">' + evDate(e[0]) + '</span><span><span class="tag ' + TAGS[e[3]][1] + '">' + TAGS[e[3]][0] + '</span> ' + esc(e[2]) + ' <span class="small">' + e[1] + ' ET</span></span><span class="w small">' + evWhen(e[0]) + '</span></div>').join('') || '<span class="small">No dates on file.</span>';
+  el('ecoNews').innerHTML = !news ? 'Loading…' : news.error || !news.economy ? '<span class="small">News is not available right now.</span>' : news.economy.length ? '<ul>' + news.economy.slice(0, 6).map(newsLi).join('') + '</ul>' : '<span class="small">No recent headlines.</span>';
+}
+// Scout: answers from what this page already knows
+function scCoin(q) {
+  for (const c of [...new Set(coins.map(baseOf).concat(Object.keys(INFO)))]) {
+    const f = INFO[c], names = [c].concat(f ? [f.n].concat(f.alt || []) : []);
+    for (const w of names) if (new RegExp('\\b' + w.replace(/[^A-Za-z0-9 ]/g, '') + '\\b', 'i').test(q)) return c;
+  }
+  return null;
+}
+function scStatus(b) {
+  const v = view[b], L = v.a.last, d = x => x.up === true ? 'up' : x.up === false ? 'down' : 'n/a';
+  return '<b>' + esc(b) + '</b> is at $' + fmtPrice(v.price) + ' (' + pct(v.today, 2) + ' today). Momentum: Day ' + d(L.d) + ', Week ' + d(L.w) + ', Month ' + d(L.m) + '. Signal: <b>' + v.signal + '</b>' + (v.why ? ' (' + esc(v.why) + ')' : '') + '.';
+}
+function scLevels(b) {
+  const dd = data[b]; if (!dd || !dd.bars) return '';
+  const p = dd.bars[dd.bars.length - 1].c, i = srInfo(dd, p), f = a => a.length ? a.map(x => '$' + fmtPrice(x.p) + ' (' + pct((x.p / p - 1) * 100) + ')').join(', ') : 'none found';
+  return 'Support: ' + f(i.s) + '. Resistance: ' + f(i.r) + '. Major support: ' + f(i.ms) + '. Major resistance: ' + f(i.mr) + '.';
+}
+const GLOSS = [
+  [/support/, 'Support is a price level below the current price where the coin stopped falling and turned back up before. Buyers showed up there in the past; it can still break.'],
+  [/resistance/, 'Resistance is a price level above the current price where the coin stopped rising and turned back down before. Sellers showed up there in the past; it can still break.'],
+  [/liquidat/, 'Liquidation is when an exchange force-closes a leveraged position because the loss has used up the margin. At 10x, a move of roughly 10% against you does it.'],
+  [/leverag|margin/, 'Leverage means controlling a bigger position than the money you put up, which is called margin. At 5x, $1,000 controls $5,000, so gains and losses are five times larger and a move of about 20% against you loses the whole margin.'],
+  [/momentum|supertrend|up and down|day.*week.*month/, 'Momentum here is one rule applied to daily, weekly and monthly prices: if the price is above a trailing line it is Up, below it is Down. It is the same rule as your TradingView indicator.'],
+  [/stage|early|late|\bmid\b/, 'Stage compares how long the current up-run has lasted with the typical length of past up-runs for that coin. Early is the first third, Mid is up to the typical length, Late is past it.'],
+  [/buy now/, 'BUY NOW lights up when Day, Week and Month momentum are all up and that line-up began within the number of days you set, 3 by default. It is a rule based on past prices, not a prediction.'],
+  [/\bspot\b/, 'Spot means buying the coin itself with your own money. You own it outright, there is no borrowing, and the most you can lose is what you paid.'],
+  [/\bshort\b/, 'A short is a leveraged position that gains when the price falls and loses when it rises.'],
+  [/\blong\b/, 'A long is a position that gains when the price rises.'],
+  [/stop/, 'A stop is a price you pick in advance to exit and cap the loss if the trade goes against you.'],
+  [/touch|tested/, 'Touches count how many separate times the price turned around near that level. More touches usually means more traders are watching it.'],
+  [/reward|risk/, 'Reward to risk compares what you gain if the target is hit with what you lose if the stop is hit. 2 : 1 means the possible gain is twice the possible loss.']
+];
+function scAnswer(raw) {
+  const q = raw.toLowerCase(), b = scCoin(raw), noAdvice = ' I can show you what the rules on this page say, but I can not tell you whether to buy or sell. That decision is yours.';
+  if (b) {
+    const f = INFO[b];
+    if (/\b(what is|what's|whats|about|uses?|used|do|explain)\b/.test(q) && f && !/doing|signal|price/.test(q)) return '<b>' + esc(f.n) + '</b>: ' + esc(f.what) + '<ul>' + f.uses.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul>';
+    if (/news|headline/.test(q)) { const hs = coinNews(b, 4); return hs.length ? 'Latest headlines mentioning ' + esc(b) + ':<ul>' + hs.map(newsLi).join('') + '</ul>' : 'I do not see recent headlines mentioning ' + esc(b) + '.'; }
+    if (!view[b]) return (f ? '<b>' + esc(f.n) + '</b>: ' + esc(f.what) + ' ' : '') + esc(b) + ' is not on your list, so I have no live signal for it. Add it with the box above the table and ask again.';
+    if (/support|resistance|level|floor|ceiling/.test(q)) return scLevels(b);
+    const h = view[b].a.hist, tr = h.n ? ' In the past, all three lined up ' + h.n + ' times and ' + Math.round(h.win) + '% of those ended higher (average ' + pct(h.avg) + ').' : '';
+    return scStatus(b) + ' ' + scLevels(b) + tr + (/\b(should|buy|sell|good|worth|invest|long|short)\b/.test(q) ? noAdvice : '');
+  }
+  if (/balance|portfolio|my trades|my account|how much do i/.test(q)) {
+    const acc = pfCompute(), names = Object.keys(acc); if (!names.length) return 'You have not entered any trades yet. Use My trades and balances further down the page.';
+    return 'From the entries you typed in:<ul>' + names.map(n => { const a = acc[n]; let v = a.cash; for (const c of Object.keys(a.pos)) { const p = priceOf(c); if (p !== null) v += a.pos[c].qty * p; } for (const t of a.levs) { const p = priceOf(t.coin); v += t.margin + (p === null ? 0 : Math.max(-t.margin, levPnl(t, p))); } return '<li>' + esc(n) + ': ' + money(v) + ' total, ' + money(a.cash) + ' of it cash</li>'; }).join('') + '</ul>';
+  }
+  for (const [re, txt] of GLOSS) if (/what|explain|mean|how does|define/.test(q) && re.test(q)) return txt;
+  if (/fed|fomc|rate|cpi|inflation|jobs|calendar|coming up|economy|macro|news|headline|week/.test(q)) {
+    const ev = upcoming(4), hs = news && news.economy ? news.economy.slice(0, 3) : [];
+    return 'Coming up:<ul>' + ev.map(e => '<li>' + evDate(e[0]) + ' (' + evWhen(e[0]) + '): ' + esc(e[2]) + ', ' + e[1] + ' ET</li>').join('') + '</ul>' + (hs.length ? 'Recent economy headlines:<ul>' + hs.map(newsLi).join('') + '</ul>' : '') + 'Big scheduled releases like these often move crypto prices sharply in either direction.';
+  }
+  if (/signal|what should|what to buy|which coin|best|opportunit|anything|buy|sell/.test(q)) {
+    const by = k => coins.filter(c => view[c] && view[c].rank === k), li = (t, a) => a.length ? '<li>' + t + ': ' + esc(a.join(', ')) + '</li>' : '';
+    return (by(4).length ? 'Fresh BUY NOW signals: <b>' + esc(by(4).join(', ')) + '</b>.' : 'No fresh BUY NOW signal right now.') + '<ul>' + li('All three up, already running', by(3)) + li('2 of 3 up', by(2)) + li('Wait', by(1)) + '</ul>' + noAdvice;
+  }
+  for (const [re, txt] of GLOSS) if (re.test(q)) return txt;
+  return 'I can help with:<ul><li>How a coin is doing, for example: How is ETH doing?</li><li>Support and resistance, for example: SOL levels</li><li>What a coin is, for example: What is Chainlink?</li><li>What is coming up with the Fed, inflation and jobs reports</li><li>What a term means: support, leverage, liquidation, stage</li><li>Your balance from the trades you entered</li></ul>';
+}
+function scSay(html, me) { const d = document.createElement('div'); d.className = 'scm' + (me ? ' me' : ''); if (me) d.textContent = html; else d.innerHTML = html; el('scLog').appendChild(d); el('scLog').scrollTop = el('scLog').scrollHeight; }
+function scAsk(q) { q = q.trim(); if (!q) return; scSay(q, true); let a; try { a = scAnswer(q); } catch (e) { a = 'Sorry, I could not work that one out. Try asking about a coin on your list.'; } scSay(a); }
+el('scChips').innerHTML = ['Any buy signals?', 'How is BTC doing?', 'What is coming up?', 'What is support?', 'Explain leverage'].map(c => '<button type="button">' + c + '</button>').join('');
+el('scChips').addEventListener('click', e => { if (e.target.tagName === 'BUTTON') scAsk(e.target.textContent); });
+el('scForm').addEventListener('submit', e => { e.preventDefault(); scAsk(el('scIn').value); el('scIn').value = ''; });
+const scToggle = on => { el('scBox').classList.toggle('on', on); el('scBtn').setAttribute('aria-expanded', String(on)); if (on) { if (!el('scLog').children.length) scSay('Hi, I am Scout. Ask me how a coin is doing, where its support and resistance are, what a term means, or what is coming up in the economy.'); el('scIn').focus(); } };
+el('scBtn').addEventListener('click', () => scToggle(!el('scBox').classList.contains('on')));
+el('scX').addEventListener('click', () => scToggle(false));
+el('rows').addEventListener('click', e => { const c = e.target.getAttribute && e.target.getAttribute('data-ab'); if (c) { if (openAbout.has(c)) openAbout.delete(c); else openAbout.add(c); } });
 
 function render() {
   const now = Date.now(), rows = [];
@@ -426,6 +616,7 @@ function render() {
     else if (a.aligned) { rank = 3; pill = '<span class="pill run">✓ All up, day ' + (a.alignedDays === null ? '?' : a.alignedDays) + '</span>'; why = 'Already running' + (a.openGain !== null ? ', ' + pct(a.openGain) + ' since it lined up' : ''); }
     else if (ups === 2) { rank = 2; pill = '<span class="pill watch">◐ 2 of 3 up</span>'; const miss = !a.last.d.up ? 'Day' : !a.last.w.up ? 'Week' : 'Month'; why = 'Waiting on ' + miss; }
     else { rank = 1; pill = '<span class="pill">– Wait</span>'; why = ups + ' of 3 up'; }
+    view[c] = { a, rank, price: lastBar.c, today, why, signal: ['Not enough history', 'Wait', '2 of 3 up', 'All up, already running', 'BUY NOW'][rank] };
     const h = a.hist;
     const hist = h.n ? h.n + ' times · ' + Math.round(h.win) + '% ended higher · avg ' + pct(h.avg) : 'None yet';
     rows.push({ c, rank, hot, cls: ['', 'r-wait', 'r-watch', 'r-run', 'hot'][rank], html:
@@ -452,7 +643,7 @@ function render() {
     ? '<div class="big">🔥 BUY NOW: ' + esc(hotList.join(', ')) + '</div><div class="sub">Day, Week and Month momentum all turned up within the last ' + fresh + ' day' + (fresh === 1 ? '' : 's') + '.</div>'
     : '<div class="big">No fresh buy trigger right now</div><div class="sub">' + (running.length ? 'Already all up (older line-ups): ' + esc(running.join(', ')) + '.' : 'No coin on your list has Day, Week and Month all up.') + '</div>';
   document.title = (hotList.length ? '🔥 BUY NOW: ' + hotList.join(', ') + ' · ' : '') + 'Crypto Momentum Dashboard';
-  calcSync(); pfRender();
+  calcSync(); pfRender(); ecoRender();
 }
 
 // Trade calculator
@@ -637,7 +828,7 @@ el('bySig').checked = bySignal;
 el('bySig').addEventListener('change', e => { bySignal = e.target.checked; store('mra_bysig', bySignal); render(); });
 el('reset').addEventListener('click', () => { coins = DEFAULTS.slice(); store('mra_coins', coins); render(); refresh(false); });
 el('refresh').addEventListener('click', () => refresh(false));
-render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS);
+render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000);
 </script>
 </body>
 </html>
