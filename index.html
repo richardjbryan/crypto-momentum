@@ -221,6 +221,12 @@
   .hbar { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; margin-bottom: 8px; }
   .hbar i { display: block; height: 100%; border-radius: 5px; background: linear-gradient(90deg, var(--head2), var(--head3)); }
   .hv tr.fut td { color: var(--ink2); }
+  .halt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -2px 0 12px; }
+  .hchip { border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; background: var(--bg); font-variant-numeric: tabular-nums; }
+  .hchip b { font-size: 16px; }
+  .hvd { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .hvd summary { cursor: pointer; font-weight: 650; color: var(--link); }
+  .hvd[open] summary { margin-bottom: 4px; }
 </style>
 </head>
 <body>
@@ -295,9 +301,12 @@
     <h2>Bitcoin halving clock</h2>
     <div class="small">Time until the next halving, estimated</div>
     <div class="hclock" id="halvClock" aria-live="off"></div>
+    <div class="halt" id="halvAlt"></div>
     <div id="halvMeta"></div>
-    <div class="pfw"><h3>Every halving, past and future</h3><table><thead><tr><th>#</th><th>Date</th><th class="num">Block</th><th>Reward per block</th><th class="num">BTC price then</th><th>Status</th></tr></thead><tbody id="halvRows"></tbody></table></div>
+    <details class="hvd"><summary>Every halving, past and future</summary>
+    <div class="pfw"><table><thead><tr><th>#</th><th>Date</th><th class="num">Block</th><th>Reward per block</th><th class="num">BTC price then</th><th>Status</th></tr></thead><tbody id="halvRows"></tbody></table></div>
     <p class="small" style="margin-bottom:0">A halving happens every 210,000 blocks, not on a fixed date. Future dates assume one block every 10 minutes from the current block count, so they shift by days or weeks as the real pace varies, and the far ones are rough. Past dates are in UTC. Past prices are rounded approximations. Past halvings do not predict what the price does after the next one.</p>
+    </details>
   </section>
 
   <div class="sech">
@@ -726,6 +735,8 @@ const hDate = t => new Date(t).toLocaleDateString('en-US', { year: 'numeric', mo
 function halvRender(full) {
   const s = halvState(), u = (n, l) => '<div class="hu"><b>' + n + '</b><span>' + l + '</span></div>';
   el('halvClock').innerHTML = u(Math.floor(s.ms / 86400000), 'days') + u(Math.floor(s.ms % 86400000 / 3600000), 'hours') + u(Math.floor(s.ms % 3600000 / 60000), 'minutes') + u(Math.floor(s.ms % 60000 / 1000), 'seconds');
+  const hd = s.ms / 86400000, chip = (n, l) => '<span class="hchip"><b>' + n + '</b> ' + l + '</span>';
+  el('halvAlt').innerHTML = '<span class="small">The same wait as a single number:</span>' + chip((hd / 30.4375).toFixed(1), 'months') + chip((hd / 7).toFixed(1), 'weeks') + chip(Math.floor(hd).toLocaleString('en-US'), 'days');
   if (!full) return;
   const prog = Math.max(0, Math.min(100, (s.h - 840000) / 210000 * 100));
   el('halvMeta').innerHTML = '<div class="hbar" role="img" aria-label="' + prog.toFixed(1) + '% of the way from the 2024 halving to the next one"><i style="width:' + prog.toFixed(1) + '%"></i></div><div>Estimated date: <b>' + hDate(s.when) + '</b> · block ' + s.h.toLocaleString('en-US') + ' of ' + H_NEXT.toLocaleString('en-US') + ' · ' + s.left.toLocaleString('en-US') + ' blocks to go · ' + prog.toFixed(1) + '% through this cycle' + (s.est ? ' <span class="small">(block count estimated; the live count is not available right now)</span>' : '') + '</div>';
