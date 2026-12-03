@@ -227,6 +227,15 @@
   .hvd { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
   .hvd summary { cursor: pointer; font-weight: 650; color: var(--link); }
   .hvd[open] summary { margin-bottom: 4px; }
+  .ib .ig { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 10px 0 12px; }
+  .ib .it { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; background: var(--bg); }
+  .ib .it span { display: block; font-size: 12px; color: var(--ink2); }
+  .ib .it b { display: block; font-size: 20px; line-height: 1.25; font-variant-numeric: tabular-nums; }
+  .ib .it em { font-style: normal; font-size: 12px; color: var(--ink2); }
+  .ib .it.hero { color: #fff; border: 0; background: linear-gradient(140deg, var(--head1), var(--head2)); } .ib .it.hero span, .ib .it.hero em { color: #fff; opacity: .85; } .ib .it.hero b { font-size: 26px; }
+  .ib .in { color: var(--goodText); } .ib .out { color: var(--crit); }
+  .ib svg { width: 100%; max-width: 640px; height: 110px; display: block; margin: 4px 0 2px; }
+  .ib h3 { font-size: 14px; margin: 14px 0 2px; }
 </style>
 </head>
 <body>
@@ -247,6 +256,7 @@
     <button type="button" data-tab="calc">🧮 Trade calculator</button>
     <button type="button" data-tab="pf">💼 My trades and balances</button>
     <button type="button" data-tab="halv">⏳ Halving clock</button>
+    <button type="button" data-tab="ibit">🏦 BlackRock ETF</button>
   </nav>
   <section class="card calc eco panel" id="eco">
     <h2>Economy watch</h2>
@@ -309,6 +319,16 @@
     </details>
   </section>
 
+  <section class="card calc panel ib" id="ibit">
+    <h2>BlackRock Bitcoin ETF (IBIT)</h2>
+    <div class="small">What BlackRock's iShares Bitcoin Trust holds, and the money moving in and out of it</div>
+    <div id="ibitBody"><p class="small">Loading…</p></div>
+    <details class="hvd"><summary>Day by day</summary>
+    <div class="pfw"><table><thead><tr><th>Date</th><th class="num">BTC held</th><th class="num">Flow in BTC</th><th class="num">Flow in dollars</th><th class="num">Fund shares</th></tr></thead><tbody id="ibitRows"></tbody></table></div>
+    </details>
+    <p class="small" style="margin-bottom:0"><b>How it works.</b> IBIT is a fund that holds real bitcoin. When investors buy more of the fund than sellers offer, new fund shares are created and BlackRock adds bitcoin to back them: that is an inflow. When shares are handed back, bitcoin leaves the fund: an outflow. BlackRock publishes the fund's bitcoin and share count once per trading day, usually in the evening US time, and this page records it. The flow for a day is the change in share count times the bitcoin behind each share, valued at that day's price. The bitcoin balance also slips by a few coins a day because the fund's fee is paid out of it; that is not counted as an outflow. No figures on weekends or market holidays. BlackRock only publishes the latest day, so the history here starts on the first day this page recorded. Inflows show demand from fund investors; they do not predict the price.</p>
+  </section>
+
   <div class="sech">
     <h2>Your coins</h2>
   <form class="controls" id="addForm">
@@ -333,6 +353,7 @@
       <li>Prices are daily candles fetched by your browser from Coinbase (USD pairs). A coin Coinbase does not list, or has little history for, falls back to Bitstamp or Binance.US; the source is shown under each coin. The page re-checks every 5 minutes while it is open.</li>
       <li>Support and resistance are price levels where the coin turned around before. The page finds daily swing highs and lows and groups ones that sit close together. The regular levels come from the last 250 days; the major levels come from bigger turning points over about the last four years. Levels below the price are listed as support and levels above as resistance, with the distance from the current price.</li>
       <li>Bitfinex whales shows the total leveraged long and short positions that the Bitfinex exchange publishes for a coin, collected every 6 hours. The reading is Longs rising when longs grew more than 2% in 7 days, Longs falling when they shrank more than 2%, and Little change otherwise. Bitfinex publishes this for only some coins. It does not change the BUY NOW signal.</li>
+      <li>BlackRock ETF shows the bitcoin held by BlackRock’s iShares Bitcoin Trust (IBIT) and the daily inflow or outflow, recorded from the holdings BlackRock publishes each trading day. History starts on the first day the page recorded.</li>
       <li>This is a rule-based signal from past prices. It is not a prediction and not financial advice.</li>
     </ul>
   </details>
@@ -645,6 +666,7 @@ const GLOSS = [
 function scAnswer(raw) {
   const q = raw.toLowerCase(), b = scCoin(raw), noAdvice = ' I can show you what the rules on this page say, but I can not tell you whether to buy or sell. That decision is yours.';
   if (/halving|halvening/.test(q)) return halvText();
+  if (/blackrock|black rock|ibit|\betfs?\b|inflow|outflow/.test(q)) return ibitText();
   if (b) {
     const f = INFO[b];
     if (/\b(what is|what's|whats|about|uses?|used|do|explain)\b/.test(q) && f && !/doing|signal|price/.test(q)) return '<b>' + esc(f.n) + '</b>: ' + esc(f.what) + '<ul>' + f.uses.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul>';
@@ -750,6 +772,45 @@ function halvText() {
   return 'A halving cuts the reward Bitcoin miners earn for each block in half, which slows the creation of new coins. It happens every 210,000 blocks, roughly every four years. The next one is estimated for <b>' + hDate(s.when) + '</b>, about ' + Math.floor(s.ms / 86400000).toLocaleString('en-US') + ' days away, when the reward drops from 3.125 to 1.5625 BTC. Past ones were in November 2012, July 2016, May 2020 and April 2024. Open the Halving clock button at the top for the full list.';
 }
 setInterval(() => { if (tab === 'halv') halvRender(false); }, 1000);
+
+let ibit = null;
+async function loadIbit() { try { const r = await fetch('ibit.json?t=' + Date.now()); if (!r.ok) throw 0; ibit = await r.json(); } catch (e) { if (!ibit) ibit = { error: true }; } ibitRender(); }
+const iBig = v => { const a = Math.abs(v); return '$' + (a >= 1e9 ? (a / 1e9).toFixed(2) + ' billion' : a >= 1e6 ? (a / 1e6).toFixed(1) + ' million' : Math.round(a).toLocaleString('en-US')); };
+const iBtc = (v, dp) => Math.abs(v).toLocaleString('en-US', { maximumFractionDigits: dp === undefined ? 0 : dp });
+const iDay = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+function ibitInfo() {
+  const D = ibit && ibit.days; if (!D || !D.length) return null;
+  const days = D.map((x, i) => { const p = D[i - 1], fb = p ? (x.shares - p.shares) * (x.btc / x.shares) : null; return { date: x.date, btc: x.btc, mv: x.mv, shares: x.shares, fb, fu: p ? fb * (x.mv / x.btc) : null }; });
+  const last = days[days.length - 1], end = Date.parse(last.date);
+  const net = n => { const xs = days.filter(x => x.fb !== null && end - Date.parse(x.date) < n * 86400000); return xs.length ? { b: xs.reduce((a, x) => a + x.fb, 0), u: xs.reduce((a, x) => a + x.fu, 0), n: xs.length } : null; };
+  return { days, last, n7: net(7), n30: net(30), flows: days.filter(x => x.fb !== null) };
+}
+const iWord = v => Math.abs(v) < 0.5 ? 'No change' : v > 0 ? 'Inflow' : 'Outflow';
+function ibitBars(fl) {
+  const pts = fl.slice(-30), W = 640, H = 110, mid = 55, mx = Math.max(1, ...pts.map(x => Math.abs(x.fb))), bw = Math.min(28, (W - 8) / pts.length - 2);
+  let o = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Daily flow for the last ' + pts.length + ' recorded days. Bars above the line are inflows, below are outflows."><line x1="0" x2="' + W + '" y1="' + mid + '" y2="' + mid + '" stroke="var(--line)" stroke-width="1"/>';
+  pts.forEach((x, i) => { const h = Math.max(1.5, Math.abs(x.fb) / mx * 48), cx = 4 + i * (bw + 2); o += '<rect x="' + cx.toFixed(1) + '" y="' + (x.fb >= 0 ? mid - h : mid).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + h.toFixed(1) + '" rx="2" fill="var(' + (x.fb >= 0 ? '--good' : '--crit') + ')"><title>' + iDay(x.date) + ': ' + iWord(x.fb).toLowerCase() + ' ' + iBtc(x.fb) + ' BTC, ' + iBig(x.fu) + '</title></rect>'; });
+  return o + '</svg>';
+}
+function ibitRender() {
+  const box = el('ibitBody'); if (!box) return;
+  const I = ibitInfo();
+  if (!I) { box.innerHTML = '<p class="small">' + (ibit && ibit.error ? 'The BlackRock figures are not available right now. They are collected three times a day; try again later.' : 'Loading…') + '</p>'; el('ibitRows').innerHTML = ''; return; }
+  const L = I.last, t = (lab, big, sub, cls) => '<div class="it' + (cls ? ' ' + cls : '') + '"><span>' + lab + '</span><b>' + big + '</b><em>' + sub + '</em></div>';
+  const fl = (lab, v, u, sub) => t(lab, '<i style="font-style:normal" class="' + (Math.abs(v) < 0.5 ? '' : v > 0 ? 'in' : 'out') + '">' + (Math.abs(v) < 0.5 ? '0' : (v > 0 ? '+' : '−') + iBtc(v)) + ' BTC</i>', iWord(v) + (Math.abs(v) < 0.5 ? '' : ' of ' + iBig(u)) + sub);
+  const wait = lab => t(lab, '—', 'Shows once two days are recorded');
+  let h = '<div class="ig">' + t('Bitcoin held', iBtc(L.btc) + ' BTC', (L.btc / 21e6 * 100).toFixed(2) + '% of all 21 million bitcoin', 'hero') + t('Worth', iBig(L.mv), 'about $' + Math.round(L.mv / L.btc).toLocaleString('en-US') + ' per bitcoin') + t('Fund shares', (L.shares / 1e6).toLocaleString('en-US', { maximumFractionDigits: 1 }) + ' million', 'each backed by ' + (L.btc / L.shares).toFixed(6) + ' BTC') + '</div>';
+  h += '<h3>Money in and out</h3><div class="ig">' + (L.fb === null ? wait('Latest day') : fl('Latest day, ' + iDay(L.date), L.fb, L.fu, '')) + (I.n7 ? fl('Last 7 days', I.n7.b, I.n7.u, ' · ' + I.n7.n + ' trading day' + (I.n7.n === 1 ? '' : 's')) : wait('Last 7 days')) + (I.n30 ? fl('Last 30 days', I.n30.b, I.n30.u, ' · ' + I.n30.n + ' trading day' + (I.n30.n === 1 ? '' : 's') + ' recorded') : wait('Last 30 days')) + '</div>';
+  if (I.flows.length >= 2) h += ibitBars(I.flows) + '<div class="small">Each bar is one day: <span class="in">▲ green above the line is an inflow</span>, <span class="out">▼ red below is an outflow</span>. Point at a bar for the figures.</div>';
+  h += '<div class="small" style="margin-top:8px">Figures as of ' + iDay(L.date) + ', from BlackRock’s published holdings. ' + I.days.length + ' day' + (I.days.length === 1 ? '' : 's') + ' recorded so far. <a href="https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf" target="_blank" rel="noopener">BlackRock’s IBIT page ↗</a></div>';
+  box.innerHTML = h;
+  el('ibitRows').innerHTML = I.days.slice().reverse().slice(0, 120).map(x => '<tr><td>' + iDay(x.date) + '</td><td class="num">' + iBtc(x.btc, 2) + '</td><td class="num">' + (x.fb === null ? 'first day' : '<span class="' + (Math.abs(x.fb) < 0.5 ? '' : x.fb > 0 ? 'in' : 'out') + '">' + (Math.abs(x.fb) < 0.5 ? '0' : (x.fb > 0 ? '+' : '−') + iBtc(x.fb)) + '</span>') + '</td><td class="num">' + (x.fb === null ? '' : Math.abs(x.fb) < 0.5 ? '$0' : (x.fu > 0 ? '+' : '−') + iBig(x.fu)) + '</td><td class="num">' + x.shares.toLocaleString('en-US') + '</td></tr>').join('');
+}
+function ibitText() {
+  const I = ibitInfo(); if (!I) return 'The BlackRock figures have not loaded yet. Open the BlackRock ETF tab at the top in a moment.';
+  const L = I.last, f = (lab, b, u) => lab + ': ' + (Math.abs(b) < 0.5 ? 'no change' : '<b>' + iWord(b).toLowerCase() + '</b> of ' + iBtc(b) + ' BTC (' + iBig(u) + ')');
+  return 'BlackRock’s Bitcoin fund (IBIT) held <b>' + iBtc(L.btc) + ' BTC</b>, worth ' + iBig(L.mv) + ', as of ' + iDay(L.date) + '. ' + (L.fb === null ? 'Flows will show once a second day is recorded.' : f('Latest day', L.fb, L.fu) + (I.n7 ? '. ' + f('Last 7 days', I.n7.b, I.n7.u) : '') + (I.n30 ? '. ' + f('Last 30 days', I.n30.b, I.n30.u) : '') + '.') + ' An inflow means investors put new money into the fund and it added bitcoin. It shows demand; it does not predict the price. The BlackRock ETF tab at the top has the details.';
+}
 
 let tab = load('mra_tab', 'eco'), openCoin = load('mra_open', null), justOpened = null;
 const lastPx = {}, seenCoin = new Set();
@@ -1006,7 +1067,7 @@ el('bySig').checked = bySignal;
 el('bySig').addEventListener('change', e => { bySignal = e.target.checked; store('mra_bysig', bySignal); render(); });
 el('reset').addEventListener('click', () => { coins = DEFAULTS.slice(); store('mra_coins', coins); render(); refresh(false); });
 el('refresh').addEventListener('click', () => refresh(false));
-render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000); loadWhales(); setInterval(loadWhales, 60 * 60 * 1000); halvRender(true); loadTip(); setInterval(loadTip, 10 * 60 * 1000);
+render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000); loadWhales(); setInterval(loadWhales, 60 * 60 * 1000); halvRender(true); loadTip(); setInterval(loadTip, 10 * 60 * 1000); loadIbit(); setInterval(loadIbit, 60 * 60 * 1000);
 </script>
 </body>
 </html>
