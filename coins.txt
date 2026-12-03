@@ -1,10 +1,9 @@
-# One coin per line. Edit this list to change which coins the daily email covers.
+# One coin per line. This list is used by the twice-daily email, and by the dashboard on a device that has no saved list yet.
 BTC
 ETH
 SOL
 XRP
 BNB
-DOGE
-ADA
-LINK
 AVAX
+HYPE
+ZEC
