@@ -1,0 +1,27 @@
+name: Record BlackRock Bitcoin ETF holdings
+
+on:
+  schedule:
+    - cron: '23 3,11,19 * * *'   # three times a day; a new day is recorded once BlackRock publishes it
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ibit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node ibit.mjs
+      - name: Save holdings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ibit.json
+          git diff --cached --quiet || git commit -m "Record BlackRock Bitcoin ETF holdings"
+          git pull --rebase
+          git push
