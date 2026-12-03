@@ -214,6 +214,13 @@
   .wh .wg { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px 18px; align-items: start; margin-bottom: 8px; }
   .wh .v { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; } .wh .v span { display: block; font-size: 12px; font-weight: 400; color: var(--ink2); }
   .wh svg { width: 100%; max-width: 240px; height: 46px; display: block; }
+  .hclock { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0 12px; }
+  .hu { min-width: 92px; padding: 12px 14px; border-radius: 12px; color: #fff; text-align: center; background: linear-gradient(140deg, var(--head1), var(--head2)); }
+  .hu b { display: block; font-size: 30px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .hu span { font-size: 12px; opacity: .85; }
+  .hbar { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; margin-bottom: 8px; }
+  .hbar i { display: block; height: 100%; border-radius: 5px; background: linear-gradient(90deg, var(--head2), var(--head3)); }
+  .hv tr.fut td { color: var(--ink2); }
 </style>
 </head>
 <body>
@@ -233,6 +240,7 @@
     <button type="button" data-tab="eco">📰 News and calendar</button>
     <button type="button" data-tab="calc">🧮 Trade calculator</button>
     <button type="button" data-tab="pf">💼 My trades and balances</button>
+    <button type="button" data-tab="halv">⏳ Halving clock</button>
   </nav>
   <section class="card calc eco panel" id="eco">
     <h2>Economy watch</h2>
@@ -281,6 +289,15 @@
     <div id="pfTables"></div>
     <div class="controls" style="margin-top:14px"><button type="button" id="pfExport">Download backup</button><label>Restore from backup <input type="file" id="pfImport" accept=".json,application/json"></label></div>
     <p class="small">Your entries are saved only in this browser on this device; nothing is sent anywhere, and the page never connects to an exchange. Clearing browser data erases them, so download a backup now and then. Balances come from what you type in: record a deposit first so cash does not show as negative. Leveraged values are estimates that leave out funding costs.</p>
+  </section>
+
+  <section class="card calc panel hv" id="halv">
+    <h2>Bitcoin halving clock</h2>
+    <div class="small">Time until the next halving, estimated</div>
+    <div class="hclock" id="halvClock" aria-live="off"></div>
+    <div id="halvMeta"></div>
+    <div class="pfw"><h3>Every halving, past and future</h3><table><thead><tr><th>#</th><th>Date</th><th class="num">Block</th><th>Reward per block</th><th class="num">BTC price then</th><th>Status</th></tr></thead><tbody id="halvRows"></tbody></table></div>
+    <p class="small" style="margin-bottom:0">A halving happens every 210,000 blocks, not on a fixed date. Future dates assume one block every 10 minutes from the current block count, so they shift by days or weeks as the real pace varies, and the far ones are rough. Past dates are in UTC. Past prices are rounded approximations. Past halvings do not predict what the price does after the next one.</p>
   </section>
 
   <div class="sech">
@@ -618,6 +635,7 @@ const GLOSS = [
 ];
 function scAnswer(raw) {
   const q = raw.toLowerCase(), b = scCoin(raw), noAdvice = ' I can show you what the rules on this page say, but I can not tell you whether to buy or sell. That decision is yours.';
+  if (/halving|halvening/.test(q)) return halvText();
   if (b) {
     const f = INFO[b];
     if (/\b(what is|what's|whats|about|uses?|used|do|explain)\b/.test(q) && f && !/doing|signal|price/.test(q)) return '<b>' + esc(f.n) + '</b>: ' + esc(f.what) + '<ul>' + f.uses.map(u => '<li>' + esc(u) + '</li>').join('') + '</ul>';
@@ -689,6 +707,39 @@ function whaleText(b) {
 }
 
 // Tool tabs and coin tiles
+// Bitcoin halving clock
+const HALV = [[210000, '2012-11-28', 50, 25, 12], [420000, '2016-07-09', 25, 12.5, 650], [630000, '2020-05-11', 12.5, 6.25, 8600], [840000, '2024-04-20', 6.25, 3.125, 64000]];
+const H_NEXT = 1050000, H_LAST_T = Date.UTC(2024, 3, 20, 0, 9), H_BLOCK_MS = 600000;
+let tipH = null, tipAt = 0;
+async function loadTip() {
+  for (const u of ['https://mempool.space/api/blocks/tip/height', 'https://blockstream.info/api/blocks/tip/height']) {
+    try { const r = await fetch(u); if (!r.ok) continue; const n = parseInt(await r.text(), 10); if (n > 840000 && n < H_NEXT + 210000) { tipH = n; tipAt = Date.now(); break; } } catch (e) {}
+  }
+  halvRender(true);
+}
+function halvState() {
+  const now = Date.now(), est = tipH === null, h = est ? Math.min(H_NEXT - 1, 840000 + Math.floor((now - H_LAST_T) / H_BLOCK_MS)) : tipH;
+  const left = Math.max(0, H_NEXT - h), when = (est ? now : tipAt) + left * H_BLOCK_MS;
+  return { now, est, h, left, when, ms: Math.max(0, when - now) };
+}
+const hDate = t => new Date(t).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+function halvRender(full) {
+  const s = halvState(), u = (n, l) => '<div class="hu"><b>' + n + '</b><span>' + l + '</span></div>';
+  el('halvClock').innerHTML = u(Math.floor(s.ms / 86400000), 'days') + u(Math.floor(s.ms % 86400000 / 3600000), 'hours') + u(Math.floor(s.ms % 3600000 / 60000), 'minutes') + u(Math.floor(s.ms % 60000 / 1000), 'seconds');
+  if (!full) return;
+  const prog = Math.max(0, Math.min(100, (s.h - 840000) / 210000 * 100));
+  el('halvMeta').innerHTML = '<div class="hbar" role="img" aria-label="' + prog.toFixed(1) + '% of the way from the 2024 halving to the next one"><i style="width:' + prog.toFixed(1) + '%"></i></div><div>Estimated date: <b>' + hDate(s.when) + '</b> · block ' + s.h.toLocaleString('en-US') + ' of ' + H_NEXT.toLocaleString('en-US') + ' · ' + s.left.toLocaleString('en-US') + ' blocks to go · ' + prog.toFixed(1) + '% through this cycle' + (s.est ? ' <span class="small">(block count estimated; the live count is not available right now)</span>' : '') + '</div>';
+  const rw = v => (+v.toFixed(8)).toString() + ' BTC';
+  let rows = HALV.map((x, i) => '<tr><td>' + (i + 1) + '</td><td>' + hDate(x[1] + 'T12:00:00') + '</td><td class="num">' + x[0].toLocaleString('en-US') + '</td><td>' + rw(x[2]) + ' → ' + rw(x[3]) + '</td><td class="num">about $' + x[4].toLocaleString('en-US') + '</td><td>Happened</td></tr>').join('');
+  for (let k = 0; k < 4; k++) { const blk = H_NEXT + k * 210000, t = s.when + k * 210000 * H_BLOCK_MS, a = 3.125 / Math.pow(2, k); rows += '<tr class="fut"><td>' + (5 + k) + '</td><td>' + (k === 0 ? 'about ' + hDate(t) : 'around ' + new Date(t).toLocaleDateString('en-US', { year: 'numeric', month: 'long' })) + '</td><td class="num">' + blk.toLocaleString('en-US') + '</td><td>' + rw(a) + ' → ' + rw(a / 2) + '</td><td class="num">-</td><td>' + (k === 0 ? 'Next' : 'Estimate') + '</td></tr>'; }
+  el('halvRows').innerHTML = rows;
+}
+function halvText() {
+  const s = halvState();
+  return 'A halving cuts the reward Bitcoin miners earn for each block in half, which slows the creation of new coins. It happens every 210,000 blocks, roughly every four years. The next one is estimated for <b>' + hDate(s.when) + '</b>, about ' + Math.floor(s.ms / 86400000).toLocaleString('en-US') + ' days away, when the reward drops from 3.125 to 1.5625 BTC. Past ones were in November 2012, July 2016, May 2020 and April 2024. Open the Halving clock button at the top for the full list.';
+}
+setInterval(() => { if (tab === 'halv') halvRender(false); }, 1000);
+
 let tab = load('mra_tab', 'eco'), openCoin = load('mra_open', null), justOpened = null;
 const lastPx = {}, seenCoin = new Set();
 function tabSync() { for (const b of el('tabs').children) { const k = b.getAttribute('data-tab'), on = k === tab; b.classList.toggle('on', on); b.setAttribute('aria-expanded', String(on)); el(k).classList.toggle('on', on); } }
@@ -944,7 +995,7 @@ el('bySig').checked = bySignal;
 el('bySig').addEventListener('change', e => { bySignal = e.target.checked; store('mra_bysig', bySignal); render(); });
 el('reset').addEventListener('click', () => { coins = DEFAULTS.slice(); store('mra_coins', coins); render(); refresh(false); });
 el('refresh').addEventListener('click', () => refresh(false));
-render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000); loadWhales(); setInterval(loadWhales, 60 * 60 * 1000);
+render(); refresh(true); setInterval(() => refresh(false), REFRESH_MS); loadNews(); setInterval(loadNews, 30 * 60 * 1000); loadWhales(); setInterval(loadWhales, 60 * 60 * 1000); halvRender(true); loadTip(); setInterval(loadTip, 10 * 60 * 1000);
 </script>
 </body>
 </html>
