@@ -88,6 +88,14 @@
   details { margin-top: 16px; color: var(--ink2); font-size: 13px; }
   details p, details li { max-width: 80ch; }
   .err { color: var(--crit); }
+  :root { --link: #5b21b6; }
+  @media (prefers-color-scheme: dark) { :root { --link: #c4b5fd; } }
+  tr.hs td { border-bottom: 0; padding-bottom: 4px; }
+  tr.sr td { padding-top: 0; white-space: normal; }
+  .srw { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 12.5px; padding-left: 40px; align-items: baseline; }
+  .srw b.s-sup { color: var(--goodText); } .srw b.s-res { color: var(--crit); }
+  .srw .small { font-size: 11.5px; }
+  .srw a.tv { margin-left: auto; color: var(--link); font-weight: 600; white-space: nowrap; }
   .calc { margin-top: 16px; padding: 16px; overflow: visible; }
   .calc h2 { font-size: 17px; margin: 0 0 10px; }
   .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
@@ -192,6 +200,7 @@
       <li>Stage (Early / Mid / Late) compares how long the current up-run has lasted with the typical length of that coin's past up-runs on that timeframe.</li>
       <li>"Past times all three lined up" counts every earlier line-up for that coin and the price change from the day it began to the day it ended, using only what was known on each day.</li>
       <li>Prices are daily candles fetched by your browser from Coinbase (USD pairs). A coin Coinbase does not list, or has little history for, falls back to Bitstamp or Binance.US; the source is shown under each coin. The page re-checks every 5 minutes while it is open.</li>
+      <li>Support and resistance are price levels where the coin turned around before. The page finds daily swing highs and lows and groups ones that sit close together. The regular levels come from the last 250 days; the major levels come from bigger turning points over about the last four years. Levels below the price are listed as support and levels above as resistance, with the distance from the current price.</li>
       <li>This is a rule-based signal from past prices. It is not a prediction and not financial advice.</li>
     </ul>
   </details>
@@ -354,6 +363,33 @@ function tfCell(x, unit) {
   return '<span class="tf ' + (x.up ? 'up' : 'down') + '">' + (x.up ? '▲ Up' : '▼ Down') + '</span>' + (sub ? '<div class="small">' + esc(sub) + '</div>' : '');
 }
 
+// Support and resistance: clusters of daily swing highs and lows
+function srLevels(bars, k, look, tol) {
+  const b = bars.slice(-look), pts = [];
+  for (let i = k; i < b.length - k; i++) {
+    let hi = true, lo = true;
+    for (let j = i - k; j <= i + k; j++) { if (b[j].h > b[i].h) hi = false; if (b[j].l < b[i].l) lo = false; }
+    if (hi) pts.push(b[i].h);
+    if (lo) pts.push(b[i].l);
+  }
+  pts.sort((x, y) => x - y);
+  const out = [];
+  for (const p of pts) { const c = out[out.length - 1]; if (c && p <= c.p * (1 + tol)) { c.p = (c.p * c.n + p) / (c.n + 1); c.n++; } else out.push({ p, n: 1 }); }
+  return out;
+}
+function srInfo(d, price) {
+  if (!d.sr || d.srN !== d.bars.length) { let ath = 0; for (const b of d.bars) if (b.h > ath) ath = b.h; d.sr = { near: srLevels(d.bars, 5, 250, 0.015), major: srLevels(d.bars, 20, 1500, 0.03), ath }; d.srN = d.bars.length; }
+  const below = (L, n) => L.filter(x => x.p < price).sort((a, b) => b.p - a.p).slice(0, n), above = (L, n) => L.filter(x => x.p > price).sort((a, b) => a.p - b.p).slice(0, n);
+  return { s: below(d.sr.near, 2), r: above(d.sr.near, 2), ms: below(d.sr.major, 1), mr: above(d.sr.major, 1), ath: d.sr.ath };
+}
+function srRow(c, d, price) {
+  const b = baseOf(c), i = srInfo(d, price);
+  const lvl = x => '$' + fmtPrice(x.p) + ' <span class="small">(' + pct((x.p / price - 1) * 100) + (x.n > 1 ? ', tested ' + x.n + ' times' : '') + ')</span>';
+  const j = a => a.length ? a.map(lvl).join(' · ') : '<span class="small">none found</span>';
+  const tv = { 'Coinbase': 'COINBASE:' + b + 'USD', 'Bitstamp': 'BITSTAMP:' + b + 'USD', 'Binance.US': 'BINANCEUS:' + b + 'USDT' }[d.src.name] || b + 'USD';
+  return '<div class="srw"><span><b class="s-sup">Support</b> ' + j(i.s) + '</span><span><b class="s-res">Resistance</b> ' + j(i.r) + '</span><span><b class="s-sup">Major support</b> ' + j(i.ms) + '</span><span><b class="s-res">Major resistance</b> ' + (i.mr.length ? j(i.mr) : '<span class="small">none above the price; all-time high $' + fmtPrice(i.ath) + '</span>') + '</span><a class="tv" href="https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(tv) + '" target="_blank" rel="noopener">' + esc(b) + ' chart on TradingView ↗</a></div>';
+}
+
 function render() {
   const now = Date.now(), rows = [];
   for (const c of coins) {
@@ -379,10 +415,10 @@ function render() {
       '<td class="num ' + (today > 0 ? 'pos' : today < 0 ? 'neg' : '') + '">' + pct(today, 2) + '</td>' +
       '<td>' + tfCell(a.last && a.last.d, 'd') + '</td><td>' + tfCell(a.last && a.last.w, 'wk') + '</td><td>' + tfCell(a.last && a.last.m, 'mo') + '</td>' +
       '<td>' + pill + '<div class="small">' + esc(why) + '</div></td>' +
-      '<td class="small wrap">' + esc(hist) + '</td>' });
+      '<td class="small wrap">' + esc(hist) + '</td>', sub: srRow(c, d, lastBar.c) });
   }
   if (bySignal) rows.sort((x, y) => y.rank - x.rank || coins.indexOf(x.c) - coins.indexOf(y.c));
-  el('rows').innerHTML = rows.map(r => '<tr class="' + (r.cls || '') + '">' + r.html + '<td><button class="x mv" type="button" data-up="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' up" aria-label="Move ' + esc(r.c) + ' up">↑</button><button class="x mv" type="button" data-down="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' down" aria-label="Move ' + esc(r.c) + ' down">↓</button><button class="x" type="button" data-rm="' + esc(r.c) + '" title="Remove ' + esc(r.c) + '" aria-label="Remove ' + esc(r.c) + '">×</button></td></tr>').join('') ||
+  el('rows').innerHTML = rows.map(r => '<tr class="' + (r.cls || '') + (r.sub ? ' hs' : '') + '">' + r.html + '<td><button class="x mv" type="button" data-up="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' up" aria-label="Move ' + esc(r.c) + ' up">↑</button><button class="x mv" type="button" data-down="' + esc(r.c) + '" title="Move ' + esc(r.c) + ' down" aria-label="Move ' + esc(r.c) + ' down">↓</button><button class="x" type="button" data-rm="' + esc(r.c) + '" title="Remove ' + esc(r.c) + '" aria-label="Remove ' + esc(r.c) + '">×</button></td></tr>' + (r.sub ? '<tr class="sr ' + (r.cls || '') + '"><td colspan="9">' + r.sub + '</td></tr>' : '')).join('') ||
     '<tr><td colspan="9" class="small">No coins yet. Add one above.</td></tr>';
   const hotList = rows.filter(r => r.hot).map(r => r.c), running = rows.filter(r => r.rank === 3).map(r => r.c);
   const cnt = k => rows.filter(r => r.rank === k).length;
