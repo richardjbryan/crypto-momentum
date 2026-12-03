@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-03T19:07:47.477Z",
+ "updated": "2026-12-03T22:51:54.393Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+   "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-03T22:27:13.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-03T22:21:25.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+   "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-03T22:10:02.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+   "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+   "date": "2026-12-03T22:06:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+   "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-03T21:58:24.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+   "date": "2026-12-03T21:42:27.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+   "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+   "date": "2026-12-03T21:16:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+   "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-03T21:09:19.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+   "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+   "date": "2026-12-03T20:36:28.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+   "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-03T20:19:09.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+   "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+   "date": "2026-12-03T19:38:02.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
    "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -123,12 +189,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T13:15:52.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
    "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
    "date": "2026-12-03T12:38:49.000Z",
@@ -189,7 +249,7 @@
    "source": "Decrypt"
   },
   {
-   "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
+   "title": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
    "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
    "date": "2026-12-03T10:00:49.000Z",
    "source": "CoinDesk"
@@ -399,12 +459,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-   "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-   "date": "2026-12-02T16:00:00.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-02T15:00:00.000Z",
@@ -427,63 +481,21 @@
    "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-02T12:38:26.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Dutch cop jailed for stealing crypto using police records",
-   "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T12:13:07.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-   "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-   "date": "2026-12-02T11:56:48.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-   "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T11:05:55.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-   "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-   "date": "2026-12-02T10:53:15.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-   "link": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T10:32:23.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-   "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T09:51:47.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-   "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T08:32:09.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-   "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-   "date": "2026-12-01T22:36:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-   "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-   "date": "2026-12-01T21:46:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "date": "2026-12-03T22:50:01.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "date": "2026-12-03T21:28:10.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
    "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
@@ -542,18 +554,6 @@
    "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
    "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
    "date": "2026-11-30T11:06:32.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "date": "2026-11-30T06:43:14.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-   "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-   "date": "2026-11-28T06:00:01.000Z",
    "source": "CNBC"
   }
  ]
