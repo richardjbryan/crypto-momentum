@@ -92,10 +92,25 @@
   @media (prefers-color-scheme: dark) { :root { --link: #c4b5fd; } }
   tr.hs td { border-bottom: 0; padding-bottom: 4px; }
   tr.sr td { padding-top: 0; white-space: normal; }
-  .srw { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 12.5px; padding-left: 40px; align-items: baseline; }
-  .srw b.s-sup { color: var(--goodText); } .srw b.s-res { color: var(--crit); }
-  .srw .small { font-size: 11.5px; }
-  .srw a.tv { margin-left: auto; color: var(--link); font-weight: 600; white-space: nowrap; }
+  .srw { margin: 2px 0 8px 40px; padding: 10px 14px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); }
+  tr.hot .srw { background: var(--surface); }
+  .srbar { position: relative; height: 22px; margin: 0 4px 10px; }
+  .srbar .trk { position: absolute; left: 0; right: 0; top: 9px; height: 4px; border-radius: 2px; background: var(--line); }
+  .srbar i { position: absolute; top: 4px; width: 3px; height: 14px; border-radius: 2px; margin-left: -1.5px; }
+  .srbar i.maj { top: 1px; height: 20px; width: 5px; margin-left: -2.5px; }
+  .srbar i.sup { background: var(--good); } .srbar i.res { background: var(--crit); }
+  .srbar .px { position: absolute; top: 3px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--ink); border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--ink2); }
+  .srbar .pl { position: absolute; top: -13px; transform: translateX(-50%); font-size: 10.5px; font-weight: 700; color: var(--ink2); white-space: nowrap; }
+  .srg { display: grid; grid-template-columns: repeat(4, minmax(120px, 1fr)) auto; gap: 8px 16px; align-items: start; }
+  @media (max-width: 720px) { .srg { grid-template-columns: repeat(2, 1fr); } .srw { margin-left: 0; } }
+  .srg .k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink2); display: flex; align-items: center; gap: 6px; margin-bottom: 2px; }
+  .srg .k::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--good); }
+  .srg .res .k::before { background: var(--crit); }
+  .srg .v { font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .srg .v span { font-size: 12px; font-weight: 400; color: var(--ink2); }
+  .srg .none { font-size: 12.5px; color: var(--ink2); }
+  a.tv { align-self: center; justify-self: end; white-space: nowrap; text-decoration: none; font-weight: 600; font-size: 12.5px; color: var(--link); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; background: var(--surface); }
+  a.tv:hover { border-color: var(--link); }
   .calc { margin-top: 16px; padding: 16px; overflow: visible; }
   .calc h2 { font-size: 17px; margin: 0 0 10px; }
   .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
@@ -384,10 +399,14 @@ function srInfo(d, price) {
 }
 function srRow(c, d, price) {
   const b = baseOf(c), i = srInfo(d, price);
-  const lvl = x => '$' + fmtPrice(x.p) + ' <span class="small">(' + pct((x.p / price - 1) * 100) + (x.n > 1 ? ', tested ' + x.n + ' times' : '') + ')</span>';
-  const j = a => a.length ? a.map(lvl).join(' · ') : '<span class="small">none found</span>';
+  const all = [...i.s, ...i.r, ...i.ms, ...i.mr].map(x => x.p).concat(price), lo = Math.min(...all), hi = Math.max(...all), span = hi - lo || 1;
+  const at = p => (4 + (p - lo) / span * 92).toFixed(1) + '%';
+  const tick = (a, cls) => a.map(x => '<i class="' + cls + '" style="left:' + at(x.p) + '" title="$' + fmtPrice(x.p) + '"></i>').join('');
+  const bar = '<div class="srbar" role="img" aria-label="Where the price sits between support and resistance"><div class="trk"></div>' + tick(i.ms, 'sup maj') + tick(i.mr, 'res maj') + tick(i.s, 'sup') + tick(i.r, 'res') + '<div class="px" style="left:' + at(price) + '" title="Price now $' + fmtPrice(price) + '"></div></div>';
+  const lvl = x => '<div class="v">$' + fmtPrice(x.p) + ' <span>' + pct((x.p / price - 1) * 100) + (x.n > 1 ? ' · ' + x.n + ' touches' : '') + '</span></div>';
+  const cell = (label, a, cls, none) => '<div class="' + cls + '"><div class="k">' + label + '</div>' + (a.length ? a.map(lvl).join('') : '<div class="none">' + none + '</div>') + '</div>';
   const tv = { 'Coinbase': 'COINBASE:' + b + 'USD', 'Bitstamp': 'BITSTAMP:' + b + 'USD', 'Binance.US': 'BINANCEUS:' + b + 'USDT' }[d.src.name] || b + 'USD';
-  return '<div class="srw"><span><b class="s-sup">Support</b> ' + j(i.s) + '</span><span><b class="s-res">Resistance</b> ' + j(i.r) + '</span><span><b class="s-sup">Major support</b> ' + j(i.ms) + '</span><span><b class="s-res">Major resistance</b> ' + (i.mr.length ? j(i.mr) : '<span class="small">none above the price; all-time high $' + fmtPrice(i.ath) + '</span>') + '</span><a class="tv" href="https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(tv) + '" target="_blank" rel="noopener">' + esc(b) + ' chart on TradingView ↗</a></div>';
+  return '<div class="srw">' + bar + '<div class="srg">' + cell('Support', i.s, 'sup', 'None in the last 250 days') + cell('Resistance', i.r, 'res', 'None in the last 250 days') + cell('Major support', i.ms, 'sup', 'None found') + cell('Major resistance', i.mr, 'res', 'None above · all-time high $' + fmtPrice(i.ath)) + '<a class="tv" href="https://www.tradingview.com/chart/?symbol=' + encodeURIComponent(tv) + '" target="_blank" rel="noopener">' + esc(b) + ' chart on TradingView ↗</a></div></div>';
 }
 
 function render() {
