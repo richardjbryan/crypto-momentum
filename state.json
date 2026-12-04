@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:25:03.954Z",
+  "updated": "2026-12-04T03:34:12.066Z",
   "coins": {
     "BTC": {
       "d": "Down",
@@ -31,25 +31,19 @@
       "m": "Down",
       "signal": "Wait"
     },
-    "DOGE": {
-      "d": "Down",
-      "w": "Down",
-      "m": "Down",
-      "signal": "Wait"
-    },
-    "ADA": {
-      "d": "Down",
-      "w": "Down",
-      "m": "Down",
-      "signal": "Wait"
-    },
-    "LINK": {
-      "d": "Down",
-      "w": "Down",
-      "m": "Down",
-      "signal": "Wait"
-    },
     "AVAX": {
+      "d": "Down",
+      "w": "Down",
+      "m": "Up",
+      "signal": "Wait"
+    },
+    "HYPE": {
+      "d": "Down",
+      "w": "Up",
+      "m": "Up",
+      "signal": "2 of 3 up"
+    },
+    "ZEC": {
       "d": "Down",
       "w": "Down",
       "m": "Up",
