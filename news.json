@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-04T19:18:49.890Z",
+ "updated": "2026-12-04T22:00:08.516Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T21:48:33.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+   "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T21:18:52.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+   "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+   "date": "2026-12-04T21:05:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+   "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T20:39:45.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+   "date": "2026-12-04T20:22:40.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+   "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T20:15:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+   "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+   "date": "2026-12-04T20:06:06.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Token Terminal to acquire Artemis’ crypto data business",
+   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T19:52:10.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
    "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
@@ -411,28 +459,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-   "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-   "date": "2026-12-03T12:38:49.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-   "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T12:02:13.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
    "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
    "date": "2026-12-03T11:28:20.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-   "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T11:23:21.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
@@ -450,36 +480,6 @@
    "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
    "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
    "date": "2026-12-03T09:20:35.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-   "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T09:13:18.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T08:21:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-   "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T05:46:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-   "date": "2026-12-02T22:46:05.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-   "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-   "date": "2026-12-02T22:16:02.000Z",
    "source": "Decrypt"
   }
  ],
