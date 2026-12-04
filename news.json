@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-04T13:31:07.195Z",
+ "updated": "2026-12-04T16:13:09.562Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+   "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T16:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+   "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+   "date": "2026-12-04T15:45:42.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+   "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+   "date": "2026-12-04T15:10:31.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T13:49:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+   "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+   "date": "2026-12-04T13:32:32.000Z",
+   "source": "CoinDesk"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -57,7 +87,7 @@
    "source": "CoinDesk"
   },
   {
-   "title": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
+   "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
    "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
    "date": "2026-12-04T11:00:12.000Z",
    "source": "CoinDesk"
@@ -363,22 +393,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "South Korea delays crypto income tax for fourth time",
-   "link": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-   "date": "2026-12-03T11:18:48.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
    "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
    "date": "2026-12-03T11:11:40.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-   "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-   "date": "2026-12-03T10:27:34.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
@@ -441,18 +459,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-   "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T21:46:10.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-   "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T21:33:40.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
    "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
    "date": "2026-12-02T21:16:04.000Z",
@@ -475,15 +481,21 @@
    "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
    "date": "2026-12-02T18:36:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-   "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-   "date": "2026-12-02T17:36:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "date": "2026-12-04T15:52:20.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "date": "2026-12-04T13:57:27.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
    "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
@@ -542,18 +554,6 @@
    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
    "date": "2026-12-01T11:23:18.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "South Korea exports more than double in November as chip shipments surge 265%",
-   "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-   "date": "2026-12-01T08:27:32.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-   "date": "2026-12-01T05:07:54.000Z",
    "source": "CNBC"
   }
  ]
