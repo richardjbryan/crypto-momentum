@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-04T16:13:09.562Z",
+ "updated": "2026-12-04T19:18:49.890Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+   "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+   "date": "2026-12-04T18:44:59.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+   "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+   "date": "2026-12-04T18:15:47.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "CFTC sets out public-interest test for prediction markets",
+   "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T17:48:49.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "date": "2026-12-04T17:36:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+   "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T17:18:57.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+   "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+   "date": "2026-12-04T17:11:04.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+   "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T17:02:57.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+   "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+   "date": "2026-12-04T16:57:10.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+   "date": "2026-12-04T16:40:07.000Z",
+   "source": "CoinDesk"
+  },
   {
    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -87,7 +141,7 @@
    "source": "CoinDesk"
   },
   {
-   "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+   "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
    "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
    "date": "2026-12-04T11:00:12.000Z",
    "source": "CoinDesk"
@@ -363,22 +417,10 @@
    "source": "CoinDesk"
   },
   {
-   "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-   "link": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-   "date": "2026-12-03T12:10:56.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
    "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-03T12:02:13.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-   "date": "2026-12-03T11:48:26.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
@@ -429,18 +471,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "California becomes 14th state to sue Kalshi over sports contracts",
-   "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T01:41:54.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-   "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T23:19:29.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
    "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
    "date": "2026-12-02T22:46:05.000Z",
@@ -450,36 +480,6 @@
    "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
    "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
    "date": "2026-12-02T22:16:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-   "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-02T22:04:48.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-   "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-   "date": "2026-12-02T21:16:04.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-   "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-   "date": "2026-12-02T20:36:04.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-   "link": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-   "date": "2026-12-02T19:18:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto’s Rules",
-   "link": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
-   "date": "2026-12-02T18:36:03.000Z",
    "source": "Decrypt"
   }
  ],
