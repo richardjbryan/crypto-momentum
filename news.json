@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-05T04:15:44.498Z",
+ "updated": "2026-12-05T10:04:19.028Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+   "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+   "date": "2026-12-05T09:00:00.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-05T07:46:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
@@ -417,12 +429,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-   "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-   "date": "2026-12-03T17:03:38.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
    "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
    "date": "2026-12-03T16:58:47.000Z",
@@ -439,12 +445,6 @@
    "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
    "date": "2026-12-03T16:31:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-   "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T14:19:39.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
