@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-04T22:00:08.516Z",
+ "updated": "2026-12-05T01:36:56.297Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+   "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+   "date": "2026-12-05T01:33:03.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+   "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+   "date": "2026-12-04T23:59:34.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+   "date": "2026-12-04T23:51:40.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+   "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+   "date": "2026-12-04T23:08:22.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+   "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T22:46:06.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-04T22:28:34.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+   "date": "2026-12-04T22:06:02.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
    "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -99,7 +141,7 @@
    "source": "Decrypt"
   },
   {
-   "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+   "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
    "date": "2026-12-04T16:40:07.000Z",
    "source": "CoinDesk"
@@ -133,12 +175,6 @@
    "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
    "date": "2026-12-04T13:32:32.000Z",
    "source": "CoinDesk"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T13:27:41.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -405,18 +441,6 @@
    "source": "CoinDesk"
   },
   {
-   "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-   "link": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-   "date": "2026-12-03T15:26:36.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-   "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-   "date": "2026-12-03T14:32:11.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Sky co-founder resigns as foundation director after liquidity crunch",
    "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-03T14:19:39.000Z",
@@ -429,28 +453,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Sequoia backs new crypto trading tech platform Twilight",
-   "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-   "date": "2026-12-03T14:00:00.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
    "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
    "date": "2026-12-03T13:52:44.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-   "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T13:46:01.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-   "link": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-   "date": "2026-12-03T13:45:02.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
@@ -474,12 +480,6 @@
    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
    "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
    "date": "2026-12-03T10:12:22.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-   "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-   "date": "2026-12-03T09:20:35.000Z",
    "source": "Decrypt"
   }
  ],
