@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-05T15:56:53.754Z",
+ "updated": "2026-12-05T19:03:43.626Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "date": "2026-12-05T17:56:00.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "date": "2026-12-05T17:01:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+   "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+   "date": "2026-12-05T16:10:48.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+   "date": "2026-12-05T16:01:02.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -339,22 +363,10 @@
    "source": "CoinDesk"
   },
   {
-   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-   "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-   "date": "2026-12-04T04:53:55.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T04:52:59.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-   "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-   "date": "2026-12-04T04:16:22.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Trump signs law making data centers pay their own grid costs",
@@ -468,18 +480,6 @@
    "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
    "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
    "date": "2026-12-03T13:19:41.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-   "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-   "date": "2026-12-03T11:28:20.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-   "date": "2026-12-03T11:11:40.000Z",
    "source": "Decrypt"
   }
  ],
