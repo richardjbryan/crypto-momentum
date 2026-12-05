@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-05T13:15:04.114Z",
+ "updated": "2026-12-05T15:56:53.754Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-05T14:31:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+   "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+   "date": "2026-12-05T14:28:51.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-05T14:23:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+   "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "date": "2026-12-05T14:01:04.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
    "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
@@ -60,12 +84,6 @@
    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T22:46:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T22:28:34.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -369,12 +387,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-   "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-   "date": "2026-12-03T21:42:27.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
    "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
    "date": "2026-12-03T21:16:02.000Z",
@@ -429,12 +441,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Who gets paid when stablecoins reach Jamaica?",
-   "link": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T17:21:49.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
    "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
    "date": "2026-12-03T16:58:47.000Z",
@@ -474,12 +480,6 @@
    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
    "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
    "date": "2026-12-03T11:11:40.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-   "date": "2026-12-03T10:12:22.000Z",
    "source": "Decrypt"
   }
  ],
