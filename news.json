@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-06T15:56:53.152Z",
+ "updated": "2026-12-06T19:03:04.975Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "date": "2026-12-06T16:31:23.000Z",
+   "source": "CoinDesk"
+  },
+  {
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+   "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "date": "2026-12-06T16:01:03.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
    "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
@@ -51,7 +63,7 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "date": "2026-12-05T17:56:00.000Z",
    "source": "CoinDesk"
@@ -399,12 +411,6 @@
    "source": "CoinDesk"
   },
   {
-   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-   "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-   "date": "2026-12-04T06:05:43.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T04:52:59.000Z",
@@ -474,12 +480,6 @@
    "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
    "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
    "date": "2026-12-03T16:58:47.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "This Week, Crypto Remembered What Its Name Means",
-   "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-   "date": "2026-12-03T16:31:02.000Z",
    "source": "Decrypt"
   }
  ],
