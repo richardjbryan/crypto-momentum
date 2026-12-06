@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-06T19:03:04.975Z",
+ "updated": "2026-12-06T21:57:40.594Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+   "date": "2026-12-06T19:30:00.000Z",
+   "source": "CoinDesk"
+  },
   {
    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
    "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
@@ -403,12 +409,6 @@
    "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T07:17:55.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-   "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-   "date": "2026-12-04T06:48:07.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
