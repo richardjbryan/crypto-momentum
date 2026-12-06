@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-06T10:02:08.415Z",
+ "updated": "2026-12-06T13:10:26.335Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "date": "2026-12-06T11:37:58.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-06T10:40:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
    "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -435,12 +447,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-   "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T18:49:01.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
    "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
    "date": "2026-12-03T18:36:02.000Z",
@@ -474,12 +480,6 @@
    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
    "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
    "date": "2026-12-03T13:52:44.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-   "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-   "date": "2026-12-03T13:19:41.000Z",
    "source": "Decrypt"
   }
  ],
