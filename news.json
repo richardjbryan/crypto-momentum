@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-05T19:03:43.626Z",
+ "updated": "2026-12-06T10:02:08.415Z",
  "failed": [],
  "crypto": [
+  {
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-06T07:40:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
@@ -439,12 +445,6 @@
    "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
    "date": "2026-12-03T18:36:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-   "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-03T18:06:57.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
