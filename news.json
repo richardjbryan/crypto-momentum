@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-07T13:34:08.318Z",
+ "updated": "2026-12-07T16:20:07.520Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+   "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+   "date": "2026-12-07T14:37:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T14:10:09.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+   "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+   "date": "2026-12-07T13:51:41.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+   "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T13:51:07.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+   "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T13:29:45.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
    "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -87,12 +117,6 @@
    "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
    "date": "2026-12-06T15:18:20.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-06T14:20:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Payward wins conditional OCC approval for US national trust bank",
@@ -287,18 +311,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-   "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T13:01:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-   "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T12:38:40.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
    "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
    "date": "2026-12-04T12:27:35.000Z",
@@ -392,18 +404,6 @@
    "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
    "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
    "date": "2026-12-03T10:12:22.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-   "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-   "date": "2026-12-03T09:20:35.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-   "date": "2026-12-02T22:46:05.000Z",
    "source": "Decrypt"
   }
  ],
