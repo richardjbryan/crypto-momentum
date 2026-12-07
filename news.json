@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-07T04:27:58.651Z",
+ "updated": "2026-12-07T07:48:06.726Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "BN254 explained: What Ethereum’s warning means for crypto",
+   "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T06:00:11.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -284,12 +290,6 @@
    "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
    "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T04:52:59.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Trump signs law making data centers pay their own grid costs",
-   "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T00:37:19.000Z",
    "source": "Cointelegraph"
   },
   {
