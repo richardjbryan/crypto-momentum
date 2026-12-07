@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-07T01:27:40.557Z",
- "failed": [],
+ "updated": "2026-12-07T04:27:58.651Z",
+ "failed": [
+  "CoinDesk"
+ ],
  "crypto": [
   {
    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
@@ -19,18 +21,6 @@
    "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-06T23:18:18.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-   "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-   "date": "2026-12-06T19:30:00.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-   "date": "2026-12-06T16:31:23.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
@@ -87,34 +77,16 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-   "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-   "date": "2026-12-05T17:56:00.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
    "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
    "date": "2026-12-05T17:01:02.000Z",
    "source": "Decrypt"
   },
   {
-   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-   "date": "2026-12-05T16:10:48.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
    "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
    "date": "2026-12-05T16:01:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-   "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-   "date": "2026-12-05T14:28:51.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Binance announces post-quantum upgrade for blockchain security",
@@ -129,58 +101,16 @@
    "source": "Decrypt"
   },
   {
-   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-   "date": "2026-12-05T13:00:00.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
    "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-05T10:23:00.000Z",
    "source": "Cointelegraph"
   },
   {
-   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-   "link": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-   "date": "2026-12-05T09:00:00.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
    "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-05T07:46:00.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-   "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-   "date": "2026-12-05T02:11:09.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-   "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-   "date": "2026-12-05T01:33:03.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-   "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-   "date": "2026-12-04T23:59:34.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-   "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-   "date": "2026-12-04T23:51:40.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-   "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-   "date": "2026-12-04T23:08:22.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
@@ -217,12 +147,6 @@
    "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T20:39:45.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-   "date": "2026-12-04T20:22:40.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
@@ -273,12 +197,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-   "link": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-   "date": "2026-12-04T17:11:04.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
    "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T17:02:57.000Z",
@@ -289,12 +207,6 @@
    "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
    "date": "2026-12-04T16:57:10.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-   "date": "2026-12-04T16:40:07.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
@@ -309,22 +221,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-   "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-   "date": "2026-12-04T15:10:31.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
    "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T13:49:00.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-   "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-   "date": "2026-12-04T13:32:32.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -351,64 +251,16 @@
    "source": "Decrypt"
   },
   {
-   "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-   "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-   "date": "2026-12-04T12:17:26.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-   "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-   "date": "2026-12-04T11:55:07.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-   "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-   "date": "2026-12-04T11:20:46.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-   "link": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-   "date": "2026-12-04T11:01:10.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-   "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-   "date": "2026-12-04T11:00:12.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
    "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-04T10:54:21.000Z",
    "source": "Cointelegraph"
   },
   {
-   "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-   "link": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-   "date": "2026-12-04T10:45:01.000Z",
-   "source": "CoinDesk"
-  },
-  {
    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
    "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
    "date": "2026-12-04T10:36:15.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-   "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-   "date": "2026-12-04T10:27:10.000Z",
-   "source": "CoinDesk"
-  },
-  {
-   "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-   "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-   "date": "2026-12-04T09:41:21.000Z",
-   "source": "CoinDesk"
   },
   {
    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
@@ -480,6 +332,78 @@
    "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
    "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
    "date": "2026-12-03T16:58:47.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "This Week, Crypto Remembered What Its Name Means",
+   "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+   "date": "2026-12-03T16:31:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+   "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+   "date": "2026-12-03T14:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+   "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+   "date": "2026-12-03T13:52:44.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+   "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+   "date": "2026-12-03T13:19:41.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+   "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+   "date": "2026-12-03T11:28:20.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+   "date": "2026-12-03T11:11:40.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+   "date": "2026-12-03T10:12:22.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+   "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+   "date": "2026-12-03T09:20:35.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+   "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+   "date": "2026-12-02T22:46:05.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+   "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+   "date": "2026-12-02T22:16:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+   "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+   "date": "2026-12-02T21:16:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+   "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+   "date": "2026-12-02T20:36:04.000Z",
    "source": "Decrypt"
   }
  ],
