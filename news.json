@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-07T19:33:27.309Z",
+ "updated": "2026-12-07T22:13:53.652Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+   "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T22:05:31.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+   "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+   "date": "2026-12-07T21:36:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+   "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T21:21:48.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+   "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+   "date": "2026-12-07T20:33:41.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+   "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T20:21:25.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+   "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T19:56:18.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+   "date": "2026-12-07T19:33:43.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
    "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
@@ -275,22 +317,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-   "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T20:15:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
    "date": "2026-12-04T20:06:06.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Token Terminal to acquire Artemis’ crypto data business",
-   "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T19:52:10.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
@@ -305,22 +335,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "CFTC sets out public-interest test for prediction markets",
-   "link": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T17:48:49.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
    "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
    "date": "2026-12-04T17:36:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-   "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T17:18:57.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
@@ -380,24 +398,6 @@
    "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
    "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
    "date": "2026-12-03T18:36:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
-   "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-   "date": "2026-12-03T18:04:54.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-   "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-   "date": "2026-12-03T16:58:47.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "This Week, Crypto Remembered What Its Name Means",
-   "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-   "date": "2026-12-03T16:31:02.000Z",
    "source": "Decrypt"
   }
  ],
