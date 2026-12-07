@@ -1,9 +1,57 @@
 {
- "updated": "2026-12-07T16:20:07.520Z",
+ "updated": "2026-12-07T19:33:27.309Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+   "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+   "date": "2026-12-07T19:02:09.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+   "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T18:29:37.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+   "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+   "date": "2026-12-07T18:16:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+   "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+   "date": "2026-12-07T17:46:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T17:17:35.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+   "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T16:52:29.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+   "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+   "date": "2026-12-07T16:46:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+   "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+   "date": "2026-12-07T16:25:06.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
    "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
@@ -275,34 +323,16 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-   "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T17:02:57.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
    "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
    "date": "2026-12-04T16:57:10.000Z",
    "source": "Decrypt"
   },
   {
-   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-   "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T16:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
    "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
    "date": "2026-12-04T15:45:42.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T13:49:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
@@ -368,42 +398,6 @@
    "title": "This Week, Crypto Remembered What Its Name Means",
    "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
    "date": "2026-12-03T16:31:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-   "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-   "date": "2026-12-03T14:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-   "date": "2026-12-03T13:52:44.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-   "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-   "date": "2026-12-03T13:19:41.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-   "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-   "date": "2026-12-03T11:28:20.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-   "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-   "date": "2026-12-03T11:11:40.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-   "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-   "date": "2026-12-03T10:12:22.000Z",
    "source": "Decrypt"
   }
  ],
