@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-07T10:30:15.056Z",
+ "updated": "2026-12-07T13:34:08.318Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+   "link": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T13:08:46.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+   "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+   "date": "2026-12-07T11:40:49.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+   "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T11:38:28.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+   "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+   "date": "2026-12-07T11:28:35.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+   "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+   "date": "2026-12-07T10:40:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+   "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T10:36:57.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "UK targets near-final tokenized securities framework by mid-2028",
    "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -269,28 +305,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T10:54:21.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
    "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
    "date": "2026-12-04T10:36:15.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-   "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T09:40:24.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T07:52:32.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
@@ -386,24 +404,6 @@
    "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
    "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
    "date": "2026-12-02T22:46:05.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-   "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-   "date": "2026-12-02T22:16:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-   "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-   "date": "2026-12-02T21:16:04.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-   "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-   "date": "2026-12-02T20:36:04.000Z",
    "source": "Decrypt"
   }
  ],
