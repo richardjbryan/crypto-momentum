@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-08T10:20:19.710Z",
+ "updated": "2026-12-08T13:30:08.087Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "date": "2026-12-08T13:18:00.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T12:33:11.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+   "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T12:11:06.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "date": "2026-12-08T11:59:29.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+   "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T11:00:47.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "date": "2026-12-08T10:52:16.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+   "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T10:31:57.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
    "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
@@ -251,12 +293,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-06T23:18:18.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
    "date": "2026-12-06T16:01:03.000Z",
@@ -269,34 +305,16 @@
    "source": "Decrypt"
   },
   {
-   "title": "Payward wins conditional OCC approval for US national trust bank",
-   "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-06T14:08:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
    "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
    "date": "2026-12-06T14:01:02.000Z",
    "source": "Decrypt"
   },
   {
-   "title": "France’s DeFi liability proposal could leave platforms paying",
-   "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-06T14:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
    "date": "2026-12-06T11:37:58.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-   "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-06T10:40:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
@@ -381,31 +399,19 @@
    "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
    "date": "2026-12-04T10:36:15.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-   "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-   "date": "2026-12-03T22:06:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-   "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-   "date": "2026-12-03T21:16:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-   "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-   "date": "2026-12-03T20:36:28.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
    "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "date": "2026-12-08T10:00:01.000Z",
+   "date": "2026-12-08T12:37:25.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "date": "2026-12-08T12:35:41.000Z",
    "source": "CNBC"
   },
   {
@@ -466,12 +472,6 @@
    "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
    "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
    "date": "2026-12-02T09:18:21.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "date": "2026-12-02T08:28:24.000Z",
    "source": "CNBC"
   }
  ]
