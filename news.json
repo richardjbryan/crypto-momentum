@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-08T13:30:08.087Z",
+ "updated": "2026-12-08T16:16:39.385Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T15:43:28.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+   "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T15:29:27.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+   "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T14:20:01.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T14:18:07.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+   "date": "2026-12-08T14:01:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Zcash poll sees near-unanimous support for quantum security measures",
+   "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T13:43:40.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T13:30:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
    "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
@@ -68,12 +110,6 @@
    "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
    "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-08T07:43:49.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T06:00:00.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -263,36 +299,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "UK targets near-final tokenized securities framework by mid-2028",
-   "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T10:08:30.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-   "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T08:40:22.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "BN254 explained: What Ethereum’s warning means for crypto",
-   "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T06:00:11.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T00:57:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-06T23:49:31.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
    "date": "2026-12-06T16:01:03.000Z",
@@ -393,25 +399,19 @@
    "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
    "date": "2026-12-04T12:27:35.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-   "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-   "date": "2026-12-04T10:36:15.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
-   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
    "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "date": "2026-12-08T12:37:25.000Z",
+   "date": "2026-12-08T16:05:05.000Z",
    "source": "CNBC"
   },
   {
    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "date": "2026-12-08T12:35:41.000Z",
+   "date": "2026-12-08T14:32:57.000Z",
    "source": "CNBC"
   },
   {
