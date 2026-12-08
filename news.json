@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-07T22:13:53.652Z",
+ "updated": "2026-12-08T01:28:15.620Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+   "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T00:57:41.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+   "date": "2026-12-07T22:31:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin treasury firms split on strategy amid market downturn",
+   "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-07T22:18:21.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
    "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -299,22 +317,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-   "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T21:18:52.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
    "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
    "date": "2026-12-04T21:05:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-   "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T20:39:45.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
@@ -392,12 +398,6 @@
    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
    "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
    "date": "2026-12-03T19:38:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
-   "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
-   "date": "2026-12-03T18:36:02.000Z",
    "source": "Decrypt"
   }
  ],
