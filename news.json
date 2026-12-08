@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-08T07:32:18.408Z",
+ "updated": "2026-12-08T10:20:19.710Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "date": "2026-12-08T10:12:57.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T10:03:06.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T08:31:57.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T07:43:49.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -275,12 +299,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-06T07:40:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
    "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
    "date": "2026-12-05T17:01:02.000Z",
@@ -293,22 +311,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Binance announces post-quantum upgrade for blockchain security",
-   "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-05T14:23:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
    "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
    "date": "2026-12-05T14:01:04.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-05T10:23:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
@@ -393,15 +399,15 @@
    "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
    "date": "2026-12-03T20:36:28.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-   "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-   "date": "2026-12-03T19:38:02.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "date": "2026-12-08T10:00:01.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
@@ -466,12 +472,6 @@
    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
    "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
    "date": "2026-12-02T08:28:24.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-   "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-   "date": "2026-12-01T19:57:38.000Z",
    "source": "CNBC"
   }
  ]
