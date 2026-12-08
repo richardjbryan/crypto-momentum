@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-08T04:19:06.056Z",
+ "updated": "2026-12-08T07:32:18.408Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T06:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T05:57:10.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T04:57:35.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
    "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -123,12 +141,6 @@
    "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
    "date": "2026-12-07T14:37:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T14:10:09.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
@@ -296,18 +308,6 @@
    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
    "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-05T10:23:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-   "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-05T07:46:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-   "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T22:46:06.000Z",
    "source": "Cointelegraph"
   },
   {
