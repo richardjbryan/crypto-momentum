@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-08T01:28:15.620Z",
+ "updated": "2026-12-08T04:19:06.056Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+   "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T03:22:43.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -309,12 +315,6 @@
    "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
    "date": "2026-12-04T22:06:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-   "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-04T21:48:33.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
