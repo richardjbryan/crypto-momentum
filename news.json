@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-09T01:31:50.282Z",
+ "updated": "2026-12-09T04:42:21.676Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+   "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T03:20:41.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T01:27:31.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -23,7 +35,7 @@
    "source": "Decrypt"
   },
   {
-   "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+   "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
    "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-08T21:19:13.000Z",
    "source": "Cointelegraph"
@@ -275,12 +287,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-   "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T18:29:37.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
    "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
    "date": "2026-12-07T18:16:03.000Z",
@@ -291,12 +297,6 @@
    "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
    "date": "2026-12-07T17:46:04.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-   "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T17:17:35.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
@@ -411,13 +411,13 @@
   {
    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
    "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "date": "2026-12-09T01:26:03.000Z",
+   "date": "2026-12-09T03:15:59.000Z",
    "source": "CNBC"
   },
   {
    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "date": "2026-12-08T23:41:07.000Z",
+   "date": "2026-12-09T02:19:47.000Z",
    "source": "CNBC"
   },
   {
