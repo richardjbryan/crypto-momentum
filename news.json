@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-09T04:42:21.676Z",
+ "updated": "2026-12-09T07:59:27.481Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T06:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T05:44:07.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
    "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -20,12 +32,6 @@
    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
    "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-08T23:35:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T22:34:51.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -266,12 +272,6 @@
    "title": "Kalshi asks Supreme Court to hold off on sports betting case",
    "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-07T20:21:25.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-   "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T19:56:18.000Z",
    "source": "Cointelegraph"
   },
   {
