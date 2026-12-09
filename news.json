@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-09T19:16:12.479Z",
+ "updated": "2026-12-09T22:24:35.008Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+   "date": "2026-12-09T21:36:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Cypherpunk moves to shore up share price with reverse stock split",
+   "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T21:19:34.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+   "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T20:54:53.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "date": "2026-12-09T20:46:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+   "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+   "date": "2026-12-09T19:46:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+   "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+   "date": "2026-12-09T19:28:03.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
    "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
@@ -11,7 +47,7 @@
    "source": "Decrypt"
   },
   {
-   "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
+   "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
    "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-09T19:05:45.000Z",
    "source": "Cointelegraph"
@@ -89,7 +125,7 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "title": "Bitcoin’s race to post-quantum and post-AI: Will it upgrade in time?",
    "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-09T13:30:00.000Z",
    "source": "Cointelegraph"
@@ -281,18 +317,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Zcash poll sees near-unanimous support for quantum security measures",
-   "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T13:43:40.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T13:30:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
    "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
    "date": "2026-12-08T13:18:00.000Z",
@@ -381,37 +405,19 @@
    "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
    "date": "2026-12-07T13:51:41.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-   "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-   "date": "2026-12-07T11:40:49.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-   "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-   "date": "2026-12-07T11:28:35.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-   "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-   "date": "2026-12-07T10:40:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-   "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-   "date": "2026-12-06T16:01:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "date": "2026-12-09T21:38:45.000Z",
+   "source": "CNBC"
+  },
+  {
    "title": "Here is what changed in the new Fed statement",
    "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "date": "2026-12-09T19:05:13.000Z",
+   "date": "2026-12-09T19:17:00.000Z",
    "source": "CNBC"
   },
   {
@@ -472,12 +478,6 @@
    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
    "date": "2026-12-04T15:52:20.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-   "date": "2026-12-04T13:57:27.000Z",
    "source": "CNBC"
   }
  ]
