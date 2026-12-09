@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-09T16:54:08.693Z",
+ "updated": "2026-12-09T19:16:12.479Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+   "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+   "date": "2026-12-09T19:10:07.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Fed raises interest rates by 25 basis points as crypto investors eye 2027 outlook",
+   "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T19:05:45.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+   "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T18:50:41.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+   "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T18:21:30.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+   "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
+   "date": "2026-12-09T18:15:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Wall Street already has the customers crypto wants",
+   "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T17:21:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+   "date": "2026-12-09T17:19:04.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
    "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -257,40 +299,16 @@
    "source": "Decrypt"
   },
   {
-   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-   "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T12:33:11.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-   "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T12:11:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
    "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
    "date": "2026-12-08T11:59:29.000Z",
    "source": "Decrypt"
   },
   {
-   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-   "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T11:00:47.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
    "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
    "date": "2026-12-08T10:52:16.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-   "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T10:31:57.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
@@ -387,31 +405,31 @@
    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
    "date": "2026-12-06T16:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-   "date": "2026-12-06T15:18:20.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-   "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
-   "date": "2026-12-06T14:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "date": "2026-12-06T11:37:58.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
-   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+   "title": "Here is what changed in the new Fed statement",
+   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "date": "2026-12-09T19:05:13.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "date": "2026-12-09T19:00:00.000Z",
+   "source": "Federal Reserve"
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09T19:00:00.000Z",
+   "source": "Federal Reserve"
+  },
+  {
+   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "date": "2026-12-09T13:05:01.000Z",
+   "date": "2026-12-09T17:41:15.000Z",
    "source": "CNBC"
   },
   {
@@ -460,24 +478,6 @@
    "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
    "date": "2026-12-04T13:57:27.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "date": "2026-12-04T13:25:44.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-   "date": "2026-12-04T09:46:44.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "date": "2026-12-04T06:03:37.000Z",
    "source": "CNBC"
   }
  ]
