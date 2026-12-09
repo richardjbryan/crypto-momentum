@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-08T22:06:00.148Z",
+ "updated": "2026-12-09T01:31:50.282Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+   "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T23:35:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-08T22:34:51.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
@@ -92,12 +104,6 @@
    "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
    "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-08T14:20:01.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T14:18:07.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -293,12 +299,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-   "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-07T16:52:29.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
    "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
    "date": "2026-12-07T16:46:02.000Z",
@@ -409,6 +409,18 @@
  ],
  "economy": [
   {
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "date": "2026-12-09T01:26:03.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "date": "2026-12-08T23:41:07.000Z",
+   "source": "CNBC"
+  },
+  {
    "title": "Peterson: Why this could be the last boring Fed meeting",
    "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
    "date": "2026-12-08T16:05:05.000Z",
@@ -466,18 +478,6 @@
    "title": "The big November jobs report will be released Friday. Here's what to expect",
    "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
    "date": "2026-12-03T21:28:10.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-   "date": "2026-12-02T15:25:52.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-   "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-   "date": "2026-12-02T09:18:21.000Z",
    "source": "CNBC"
   }
  ]
