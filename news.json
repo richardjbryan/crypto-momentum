@@ -1,14 +1,50 @@
 {
- "updated": "2026-12-09T13:52:11.783Z",
+ "updated": "2026-12-09T16:54:08.693Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
   {
+   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T16:27:50.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+   "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+   "date": "2026-12-09T16:16:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+   "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+   "date": "2026-12-09T15:56:52.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Polymarket says secured funds and pledges top fundraising target",
+   "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T14:41:15.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T14:16:46.000Z",
+   "source": "Cointelegraph"
+  },
+  {
    "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
    "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
    "date": "2026-12-09T13:40:05.000Z",
    "source": "Decrypt"
+  },
+  {
+   "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-09T13:30:00.000Z",
+   "source": "Cointelegraph"
   },
   {
    "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
@@ -263,30 +299,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T10:03:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T08:31:57.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T07:43:49.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T05:57:10.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
    "date": "2026-12-07T22:31:03.000Z",
@@ -392,24 +404,6 @@
    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
    "date": "2026-12-06T11:37:58.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-   "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-   "date": "2026-12-05T17:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-   "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-   "date": "2026-12-05T16:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-   "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-   "date": "2026-12-05T14:01:04.000Z",
    "source": "Decrypt"
   }
  ],
