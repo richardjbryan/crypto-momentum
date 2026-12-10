@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-10T13:59:46.384Z",
+ "updated": "2026-12-10T16:47:29.978Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+   "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T16:45:07.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Aptos Labs names new CTO to lead post-quantum push",
+   "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T16:30:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+   "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+   "date": "2026-12-10T14:11:40.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+   "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+   "date": "2026-12-10T14:02:20.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
    "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
@@ -275,18 +299,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T08:20:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
-   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T05:44:07.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
    "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
    "date": "2026-12-08T21:46:03.000Z",
@@ -393,19 +405,13 @@
    "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
    "date": "2026-12-07T18:16:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-   "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-   "date": "2026-12-07T17:46:04.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "date": "2026-12-10T13:42:08.000Z",
+   "date": "2026-12-10T16:34:49.000Z",
    "source": "CNBC"
   },
   {
