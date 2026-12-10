@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:32:04.126Z",
+  "updated": "2026-12-10T03:32:57.353Z",
   "coins": {
     "BTC": {
       "d": "Down",
@@ -39,9 +39,9 @@
     },
     "HYPE": {
       "d": "Down",
-      "w": "Down",
+      "w": "Up",
       "m": "Up",
-      "signal": "Wait"
+      "signal": "2 of 3 up"
     },
     "ZEC": {
       "d": "Down",
