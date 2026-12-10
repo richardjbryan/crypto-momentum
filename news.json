@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-10T01:52:19.900Z",
+ "updated": "2026-12-10T04:58:19.296Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+   "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T03:03:46.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
    "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -296,12 +302,6 @@
    "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-08T17:01:59.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-   "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-08T16:18:59.000Z",
    "source": "Cointelegraph"
   },
   {
