@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-10T16:47:29.978Z",
+ "updated": "2026-12-10T19:39:55.260Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+   "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+   "date": "2026-12-10T19:16:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+   "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T19:01:26.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+   "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+   "date": "2026-12-10T18:36:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+   "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T17:56:41.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+   "date": "2026-12-10T17:46:30.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+   "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T17:30:39.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+   "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+   "date": "2026-12-10T17:06:15.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -275,28 +317,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-   "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T10:51:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-   "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T10:01:29.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
    "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
    "date": "2026-12-09T09:49:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T08:56:39.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
@@ -381,33 +405,21 @@
    "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
    "date": "2026-12-07T21:36:04.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-   "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-   "date": "2026-12-07T20:33:41.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-   "date": "2026-12-07T19:33:43.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-   "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-   "date": "2026-12-07T19:02:09.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-   "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-   "date": "2026-12-07T18:16:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "date": "2026-12-10T19:00:10.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "date": "2026-12-10T16:51:27.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
    "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
@@ -418,12 +430,6 @@
    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
    "date": "2026-12-10T12:52:50.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-   "date": "2026-12-10T12:00:01.000Z",
    "source": "CNBC"
   },
   {
@@ -472,12 +478,6 @@
    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
    "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
    "date": "2026-12-09T02:19:47.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "date": "2026-12-08T16:05:05.000Z",
    "source": "CNBC"
   }
  ]
