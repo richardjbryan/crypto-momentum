@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-10T19:39:55.260Z",
+ "updated": "2026-12-10T22:26:30.435Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+   "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+   "date": "2026-12-10T22:16:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T21:51:43.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+   "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T21:29:16.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "US regulators push ahead with crypto rules before Democrats take control",
+   "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T21:14:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+   "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+   "date": "2026-12-10T21:07:22.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-10T20:52:35.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+   "date": "2026-12-10T19:46:03.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
    "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
@@ -75,12 +117,6 @@
    "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
    "date": "2026-12-10T13:34:20.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T13:30:36.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
@@ -275,12 +311,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T13:30:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
    "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-09T13:30:00.000Z",
@@ -299,22 +329,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "AI anxiety and housing costs push young US adults toward speculation",
-   "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T12:59:48.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
    "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
    "date": "2026-12-09T12:06:00.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-09T11:05:16.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
@@ -387,31 +405,13 @@
    "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
    "date": "2026-12-08T10:52:16.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-   "date": "2026-12-08T10:12:57.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-   "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-   "date": "2026-12-07T22:31:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-   "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-   "date": "2026-12-07T21:36:04.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
    "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-   "date": "2026-12-10T19:00:10.000Z",
+   "date": "2026-12-10T19:51:51.000Z",
    "source": "CNBC"
   },
   {
