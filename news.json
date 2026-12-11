@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-11T13:51:52.908Z",
+ "updated": "2026-12-11T16:42:19.266Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+   "date": "2026-12-11T15:03:37.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+   "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+   "date": "2026-12-11T14:02:30.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -393,25 +405,13 @@
    "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
    "date": "2026-12-08T18:36:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-   "date": "2026-12-08T17:54:43.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
-   "date": "2026-12-08T16:17:19.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
-   "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
    "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "date": "2026-12-11T13:41:55.000Z",
+   "date": "2026-12-11T14:01:23.000Z",
    "source": "CNBC"
   },
   {
