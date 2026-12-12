@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-12T07:46:25.960Z",
+ "updated": "2026-12-12T10:30:49.963Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-12T09:13:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -272,12 +278,6 @@
    "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
    "link": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-10T12:49:50.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "US bill targets anonymous access to foreign AI hacking tools",
-   "link": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T12:06:40.000Z",
    "source": "Cointelegraph"
   },
   {
