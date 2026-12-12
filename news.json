@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-11T22:17:11.634Z",
+ "updated": "2026-12-12T07:46:25.960Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+   "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-12T06:44:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -279,12 +285,6 @@
    "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
    "date": "2026-12-10T11:41:57.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-   "link": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T11:34:16.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
