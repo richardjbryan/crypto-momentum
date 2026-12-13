@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-12T16:20:20.365Z",
+ "updated": "2026-12-13T08:09:19.741Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-13T07:07:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
@@ -279,12 +285,6 @@
    "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
    "date": "2026-12-10T13:34:20.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T13:20:33.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
