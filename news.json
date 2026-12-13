@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-13T10:37:42.022Z",
+ "updated": "2026-12-13T13:36:34.861Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-13T12:15:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -261,12 +267,6 @@
    "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
    "date": "2026-12-10T17:06:15.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T16:45:07.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
