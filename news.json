@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-13T08:09:19.741Z",
+ "updated": "2026-12-13T10:37:42.022Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-13T10:11:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -260,12 +266,6 @@
    "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
    "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-10T16:45:07.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Aptos Labs names new CTO to lead post-quantum push",
-   "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T16:30:00.000Z",
    "source": "Cointelegraph"
   },
   {
