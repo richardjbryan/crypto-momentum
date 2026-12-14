@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-13T16:17:08.664Z",
+ "updated": "2026-12-14T01:53:15.873Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T00:02:43.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+   "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-13T23:16:27.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
@@ -251,22 +263,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-   "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T17:56:41.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
    "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
    "date": "2026-12-10T17:46:30.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-   "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T17:30:39.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
@@ -409,6 +409,12 @@
  ],
  "economy": [
   {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "date": "2026-12-13T22:47:31.000Z",
+   "source": "CNBC"
+  },
+  {
    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
    "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
    "date": "2026-12-11T20:37:45.000Z",
@@ -472,12 +478,6 @@
    "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
    "date": "2026-12-09T17:41:15.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "date": "2026-12-09T03:15:59.000Z",
    "source": "CNBC"
   }
  ]
