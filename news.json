@@ -1,9 +1,57 @@
 {
- "updated": "2026-12-14T11:02:40.119Z",
+ "updated": "2026-12-14T14:02:25.398Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+   "date": "2026-12-14T13:28:36.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+   "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T13:22:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Morning Minute: Washington Turns AI on the Hackers",
+   "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
+   "date": "2026-12-14T13:03:28.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+   "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T13:00:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+   "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+   "date": "2026-12-14T12:20:45.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+   "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T11:49:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+   "date": "2026-12-14T11:28:37.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
+   "date": "2026-12-14T11:08:52.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
    "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -215,24 +263,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-   "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T02:43:27.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-   "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T00:55:47.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
-   "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T00:11:47.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
    "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
    "date": "2026-12-10T22:16:03.000Z",
@@ -375,55 +405,25 @@
    "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
    "date": "2026-12-09T13:02:58.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-   "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
-   "date": "2026-12-09T12:06:00.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-   "date": "2026-12-09T09:49:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-   "date": "2026-12-08T21:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-   "date": "2026-12-08T20:36:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
-   "date": "2026-12-08T19:46:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "date": "2026-12-14T10:53:06.000Z",
-   "source": "CNBC"
-  },
-  {
    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
    "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "date": "2026-12-14T10:25:06.000Z",
+   "date": "2026-12-14T13:10:49.000Z",
    "source": "CNBC"
   },
   {
    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
    "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "date": "2026-12-13T22:47:31.000Z",
+   "date": "2026-12-14T13:08:20.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "date": "2026-12-14T11:07:32.000Z",
    "source": "CNBC"
   },
   {
