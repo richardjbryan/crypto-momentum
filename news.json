@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-14T04:58:19.799Z",
+ "updated": "2026-12-14T08:34:25.531Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+   "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T08:13:59.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T07:36:02.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T05:54:37.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
    "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -27,12 +45,6 @@
    "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
    "date": "2026-12-13T15:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-13T14:25:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
@@ -227,22 +239,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "US regulators push ahead with crypto rules before Democrats take control",
-   "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T21:14:54.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
    "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
    "date": "2026-12-10T21:07:22.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T20:52:35.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
