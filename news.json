@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-14T01:53:15.873Z",
+ "updated": "2026-12-14T04:58:19.799Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T02:25:13.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
    "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -249,12 +255,6 @@
    "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
    "date": "2026-12-10T19:16:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-   "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T19:01:26.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
