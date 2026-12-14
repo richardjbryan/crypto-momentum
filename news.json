@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-14T08:34:25.531Z",
+ "updated": "2026-12-14T11:02:40.119Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+   "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T10:50:07.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+   "link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T10:25:49.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
    "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -221,22 +233,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-   "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T23:16:48.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
    "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
    "date": "2026-12-10T22:16:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-   "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-10T21:29:16.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
@@ -409,6 +409,18 @@
  ],
  "economy": [
   {
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "date": "2026-12-14T10:53:06.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "date": "2026-12-14T10:25:06.000Z",
+   "source": "CNBC"
+  },
+  {
    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
    "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
    "date": "2026-12-13T22:47:31.000Z",
@@ -467,18 +479,6 @@
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "date": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve"
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "date": "2026-12-09T19:00:00.000Z",
-   "source": "Federal Reserve"
-  },
-  {
-   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "date": "2026-12-09T17:41:15.000Z",
-   "source": "CNBC"
   }
  ]
 }
