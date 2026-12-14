@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-14T19:36:02.611Z",
+ "updated": "2026-12-14T22:20:32.760Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+   "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+   "date": "2026-12-14T22:09:44.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "US regulator kicks off stablecoin licensing under new federal rules",
+   "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T21:51:41.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+   "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T21:27:06.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+   "date": "2026-12-14T20:36:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+   "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T20:08:57.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+   "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+   "date": "2026-12-14T19:36:04.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
    "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
@@ -269,28 +305,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-   "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T11:08:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-   "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T10:02:35.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
    "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
    "date": "2026-12-11T10:01:56.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Washington state judge rules Coinbase staking is not a security",
-   "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T09:14:53.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
@@ -392,24 +410,6 @@
    "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
    "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
    "date": "2026-12-09T19:10:07.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-   "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-   "date": "2026-12-09T18:15:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-   "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-   "date": "2026-12-09T17:19:04.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-   "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-   "date": "2026-12-09T16:16:03.000Z",
    "source": "Decrypt"
   }
  ],
