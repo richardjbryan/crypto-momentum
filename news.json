@@ -1,9 +1,63 @@
 {
- "updated": "2026-12-15T10:55:15.035Z",
+ "updated": "2026-12-15T13:52:13.420Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+   "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+   "date": "2026-12-15T13:38:39.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+   "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T13:30:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+   "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T13:17:47.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ledger traces private key vulnerability to operating system bug",
+   "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T12:49:58.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+   "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+   "date": "2026-12-15T11:50:46.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+   "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T11:39:06.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+   "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T11:30:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+   "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+   "date": "2026-12-15T11:11:07.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "EU regulator urges crypto users to avoid unauthorized providers",
+   "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T10:57:55.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
@@ -245,46 +299,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-13T07:07:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
    "date": "2026-12-12T15:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-   "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-12T12:02:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-12T09:13:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-   "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-12T06:44:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "US lawmaker moves to block CFTC’s prediction market framework",
-   "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T21:52:25.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-   "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T21:32:38.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
@@ -381,33 +399,15 @@
    "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
    "date": "2026-12-10T13:34:20.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
-   "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
-   "date": "2026-12-10T11:41:57.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
-   "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
-   "date": "2026-12-10T10:39:26.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-   "date": "2026-12-09T21:36:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-   "date": "2026-12-09T20:46:04.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "date": "2026-12-15T13:50:28.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
@@ -472,12 +472,6 @@
    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
    "date": "2026-12-09T21:38:45.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Here is what changed in the new Fed statement",
-   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "date": "2026-12-09T19:17:00.000Z",
    "source": "CNBC"
   }
  ]
