@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-15T19:36:32.236Z",
+ "updated": "2026-12-15T22:27:30.648Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T22:02:20.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+   "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T21:47:40.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T21:10:26.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+   "date": "2026-12-15T20:46:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bank of England lays out final terms for sterling stablecoins",
+   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T20:44:48.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+   "date": "2026-12-15T20:26:28.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
@@ -311,30 +347,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-   "link": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T10:25:49.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-   "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T08:13:59.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T07:36:02.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T02:25:13.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
    "date": "2026-12-13T15:01:03.000Z",
@@ -392,18 +404,6 @@
    "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
    "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
    "date": "2026-12-10T21:07:22.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-   "date": "2026-12-10T19:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-   "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-   "date": "2026-12-10T19:16:03.000Z",
    "source": "Decrypt"
   }
  ],
