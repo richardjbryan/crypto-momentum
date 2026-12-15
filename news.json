@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:51:32.167Z",
+ "updated": "2026-12-15T04:48:24.694Z",
  "failed": [
   "CoinDesk"
  ],
@@ -405,15 +405,15 @@
    "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
    "date": "2026-12-09T19:46:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-   "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-   "date": "2026-12-09T19:28:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "date": "2026-12-15T03:30:00.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
    "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
@@ -479,12 +479,6 @@
    "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
    "date": "2026-12-09T19:17:00.000Z",
    "source": "CNBC"
-  },
-  {
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "date": "2026-12-09T19:00:00.000Z",
-   "source": "Federal Reserve"
   }
  ]
 }
