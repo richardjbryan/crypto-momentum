@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-15T04:48:24.694Z",
+ "updated": "2026-12-15T08:06:52.284Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T07:49:13.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T05:43:28.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T05:38:11.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "US states sue to block CFTC’s new prediction market rule",
    "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -14,12 +32,6 @@
    "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
    "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-14T23:39:02.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T22:52:54.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -266,18 +278,6 @@
    "title": "Ledger finds 7 more apps affected by private key vulnerability",
    "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-11T19:59:39.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T17:43:44.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-   "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T17:05:44.000Z",
    "source": "Cointelegraph"
   },
   {
