@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-14T22:20:32.760Z",
+ "updated": "2026-12-15T01:51:32.167Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "US states sue to block CFTC’s new prediction market rule",
+   "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T01:43:07.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+   "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T23:39:02.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T22:52:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+   "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+   "date": "2026-12-14T22:36:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+   "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-14T22:29:25.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
    "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
@@ -60,7 +90,7 @@
   },
   {
    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-14T17:27:42.000Z",
    "source": "Cointelegraph"
   },
@@ -152,12 +182,6 @@
    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
    "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-14T07:36:02.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T05:54:37.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -275,28 +299,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-   "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T13:15:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-   "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T12:41:31.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
    "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
    "date": "2026-12-11T12:37:49.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-   "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T11:52:08.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
@@ -404,12 +410,6 @@
    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
    "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
    "date": "2026-12-09T19:28:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-   "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-   "date": "2026-12-09T19:10:07.000Z",
    "source": "Decrypt"
   }
  ],
