@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-15T08:06:52.284Z",
+ "updated": "2026-12-15T10:55:15.035Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+   "date": "2026-12-15T10:40:27.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+   "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T09:48:27.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -275,12 +287,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Ledger finds 7 more apps affected by private key vulnerability",
-   "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-11T19:59:39.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
    "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
    "date": "2026-12-11T15:03:37.000Z",
@@ -398,12 +404,6 @@
    "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
    "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
    "date": "2026-12-09T20:46:04.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-   "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-   "date": "2026-12-09T19:46:03.000Z",
    "source": "Decrypt"
   }
  ],
