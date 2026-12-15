@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-15T13:52:13.420Z",
+ "updated": "2026-12-15T16:48:20.730Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+   "date": "2026-12-15T15:54:09.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+   "date": "2026-12-15T14:01:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T13:46:23.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Morning Minute: Will Clavicular Save Bitcoin?",
    "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
@@ -74,12 +92,6 @@
    "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
    "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-15T07:49:13.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T05:43:28.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -393,19 +405,19 @@
    "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
    "date": "2026-12-10T14:02:20.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-   "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-   "date": "2026-12-10T13:34:20.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
    "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "date": "2026-12-15T13:50:28.000Z",
+   "date": "2026-12-15T15:45:12.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "The economy isn't doing Main Street many favors",
+   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "date": "2026-12-15T14:45:59.000Z",
    "source": "CNBC"
   },
   {
@@ -466,12 +478,6 @@
    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
    "date": "2026-12-09T22:59:12.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "date": "2026-12-09T21:38:45.000Z",
    "source": "CNBC"
   }
  ]
