@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-16T03:52:10.232Z",
+ "updated": "2026-12-16T07:06:49.332Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T05:54:59.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T04:32:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
    "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -21,12 +33,6 @@
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
    "date": "2026-12-15T22:32:00.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T22:31:49.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
@@ -327,12 +333,6 @@
    "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
    "date": "2026-12-14T13:03:28.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-   "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T13:00:03.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
