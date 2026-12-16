@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-16T15:49:52.433Z",
+ "updated": "2026-12-16T18:53:58.381Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+   "date": "2026-12-16T18:19:29.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T18:17:25.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+   "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+   "date": "2026-12-16T17:15:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T16:24:15.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+   "date": "2026-12-16T16:18:09.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -263,22 +293,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-   "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T23:39:02.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
    "date": "2026-12-14T22:36:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-   "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T22:29:25.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
@@ -386,24 +404,6 @@
    "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
    "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
    "date": "2026-12-11T13:33:44.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-   "link": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-   "date": "2026-12-11T12:37:49.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-   "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-   "date": "2026-12-11T11:35:15.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-   "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-   "date": "2026-12-11T10:01:56.000Z",
    "source": "Decrypt"
   }
  ],
