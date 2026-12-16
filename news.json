@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-16T18:53:58.381Z",
+ "updated": "2026-12-16T21:49:06.524Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T21:19:53.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+   "date": "2026-12-16T20:36:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+   "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T20:20:56.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+   "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+   "date": "2026-12-16T19:46:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+   "date": "2026-12-16T19:17:12.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+   "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T18:54:11.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
@@ -275,24 +311,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T07:49:13.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T05:38:11.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "US states sue to block CFTC’s new prediction market rule",
-   "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T01:43:07.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
    "date": "2026-12-14T22:36:03.000Z",
@@ -386,24 +404,6 @@
    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
    "date": "2026-12-12T15:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-   "date": "2026-12-11T15:03:37.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-   "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-   "date": "2026-12-11T14:02:30.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-   "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-   "date": "2026-12-11T13:33:44.000Z",
    "source": "Decrypt"
   }
  ],
