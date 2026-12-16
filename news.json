@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-15T22:27:30.648Z",
+ "updated": "2026-12-16T01:23:57.904Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+   "date": "2026-12-15T22:32:00.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-15T22:31:49.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
    "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -105,12 +117,6 @@
    "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
    "date": "2026-12-15T14:01:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T13:46:23.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Morning Minute: Will Clavicular Save Bitcoin?",
@@ -399,15 +405,15 @@
    "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
    "date": "2026-12-10T22:16:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-   "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
-   "date": "2026-12-10T21:07:22.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "date": "2026-12-16T01:02:27.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "The economy isn't doing Main Street many favors",
    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
@@ -472,12 +478,6 @@
    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
    "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
    "date": "2026-12-10T12:52:50.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "date": "2026-12-09T22:59:12.000Z",
    "source": "CNBC"
   }
  ]
