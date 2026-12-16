@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-16T01:23:57.904Z",
+ "updated": "2026-12-16T03:52:10.232Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+   "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T03:29:45.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T01:55:33.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
@@ -329,12 +341,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-   "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T11:49:54.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
    "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
    "date": "2026-12-14T11:28:37.000Z",
@@ -345,12 +351,6 @@
    "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
    "date": "2026-12-14T11:08:52.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-   "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T10:50:07.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
@@ -411,7 +411,7 @@
   {
    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
    "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "date": "2026-12-16T01:02:27.000Z",
+   "date": "2026-12-16T01:30:39.000Z",
    "source": "CNBC"
   },
   {
