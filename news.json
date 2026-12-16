@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-16T13:04:54.167Z",
+ "updated": "2026-12-16T15:49:52.433Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T13:44:09.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+   "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T13:15:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T13:05:34.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+   "date": "2026-12-16T13:01:02.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
    "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -26,12 +50,6 @@
    "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
    "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-16T08:07:29.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T05:54:59.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -269,18 +287,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "US regulator kicks off stablecoin licensing under new federal rules",
-   "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T21:51:41.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-   "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T21:27:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
    "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
    "date": "2026-12-14T20:36:02.000Z",
@@ -398,12 +404,6 @@
    "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
    "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
    "date": "2026-12-11T10:01:56.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-   "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
-   "date": "2026-12-10T22:16:03.000Z",
    "source": "Decrypt"
   }
  ],
