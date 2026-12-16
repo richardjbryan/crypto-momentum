@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-16T07:06:49.332Z",
+ "updated": "2026-12-16T09:59:49.339Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T08:43:09.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+   "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T08:07:29.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -293,12 +305,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T17:27:42.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
    "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
    "date": "2026-12-14T17:21:18.000Z",
@@ -321,12 +327,6 @@
    "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
    "date": "2026-12-14T13:28:36.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-   "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T13:22:54.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Morning Minute: Washington Turns AI on the Hackers",
