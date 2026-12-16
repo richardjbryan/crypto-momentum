@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-16T09:59:49.339Z",
+ "updated": "2026-12-16T13:04:54.167Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+   "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T10:26:07.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T10:05:34.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
    "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -275,12 +287,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-   "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T20:08:57.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
    "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
    "date": "2026-12-14T19:36:04.000Z",
@@ -291,12 +297,6 @@
    "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
    "date": "2026-12-14T19:09:41.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-   "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-14T18:18:19.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
