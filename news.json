@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-17T18:54:01.639Z",
+ "updated": "2026-12-17T21:47:26.794Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+   "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+   "date": "2026-12-17T21:35:52.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Japan’s megabanks near stablecoin trading approval: Report",
+   "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T20:55:43.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "date": "2026-12-17T20:05:41.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T20:05:06.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
@@ -251,18 +275,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-   "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T03:29:45.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T01:55:33.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
    "date": "2026-12-15T22:32:00.000Z",
@@ -374,24 +386,6 @@
    "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
    "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
    "date": "2026-12-14T19:09:41.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-   "date": "2026-12-14T17:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-   "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-   "date": "2026-12-14T17:21:18.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-   "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-   "date": "2026-12-14T17:06:54.000Z",
    "source": "Decrypt"
   }
  ],
