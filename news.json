@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-17T15:49:20.917Z",
+ "updated": "2026-12-17T18:54:01.639Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+   "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+   "date": "2026-12-17T18:46:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Russia, Brazil move to close gaps in crypto regulation",
+   "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T18:45:33.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+   "date": "2026-12-17T18:01:58.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T17:35:38.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+   "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T17:12:06.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+   "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+   "date": "2026-12-17T17:06:05.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+   "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "date": "2026-12-17T16:26:58.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
    "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
@@ -227,24 +269,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T22:02:20.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-   "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T21:47:40.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T21:10:26.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
    "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
    "date": "2026-12-15T20:46:03.000Z",
@@ -368,36 +392,6 @@
    "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
    "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
    "date": "2026-12-14T17:06:54.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-   "date": "2026-12-14T16:23:12.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-   "date": "2026-12-14T13:28:36.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Washington Turns AI on the Hackers",
-   "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-   "date": "2026-12-14T13:03:28.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-   "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-   "date": "2026-12-14T12:20:45.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-   "date": "2026-12-14T11:28:37.000Z",
    "source": "Decrypt"
   }
  ],
