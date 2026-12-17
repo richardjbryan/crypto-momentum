@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-17T13:00:09.299Z",
+ "updated": "2026-12-17T15:49:20.917Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+   "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+   "date": "2026-12-17T15:27:34.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T14:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T13:20:38.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+   "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T13:13:17.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T13:00:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
    "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -32,12 +62,6 @@
    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
    "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T08:17:35.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T06:00:00.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -227,12 +251,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Bank of England lays out final terms for sterling stablecoins",
-   "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T20:44:48.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
    "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
    "date": "2026-12-15T20:26:28.000Z",
@@ -245,22 +263,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-   "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T19:10:43.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
    "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
    "date": "2026-12-15T18:46:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-   "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T18:19:39.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
@@ -393,25 +399,13 @@
    "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
    "date": "2026-12-14T11:28:37.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-   "date": "2026-12-14T11:08:52.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-   "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-   "date": "2026-12-13T15:01:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
   {
-   "title": "Bank of England holds interest rates at 4%, against expectations",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "date": "2026-12-17T12:34:42.000Z",
+   "date": "2026-12-17T15:09:51.000Z",
    "source": "CNBC"
   },
   {
