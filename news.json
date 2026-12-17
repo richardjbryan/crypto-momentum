@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-16T21:49:06.524Z",
+ "updated": "2026-12-17T01:07:32.576Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T00:44:15.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T23:54:23.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T22:18:37.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+   "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+   "date": "2026-12-16T22:15:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-16T21:44:46.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
    "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -69,12 +99,6 @@
    "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
    "date": "2026-12-16T16:18:09.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T13:44:09.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
@@ -281,34 +305,16 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-   "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T11:30:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
    "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
    "date": "2026-12-15T11:11:07.000Z",
    "source": "Decrypt"
   },
   {
-   "title": "EU regulator urges crypto users to avoid unauthorized providers",
-   "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T10:57:55.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
    "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
    "date": "2026-12-15T10:40:27.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-   "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T09:48:27.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
@@ -399,15 +405,15 @@
    "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
    "date": "2026-12-13T15:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-   "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-   "date": "2026-12-12T15:01:03.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "date": "2026-12-17T00:01:01.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
    "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
@@ -472,12 +478,6 @@
    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
    "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
    "date": "2026-12-10T16:51:27.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-   "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-   "date": "2026-12-10T12:52:50.000Z",
    "source": "CNBC"
   }
  ]
