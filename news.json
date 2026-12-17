@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-17T09:55:56.056Z",
+ "updated": "2026-12-17T13:00:09.299Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T12:30:46.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+   "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T11:39:11.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+   "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T10:51:54.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
    "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -251,18 +269,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-   "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T18:03:32.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Google Cloud shuts down blockchain node services amid institutional push",
-   "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T17:38:26.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
    "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
    "date": "2026-12-15T17:29:27.000Z",
@@ -291,12 +297,6 @@
    "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
    "date": "2026-12-15T13:38:39.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-   "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-15T13:30:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
@@ -409,6 +409,12 @@
  ],
  "economy": [
   {
+   "title": "Bank of England holds interest rates at 4%, against expectations",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "date": "2026-12-17T12:34:42.000Z",
+   "source": "CNBC"
+  },
+  {
    "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
    "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "date": "2026-12-17T08:56:23.000Z",
@@ -472,12 +478,6 @@
    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
    "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
    "date": "2026-12-11T20:37:45.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "date": "2026-12-10T22:57:36.000Z",
    "source": "CNBC"
   }
  ]
