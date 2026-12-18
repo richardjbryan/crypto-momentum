@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-18T09:55:46.788Z",
+ "updated": "2026-12-18T13:02:09.248Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Why Bitcoin's $40K Zone Is 'a Level to Watch Rather Than a Line to Defend'",
+   "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+   "date": "2026-12-18T12:55:58.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T12:00:07.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+   "date": "2026-12-18T11:40:30.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "OKX credits regulated derivatives for its European volume surge",
+   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T11:03:17.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+   "date": "2026-12-18T10:31:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T09:54:19.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
    "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -251,34 +287,16 @@
    "source": "Decrypt"
   },
   {
-   "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T18:17:25.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
    "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
    "date": "2026-12-16T17:15:02.000Z",
    "source": "Decrypt"
   },
   {
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T16:24:15.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
    "date": "2026-12-16T16:18:09.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T13:15:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
@@ -374,24 +392,6 @@
    "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
    "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
    "date": "2026-12-14T22:36:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-   "date": "2026-12-14T22:09:44.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-   "date": "2026-12-14T20:36:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-   "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-   "date": "2026-12-14T19:36:04.000Z",
    "source": "Decrypt"
   }
  ],
