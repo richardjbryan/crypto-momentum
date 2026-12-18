@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-18T07:12:05.388Z",
+ "updated": "2026-12-18T09:55:46.788Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T07:24:15.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -272,12 +278,6 @@
    "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
    "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-16T13:15:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T13:05:34.000Z",
    "source": "Cointelegraph"
   },
   {
