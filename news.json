@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-18T18:56:22.148Z",
+ "updated": "2026-12-18T21:44:26.441Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+   "date": "2026-12-18T21:36:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T21:31:21.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T21:09:22.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T20:49:01.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+   "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T20:42:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "date": "2026-12-18T19:36:02.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
@@ -257,34 +293,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-   "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T05:14:29.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "SEC staff says certain DeFi lending activities don’t require registration",
-   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T00:44:15.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Robinhood joins crypto firms seeking US national bank charters",
-   "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T23:54:23.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
    "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
    "date": "2026-12-16T22:15:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-   "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T21:44:46.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
@@ -392,12 +404,6 @@
    "title": "Morning Minute: Will Clavicular Save Bitcoin?",
    "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
    "date": "2026-12-15T13:38:39.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-   "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-   "date": "2026-12-15T11:50:46.000Z",
    "source": "Decrypt"
   }
  ],
