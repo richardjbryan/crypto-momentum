@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-18T01:06:25.003Z",
+ "updated": "2026-12-18T03:54:53.713Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T01:45:14.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -281,12 +287,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T10:05:34.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
    "date": "2026-12-15T22:32:00.000Z",
@@ -397,9 +397,9 @@
  ],
  "economy": [
   {
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "date": "2026-12-18T00:00:10.000Z",
+   "date": "2026-12-18T03:26:30.000Z",
    "source": "CNBC"
   },
   {
