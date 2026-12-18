@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-17T21:47:26.794Z",
+ "updated": "2026-12-18T01:06:25.003Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T00:18:02.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "date": "2026-12-17T22:59:41.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+   "date": "2026-12-17T22:41:13.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T22:02:28.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T21:59:21.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-17T21:44:08.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
    "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
@@ -80,12 +116,6 @@
    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T14:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T13:20:38.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -257,24 +287,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T08:43:09.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-   "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T08:07:29.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-   "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T04:32:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
    "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
    "date": "2026-12-15T22:32:00.000Z",
@@ -381,15 +393,15 @@
    "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
    "date": "2026-12-14T19:36:04.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-   "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-   "date": "2026-12-14T19:09:41.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "date": "2026-12-18T00:00:10.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -454,12 +466,6 @@
    "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
    "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
    "date": "2026-12-14T11:07:32.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "date": "2026-12-11T20:37:45.000Z",
    "source": "CNBC"
   }
  ]
