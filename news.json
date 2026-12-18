@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-18T15:46:48.474Z",
+ "updated": "2026-12-18T18:56:22.148Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "date": "2026-12-18T17:52:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+   "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T17:40:44.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "date": "2026-12-18T17:08:44.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -269,12 +287,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-   "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-16T21:19:53.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
    "date": "2026-12-16T20:36:03.000Z",
@@ -386,18 +398,6 @@
    "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
    "date": "2026-12-15T11:50:46.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-   "date": "2026-12-15T11:11:07.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-   "date": "2026-12-15T10:40:27.000Z",
    "source": "Decrypt"
   }
  ],
