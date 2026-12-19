@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-18T21:44:26.441Z",
+ "updated": "2026-12-19T01:05:43.319Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T22:05:48.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-18T21:58:56.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
@@ -57,12 +69,6 @@
    "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
    "date": "2026-12-18T17:08:44.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T14:43:56.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -284,12 +290,6 @@
    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
    "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T09:26:02.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-   "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T08:17:35.000Z",
    "source": "Cointelegraph"
   },
   {
