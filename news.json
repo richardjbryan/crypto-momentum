@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-19T01:05:43.319Z",
+ "updated": "2026-12-19T15:42:31.589Z",
  "failed": [
-  "CoinDesk"
+  "CoinDesk",
+  "Decrypt"
  ],
  "crypto": [
   {
@@ -15,12 +16,6 @@
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-18T21:58:56.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "date": "2026-12-18T21:36:02.000Z",
-   "source": "Decrypt"
   },
   {
    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
@@ -47,28 +42,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "date": "2026-12-18T19:36:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "date": "2026-12-18T17:52:03.000Z",
-   "source": "Decrypt"
-  },
-  {
    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-18T17:40:44.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "date": "2026-12-18T17:08:44.000Z",
-   "source": "Decrypt"
   },
   {
    "title": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -83,46 +60,16 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-   "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-   "date": "2026-12-18T13:18:36.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-   "date": "2026-12-18T13:07:43.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-   "date": "2026-12-18T12:55:58.000Z",
-   "source": "Decrypt"
-  },
-  {
    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-18T12:00:07.000Z",
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-   "date": "2026-12-18T11:40:30.000Z",
-   "source": "Decrypt"
-  },
-  {
    "title": "OKX credits regulated derivatives for its European volume surge",
    "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-18T11:03:17.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-   "date": "2026-12-18T10:31:02.000Z",
-   "source": "Decrypt"
   },
   {
    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
@@ -155,18 +102,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-   "date": "2026-12-17T22:59:41.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-   "date": "2026-12-17T22:41:13.000Z",
-   "source": "Decrypt"
-  },
-  {
    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T22:02:28.000Z",
@@ -179,22 +114,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
-   "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
-   "date": "2026-12-17T21:35:52.000Z",
-   "source": "Decrypt"
-  },
-  {
    "title": "Japan’s megabanks near stablecoin trading approval: Report",
    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T20:55:43.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-   "date": "2026-12-17T20:05:41.000Z",
-   "source": "Decrypt"
   },
   {
    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -203,22 +126,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-   "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-   "date": "2026-12-17T18:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
    "title": "Russia, Brazil move to close gaps in crypto regulation",
    "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T18:45:33.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-   "date": "2026-12-17T18:01:58.000Z",
-   "source": "Decrypt"
   },
   {
    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
@@ -231,24 +142,6 @@
    "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T17:12:06.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-   "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-   "date": "2026-12-17T17:06:05.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-   "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-   "date": "2026-12-17T16:26:58.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-   "date": "2026-12-17T15:27:34.000Z",
-   "source": "Decrypt"
   },
   {
    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
@@ -291,120 +184,6 @@
    "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T09:26:02.000Z",
    "source": "Cointelegraph"
-  },
-  {
-   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-   "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-   "date": "2026-12-16T22:15:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-   "date": "2026-12-16T20:36:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-   "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-   "date": "2026-12-16T19:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-   "date": "2026-12-16T19:17:12.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-   "date": "2026-12-16T18:19:29.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-   "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-   "date": "2026-12-16T17:15:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-   "date": "2026-12-16T16:18:09.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-   "date": "2026-12-16T13:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-   "date": "2026-12-15T22:32:00.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-   "date": "2026-12-15T20:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
-   "date": "2026-12-15T20:26:28.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-   "date": "2026-12-15T19:16:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-   "date": "2026-12-15T18:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-   "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-   "date": "2026-12-15T18:16:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-   "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-   "date": "2026-12-15T17:29:27.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-   "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-   "date": "2026-12-15T17:15:36.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-   "date": "2026-12-15T15:54:09.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "date": "2026-12-15T14:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-   "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-   "date": "2026-12-15T13:38:39.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
