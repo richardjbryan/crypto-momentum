@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-20T09:43:54.613Z",
+ "updated": "2026-12-20T12:57:50.590Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-20T12:15:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-20T11:53:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
    "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -26,12 +38,6 @@
    "title": "Binance restricts KuCoin transactions following EU sanctions",
    "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-18T22:05:48.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T21:58:56.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -290,12 +296,6 @@
    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
    "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-17T12:30:46.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-   "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T11:39:11.000Z",
    "source": "Cointelegraph"
   },
   {
