@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-20T12:57:50.590Z",
+ "updated": "2026-12-20T15:45:36.029Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+   "date": "2026-12-20T15:01:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "How the fight against financial crime is helping criminals",
+   "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-20T14:00:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -293,12 +305,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-   "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T12:30:46.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
    "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
    "date": "2026-12-16T22:15:02.000Z",
@@ -398,12 +404,6 @@
    "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
    "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
    "date": "2026-12-15T15:54:09.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "date": "2026-12-15T14:01:02.000Z",
    "source": "Decrypt"
   }
  ],
