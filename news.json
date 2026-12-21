@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-20T21:54:28.831Z",
+ "updated": "2026-12-21T04:00:35.948Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+   "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T03:52:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T01:32:03.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
    "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -291,18 +303,6 @@
    "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
    "date": "2026-12-17T15:27:34.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T14:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-   "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T13:13:17.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
