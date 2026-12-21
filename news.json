@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-21T18:57:54.659Z",
+ "updated": "2026-12-21T21:49:51.407Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "US Congress passes bill to ban prediction market bets on war, death",
+   "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T21:40:33.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T21:00:29.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+   "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T20:38:35.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T19:25:26.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Top 10 Best-Performing Crypto Assets of 2026",
+   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+   "date": "2026-12-21T19:01:03.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -239,12 +269,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-   "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T13:51:47.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
    "date": "2026-12-18T13:18:36.000Z",
@@ -263,34 +287,16 @@
    "source": "Decrypt"
   },
   {
-   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T12:00:07.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
    "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
    "date": "2026-12-18T11:40:30.000Z",
    "source": "Decrypt"
   },
   {
-   "title": "OKX credits regulated derivatives for its European volume surge",
-   "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T11:03:17.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
    "date": "2026-12-18T10:31:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T09:54:19.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
@@ -386,12 +392,6 @@
    "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
    "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
    "date": "2026-12-16T16:18:09.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-   "date": "2026-12-16T13:01:02.000Z",
    "source": "Decrypt"
   }
  ],
