@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-21T07:33:14.356Z",
+ "updated": "2026-12-21T10:08:20.526Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+   "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+   "date": "2026-12-21T09:50:01.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+   "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T09:00:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -281,12 +293,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-   "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-17T17:12:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
    "date": "2026-12-17T17:06:05.000Z",
@@ -398,12 +404,6 @@
    "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
    "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
    "date": "2026-12-15T17:15:36.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-   "date": "2026-12-15T15:54:09.000Z",
    "source": "Decrypt"
   }
  ],
