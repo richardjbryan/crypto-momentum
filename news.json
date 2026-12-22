@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-21T21:49:51.407Z",
+ "updated": "2026-12-22T01:11:41.595Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-22T00:25:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T23:56:36.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T23:08:15.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-21T22:20:25.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "US Congress passes bill to ban prediction market bets on war, death",
    "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -17,7 +41,7 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+   "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
    "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-21T20:38:35.000Z",
    "source": "Cointelegraph"
@@ -42,7 +66,7 @@
   },
   {
    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-   "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-21T17:42:56.000Z",
    "source": "Cointelegraph"
   },
@@ -63,12 +87,6 @@
    "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
    "date": "2026-12-21T14:28:41.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T14:08:40.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Aptos community approves post-quantum signatures with 100% support",
@@ -233,12 +251,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-   "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T20:42:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
    "date": "2026-12-18T19:36:02.000Z",
@@ -251,22 +263,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T17:40:44.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
    "date": "2026-12-18T17:08:44.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitget secures Dubai license for spot and margin crypto trading",
-   "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T14:35:31.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
