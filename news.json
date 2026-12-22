@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-22T13:06:43.724Z",
+ "updated": "2026-12-22T15:57:00.021Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+   "date": "2026-12-22T15:18:13.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+   "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-22T14:04:58.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-22T13:37:09.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-22T13:32:19.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+   "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+   "date": "2026-12-22T13:06:49.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
    "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11,7 +41,7 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Galaxy Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+   "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
    "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
    "date": "2026-12-22T12:56:57.000Z",
    "source": "Decrypt"
@@ -62,12 +92,6 @@
    "title": "Ondo founder’s mother plans to hire new CEO after court victory",
    "link": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-22T07:55:40.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T06:00:00.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -233,18 +257,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-   "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T03:52:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-   "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T01:32:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
    "date": "2026-12-20T15:01:04.000Z",
@@ -380,18 +392,6 @@
    "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
    "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
    "date": "2026-12-16T19:46:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-   "date": "2026-12-16T19:17:12.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-   "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-   "date": "2026-12-16T18:19:29.000Z",
    "source": "Decrypt"
   }
  ],
