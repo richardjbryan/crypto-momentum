@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-22T01:11:41.595Z",
+ "updated": "2026-12-22T03:57:19.670Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-22T03:36:21.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -245,12 +251,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-   "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-18T20:49:01.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
    "date": "2026-12-18T19:36:02.000Z",
@@ -397,6 +397,12 @@
  ],
  "economy": [
   {
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "date": "2026-12-22T02:48:32.000Z",
+   "source": "CNBC"
+  },
+  {
    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
    "date": "2026-12-18T03:58:03.000Z",
@@ -460,12 +466,6 @@
    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
    "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
    "date": "2026-12-14T13:08:20.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "date": "2026-12-14T11:07:32.000Z",
    "source": "CNBC"
   }
  ]
