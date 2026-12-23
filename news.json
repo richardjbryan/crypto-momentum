@@ -1,9 +1,57 @@
 {
- "updated": "2026-12-23T09:57:23.860Z",
+ "updated": "2026-12-23T13:07:58.668Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T12:54:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+   "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+   "date": "2026-12-23T12:40:51.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T12:30:44.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+   "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T11:46:08.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+   "date": "2026-12-23T11:38:12.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "How to survive a merry little crypto interrogation this Christmas",
+   "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T11:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+   "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T10:44:56.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+   "date": "2026-12-23T10:43:50.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
    "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -197,40 +245,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "US Congress passes bill to ban prediction market bets on war, death",
-   "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T21:40:33.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "AI models cast doubt on agentic payments gaining traction in 2027",
-   "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T21:00:29.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-   "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T20:38:35.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T19:25:26.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Top 10 Best-Performing Crypto Assets of 2026",
    "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
    "date": "2026-12-21T19:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-   "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T18:26:41.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
@@ -380,18 +398,6 @@
    "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
    "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
    "date": "2026-12-17T17:06:05.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-   "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-   "date": "2026-12-17T16:26:58.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-   "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-   "date": "2026-12-17T15:27:34.000Z",
    "source": "Decrypt"
   }
  ],
