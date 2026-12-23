@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-23T13:07:58.668Z",
+ "updated": "2026-12-23T15:56:09.329Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+   "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+   "date": "2026-12-23T14:34:13.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+   "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+   "date": "2026-12-23T13:16:26.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
    "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -387,21 +399,15 @@
    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
    "date": "2026-12-17T18:46:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-   "date": "2026-12-17T18:01:58.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-   "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-   "date": "2026-12-17T17:06:05.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "date": "2026-12-23T15:16:06.000Z",
+   "source": "CNBC"
+  },
   {
    "title": "Japan’s megabanks are betting billions on India’s credit boom",
    "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
@@ -466,12 +472,6 @@
    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "date": "2026-12-15T03:30:00.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "date": "2026-12-14T14:21:00.000Z",
    "source": "CNBC"
   }
  ]
