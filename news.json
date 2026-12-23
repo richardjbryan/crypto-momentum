@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-23T15:56:09.329Z",
+ "updated": "2026-12-23T18:59:46.892Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T18:08:28.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T17:40:18.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T17:14:51.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
    "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -74,12 +92,6 @@
    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
    "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-23T09:00:17.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T05:57:22.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -242,18 +254,6 @@
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-22T00:25:54.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-   "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T23:56:36.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T23:08:15.000Z",
    "source": "Cointelegraph"
   },
   {
