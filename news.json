@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-22T21:47:19.278Z",
+ "updated": "2026-12-23T01:14:43.666Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T00:55:18.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-22T23:02:28.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-22T22:41:22.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Gemini expands prediction market business as crypto trading slows",
    "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -62,12 +80,6 @@
    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
    "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-22T14:04:58.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T13:37:09.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -239,22 +251,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T13:28:07.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
    "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
    "date": "2026-12-21T13:27:48.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T12:53:55.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
