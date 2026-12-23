@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-23T07:16:48.638Z",
+ "updated": "2026-12-23T09:57:23.860Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+   "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T09:38:14.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-23T09:00:17.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -221,22 +233,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T17:42:56.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
    "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
    "date": "2026-12-21T17:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-   "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-21T16:48:15.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
