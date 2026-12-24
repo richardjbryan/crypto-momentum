@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-24T13:07:08.541Z",
+ "updated": "2026-12-24T15:55:59.465Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+   "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+   "date": "2026-12-24T14:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-24T13:25:01.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -20,12 +32,6 @@
    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-24T09:08:08.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T06:00:00.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -398,12 +404,6 @@
    "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
    "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
    "date": "2026-12-17T21:35:52.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-   "date": "2026-12-17T20:05:41.000Z",
    "source": "Decrypt"
   }
  ],
