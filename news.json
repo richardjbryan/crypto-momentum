@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-24T15:55:59.465Z",
+ "updated": "2026-12-24T18:56:39.278Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "The Best AI Large Language Models of 2026",
+   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+   "date": "2026-12-24T18:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-24T18:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-24T17:31:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-24T16:26:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+   "date": "2026-12-24T16:01:02.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
    "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
@@ -239,28 +269,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
-   "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T14:04:58.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T13:32:19.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
    "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
    "date": "2026-12-22T13:06:49.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-   "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T13:00:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
@@ -392,18 +404,6 @@
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
    "date": "2026-12-17T22:59:41.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-   "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-   "date": "2026-12-17T22:41:13.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
-   "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
-   "date": "2026-12-17T21:35:52.000Z",
    "source": "Decrypt"
   }
  ],
