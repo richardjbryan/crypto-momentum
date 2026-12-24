@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-24T07:15:42.174Z",
+ "updated": "2026-12-24T09:57:33.624Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-24T09:08:08.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -254,12 +260,6 @@
    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
    "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-22T12:01:57.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-   "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T11:40:44.000Z",
    "source": "Cointelegraph"
   },
   {
