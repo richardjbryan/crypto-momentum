@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-24T09:57:33.624Z",
+ "updated": "2026-12-24T13:07:08.541Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-24T12:24:16.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "US Treasury finalizes rules for state oversight of stablecoins",
+   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-24T10:56:22.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
    "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -249,18 +261,6 @@
    "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
    "date": "2026-12-22T12:56:57.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-   "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T12:21:50.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T12:01:57.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
