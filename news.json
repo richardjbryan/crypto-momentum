@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-25T07:17:12.169Z",
+ "updated": "2026-12-25T09:54:52.986Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-25T09:42:25.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-25T08:44:07.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -233,18 +245,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-   "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T19:22:24.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-   "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T19:09:44.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Five of the Best-Performing Crypto Stocks of 2026",
    "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
    "date": "2026-12-22T19:01:02.000Z",
@@ -398,12 +398,6 @@
    "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
    "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
    "date": "2026-12-18T10:31:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-   "date": "2026-12-17T22:59:41.000Z",
    "source": "Decrypt"
   }
  ],
