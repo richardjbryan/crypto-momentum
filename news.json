@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-24T18:56:39.278Z",
+ "updated": "2026-12-25T03:59:20.674Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "6 of the biggest crypto security questions this year",
+   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-25T01:49:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "The Best AI Large Language Models of 2026",
    "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
@@ -243,12 +249,6 @@
    "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
    "date": "2026-12-22T19:01:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-22T17:15:35.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
