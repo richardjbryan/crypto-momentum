@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-26T01:09:58.091Z",
+ "updated": "2026-12-26T12:56:19.190Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-26T12:00:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -254,12 +260,6 @@
    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
    "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-23T09:00:17.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Governments take services offline as AI hackers threaten Christmas",
-   "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T04:07:23.000Z",
    "source": "Cointelegraph"
   },
   {
