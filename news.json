@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-26T12:56:19.190Z",
+ "updated": "2026-12-26T15:41:54.877Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Every AI Tool You Need in 2027",
+   "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "date": "2026-12-26T15:01:03.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -392,12 +398,6 @@
    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
    "date": "2026-12-18T13:18:36.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-   "date": "2026-12-18T13:07:43.000Z",
    "source": "Decrypt"
   }
  ],
