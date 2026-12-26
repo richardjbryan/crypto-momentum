@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-25T18:54:40.853Z",
+ "updated": "2026-12-26T01:09:58.091Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-25T21:50:46.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "The 10 Most-Hyped Crypto Projects of 2026",
    "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
@@ -254,12 +260,6 @@
    "title": "Governments take services offline as AI hackers threaten Christmas",
    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-23T04:07:23.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-   "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T00:55:18.000Z",
    "source": "Cointelegraph"
   },
   {
