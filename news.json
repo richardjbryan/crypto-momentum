@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-27T12:58:09.594Z",
+ "updated": "2026-12-27T15:42:22.252Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+   "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+   "date": "2026-12-27T15:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "The West is building walls. Build your plan B first",
+   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-27T14:00:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -263,12 +275,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-   "link": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T10:44:56.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
    "date": "2026-12-23T10:43:50.000Z",
@@ -392,12 +398,6 @@
    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
    "date": "2026-12-18T17:52:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "date": "2026-12-18T17:08:44.000Z",
    "source": "Decrypt"
   }
  ],
