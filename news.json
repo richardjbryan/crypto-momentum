@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-28T13:11:25.256Z",
+ "updated": "2026-12-28T15:56:54.368Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+   "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+   "date": "2026-12-28T15:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T14:17:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Vietnam grants first crypto exchange license to SCEX",
+   "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T13:48:41.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T13:30:05.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
    "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -56,12 +80,6 @@
    "title": "China warns of crypto mining malware targeting AI developers",
    "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-28T08:33:45.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T06:00:00.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -239,18 +257,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "US Treasury finalizes rules for state oversight of stablecoins",
-   "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T10:56:22.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-   "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T09:08:08.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
    "date": "2026-12-23T21:01:03.000Z",
@@ -392,12 +398,6 @@
    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
    "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
    "date": "2026-12-19T15:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "date": "2026-12-18T21:36:02.000Z",
    "source": "Decrypt"
   }
  ],
