@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-28T10:11:40.438Z",
+ "updated": "2026-12-28T13:11:25.256Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+   "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T13:02:24.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T12:16:09.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+   "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+   "date": "2026-12-28T12:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Can crypto self-custody survive the next decade?",
+   "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T12:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+   "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T11:56:31.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+   "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T11:39:47.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+   "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T10:36:35.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
    "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -209,30 +251,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-   "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T04:27:05.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-   "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T02:53:07.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T01:28:26.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "5 unsettling ways AI could change privacy forever",
-   "link": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T00:20:48.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
    "date": "2026-12-23T21:01:03.000Z",
@@ -243,18 +261,6 @@
    "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
    "date": "2026-12-23T20:01:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-   "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T19:00:13.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-   "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T18:08:28.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
@@ -392,12 +398,6 @@
    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
    "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
    "date": "2026-12-18T21:36:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "date": "2026-12-18T19:36:02.000Z",
    "source": "Decrypt"
   }
  ],
