@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-28T04:05:35.825Z",
+ "updated": "2026-12-28T07:37:59.715Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T06:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T04:50:19.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
    "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -105,12 +117,6 @@
    "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
    "date": "2026-12-25T14:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-25T13:33:38.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
@@ -261,12 +267,6 @@
    "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
    "date": "2026-12-23T13:16:26.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-   "link": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T12:54:54.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
