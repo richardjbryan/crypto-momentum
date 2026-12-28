@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-28T15:56:54.368Z",
+ "updated": "2026-12-28T18:58:52.056Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+   "date": "2026-12-28T17:50:47.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+   "date": "2026-12-28T16:58:01.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T16:43:29.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+   "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+   "date": "2026-12-28T16:22:15.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
    "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
@@ -251,12 +275,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T12:24:16.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
    "date": "2026-12-23T21:01:03.000Z",
@@ -380,24 +398,6 @@
    "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
    "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
    "date": "2026-12-21T10:37:09.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
-   "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
-   "date": "2026-12-21T09:50:01.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-   "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-   "date": "2026-12-20T15:01:04.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-   "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-   "date": "2026-12-19T15:01:03.000Z",
    "source": "Decrypt"
   }
  ],
