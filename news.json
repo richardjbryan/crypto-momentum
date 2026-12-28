@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-27T18:52:32.243Z",
+ "updated": "2026-12-28T04:05:35.825Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T03:28:24.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T01:41:23.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "The Year in Gaming 2026: AI Changes the Game",
    "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
@@ -263,18 +275,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T12:30:44.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-   "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-23T11:46:08.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
    "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
    "date": "2026-12-23T11:38:12.000Z",
@@ -403,21 +403,21 @@
  ],
  "economy": [
   {
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "date": "2026-12-24T06:41:17.000Z",
+   "date": "2026-12-28T03:51:54.000Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Japan’s megabanks are betting billions on India’s credit boom",
+   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "date": "2026-12-28T02:01:54.000Z",
    "source": "CNBC"
   },
   {
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
    "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
    "date": "2026-12-23T15:16:06.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "date": "2026-12-23T05:07:39.000Z",
    "source": "CNBC"
   },
   {
