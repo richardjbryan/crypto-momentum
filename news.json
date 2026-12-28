@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-28T18:58:52.056Z",
+ "updated": "2026-12-28T21:48:44.094Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T21:14:45.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T20:56:12.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+   "date": "2026-12-28T20:29:52.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T19:40:06.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-28T19:17:10.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "date": "2026-12-28T18:56:30.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
    "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
@@ -233,34 +269,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "6 of the biggest crypto security questions this year",
-   "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-25T01:49:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Best AI Large Language Models of 2026",
    "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
    "date": "2026-12-24T18:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T18:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T17:31:54.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-24T16:26:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
@@ -386,18 +398,6 @@
    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
    "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
    "date": "2026-12-21T13:27:48.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-   "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-   "date": "2026-12-21T12:48:18.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-   "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-   "date": "2026-12-21T10:37:09.000Z",
    "source": "Decrypt"
   }
  ],
