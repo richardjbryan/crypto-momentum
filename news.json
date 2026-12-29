@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-29T13:06:25.171Z",
+ "updated": "2026-12-29T15:56:52.120Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T15:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T13:46:45.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T13:28:28.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
    "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,12 +93,6 @@
    "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
    "date": "2026-12-28T22:12:01.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T21:59:07.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -239,22 +251,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-27T18:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
    "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
    "date": "2026-12-27T15:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "The West is building walls. Build your plan B first",
-   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-27T14:00:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
