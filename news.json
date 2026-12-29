@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-29T15:56:52.120Z",
+ "updated": "2026-12-29T19:01:21.340Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+   "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+   "date": "2026-12-29T18:31:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T17:41:49.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+   "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+   "date": "2026-12-29T17:30:20.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T16:52:31.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "date": "2026-12-29T16:34:37.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
    "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -233,18 +263,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-   "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T03:28:24.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T01:41:23.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Gaming 2026: AI Changes the Game",
    "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
    "date": "2026-12-27T18:01:03.000Z",
@@ -386,18 +404,6 @@
    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
    "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
    "date": "2026-12-22T10:05:07.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Top 10 Best-Performing Crypto Assets of 2026",
-   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-   "date": "2026-12-21T19:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-   "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-   "date": "2026-12-21T17:01:03.000Z",
    "source": "Decrypt"
   }
  ],
