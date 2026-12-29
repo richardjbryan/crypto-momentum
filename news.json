@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-29T01:58:07.149Z",
+ "updated": "2026-12-29T05:06:14.308Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T04:57:30.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
    "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -266,12 +272,6 @@
    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
    "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-25T13:31:41.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-25T09:42:25.000Z",
    "source": "Cointelegraph"
   },
   {
