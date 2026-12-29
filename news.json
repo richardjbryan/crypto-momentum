@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-29T07:29:51.289Z",
+ "updated": "2026-12-29T09:59:13.110Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Lido plans January governance vote for post-quantum staking transition",
+   "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T09:42:18.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T08:29:09.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -251,12 +263,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-25T16:04:58.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
    "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
    "date": "2026-12-25T16:01:04.000Z",
@@ -267,12 +273,6 @@
    "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
    "date": "2026-12-25T14:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-25T13:31:41.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "The Best AI Large Language Models of 2026",
