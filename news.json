@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T05:06:14.308Z",
+ "updated": "2026-12-29T07:29:51.289Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
   {
-   "title": "Coinbase hacker probed crypto exchanges for 19 months before attack",
+   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-29T04:57:30.000Z",
    "source": "Cointelegraph"
@@ -398,12 +398,6 @@
    "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
    "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
    "date": "2026-12-21T13:35:36.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-   "date": "2026-12-21T13:27:48.000Z",
    "source": "Decrypt"
   }
  ],
