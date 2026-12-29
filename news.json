@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-29T09:59:13.110Z",
+ "updated": "2026-12-29T13:06:25.171Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T12:51:46.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T12:11:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+   "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+   "date": "2026-12-29T12:01:46.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+   "date": "2026-12-29T12:01:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T11:00:20.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Crypto’s biggest market winners and losers of 2026",
+   "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T11:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T10:35:56.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Lido plans January governance vote for post-quantum staking transition",
    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -215,18 +257,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-27T12:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-26T18:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
    "date": "2026-12-26T17:01:03.000Z",
@@ -239,28 +269,10 @@
    "source": "Decrypt"
   },
   {
-   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-26T12:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-25T21:50:46.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The 10 Most-Hyped Crypto Projects of 2026",
    "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
    "date": "2026-12-25T18:01:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-25T18:00:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
@@ -386,18 +398,6 @@
    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
    "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
    "date": "2026-12-21T17:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-   "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-   "date": "2026-12-21T14:28:41.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-   "date": "2026-12-21T13:35:36.000Z",
    "source": "Decrypt"
   }
  ],
