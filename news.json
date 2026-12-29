@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-29T19:01:21.340Z",
+ "updated": "2026-12-29T21:50:24.280Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "date": "2026-12-29T21:36:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T21:25:13.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T20:35:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "date": "2026-12-29T20:34:57.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "date": "2026-12-29T20:08:10.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "date": "2026-12-29T19:16:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-29T19:07:10.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
    "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
@@ -245,24 +287,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-   "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T10:02:14.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "China warns of crypto mining malware targeting AI developers",
-   "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T08:33:45.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T04:50:19.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Gaming 2026: AI Changes the Game",
    "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
    "date": "2026-12-27T18:01:03.000Z",
@@ -380,30 +404,6 @@
    "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
    "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
    "date": "2026-12-22T16:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-   "date": "2026-12-22T15:18:13.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-   "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-   "date": "2026-12-22T13:06:49.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-   "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-   "date": "2026-12-22T12:56:57.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-   "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-   "date": "2026-12-22T10:05:07.000Z",
    "source": "Decrypt"
   }
  ],
