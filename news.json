@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-30T01:09:54.329Z",
+ "updated": "2026-12-30T04:00:05.985Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T01:54:18.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "21Shares to shutter 9 US crypto ETFs in January",
    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -275,12 +281,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T12:16:09.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
    "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
    "date": "2026-12-28T12:01:03.000Z",
@@ -398,12 +398,6 @@
    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
    "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
    "date": "2026-12-22T17:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-   "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-   "date": "2026-12-22T16:01:02.000Z",
    "source": "Decrypt"
   }
  ],
