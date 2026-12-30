@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-30T07:17:11.922Z",
+ "updated": "2026-12-30T09:56:04.929Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T08:09:35.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T07:44:17.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -267,18 +279,6 @@
    "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
    "date": "2026-12-28T15:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T14:17:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Vietnam grants first crypto exchange license to SCEX",
-   "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T13:48:41.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
