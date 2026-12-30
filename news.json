@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-30T18:58:57.815Z",
+ "updated": "2026-12-30T21:49:42.647Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "date": "2026-12-30T20:56:52.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T20:04:25.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T19:38:27.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T19:09:45.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
    "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
@@ -29,7 +53,7 @@
    "source": "Decrypt"
   },
   {
-   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
    "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
    "date": "2026-12-30T16:36:58.000Z",
    "source": "Decrypt"
@@ -239,12 +263,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T12:11:54.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
    "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
    "date": "2026-12-29T12:01:46.000Z",
@@ -255,18 +273,6 @@
    "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
    "date": "2026-12-29T12:01:04.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-   "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T11:00:20.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Crypto’s biggest market winners and losers of 2026",
-   "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T11:00:00.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -375,27 +381,15 @@
    "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
    "date": "2026-12-24T14:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-   "date": "2026-12-23T21:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-   "date": "2026-12-23T20:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-   "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-   "date": "2026-12-23T14:34:13.000Z",
-   "source": "Decrypt"
   }
  ],
  "economy": [
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "date": "2026-12-30T19:00:00.000Z",
+   "source": "Federal Reserve"
+  },
   {
    "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
@@ -460,12 +454,6 @@
    "title": "The economy isn't doing Main Street many favors",
    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
    "date": "2026-12-15T17:00:32.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "date": "2026-12-15T15:45:12.000Z",
    "source": "CNBC"
   }
  ]
