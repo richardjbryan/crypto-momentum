@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-30T09:56:04.929Z",
+ "updated": "2026-12-30T13:04:17.536Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T11:44:23.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "date": "2026-12-30T11:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T11:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T10:25:56.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T10:01:06.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
    "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -221,28 +251,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T20:56:12.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
    "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
    "date": "2026-12-28T20:29:52.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-   "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T19:40:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T19:17:10.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
@@ -261,12 +273,6 @@
    "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
    "date": "2026-12-28T16:58:01.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T16:43:29.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
@@ -386,18 +392,6 @@
    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
    "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
    "date": "2026-12-23T10:43:50.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Five of the Best-Performing Crypto Stocks of 2026",
-   "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-   "date": "2026-12-22T19:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-   "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-   "date": "2026-12-22T17:01:03.000Z",
    "source": "Decrypt"
   }
  ],
