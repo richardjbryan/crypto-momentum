@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-30T13:04:17.536Z",
+ "updated": "2026-12-30T15:56:51.629Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+   "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T13:48:57.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T13:20:30.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+   "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T13:07:52.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T13:03:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
    "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -44,12 +68,6 @@
    "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
    "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-30T07:44:17.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T06:00:00.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -227,28 +245,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-   "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T04:57:30.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T00:20:45.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
    "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
    "date": "2026-12-28T22:12:01.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-   "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-28T21:14:45.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
