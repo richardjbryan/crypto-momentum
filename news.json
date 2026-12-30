@@ -1,9 +1,51 @@
 {
- "updated": "2026-12-30T15:56:51.629Z",
+ "updated": "2026-12-30T18:58:57.815Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+   "date": "2026-12-30T18:46:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T18:25:50.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "date": "2026-12-30T17:46:32.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "date": "2026-12-30T17:01:02.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "date": "2026-12-30T16:36:58.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T16:21:32.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T15:59:01.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
    "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -227,24 +269,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T10:35:56.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Lido plans January governance vote for post-quantum staking transition",
-   "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T09:42:18.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-   "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T08:29:09.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
    "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
    "date": "2026-12-28T22:12:01.000Z",
@@ -368,30 +392,6 @@
    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
    "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
    "date": "2026-12-23T14:34:13.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-   "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-   "date": "2026-12-23T13:16:26.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-   "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-   "date": "2026-12-23T12:40:51.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-   "date": "2026-12-23T11:38:12.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-   "date": "2026-12-23T10:43:50.000Z",
    "source": "Decrypt"
   }
  ],
