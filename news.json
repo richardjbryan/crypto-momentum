@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-31T01:06:18.183Z",
+ "updated": "2026-12-31T03:59:28.782Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T02:14:05.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -251,12 +257,6 @@
    "source": "Decrypt"
   },
   {
-   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T16:52:31.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
    "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
    "date": "2026-12-29T16:34:37.000Z",
@@ -385,6 +385,12 @@
  ],
  "economy": [
   {
+   "title": "China's factory activity contracts for a third straight month",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "date": "2026-12-31T02:42:53.000Z",
+   "source": "CNBC"
+  },
+  {
    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "date": "2026-12-30T19:00:00.000Z",
@@ -448,12 +454,6 @@
    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
    "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
    "date": "2026-12-16T01:30:39.000Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "The economy isn't doing Main Street many favors",
-   "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "date": "2026-12-15T17:00:32.000Z",
    "source": "CNBC"
   }
  ]
