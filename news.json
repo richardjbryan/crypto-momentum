@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-31T15:55:56.665Z",
+ "updated": "2026-12-31T18:54:58.088Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+   "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+   "date": "2026-12-31T18:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T18:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T17:32:01.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T16:59:29.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+   "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+   "date": "2026-12-31T16:01:03.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -209,24 +239,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "21Shares to shutter 9 US crypto ETFs in January",
-   "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T23:02:40.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T22:12:43.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T22:09:54.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
    "date": "2026-12-29T21:36:03.000Z",
@@ -368,18 +380,6 @@
    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
    "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
    "date": "2026-12-25T14:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The Best AI Large Language Models of 2026",
-   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-   "date": "2026-12-24T18:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-   "date": "2026-12-24T16:01:02.000Z",
    "source": "Decrypt"
   }
  ],
