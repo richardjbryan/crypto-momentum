@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-31T03:59:28.782Z",
+ "updated": "2026-12-31T07:20:18.022Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T06:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T05:09:07.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -11,15 +23,9 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-30T23:26:58.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T22:19:54.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -243,12 +249,6 @@
    "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
    "date": "2026-12-29T18:31:02.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T17:41:49.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
