@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-30T21:49:42.647Z",
+ "updated": "2026-12-31T01:06:18.183Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T23:26:58.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T22:19:54.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T22:11:27.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T21:46:13.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
    "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
@@ -74,12 +98,6 @@
    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
    "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-30T13:48:57.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T13:20:30.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -243,24 +261,6 @@
    "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
    "date": "2026-12-29T16:34:37.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-   "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T15:00:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T13:46:45.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T12:51:46.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
