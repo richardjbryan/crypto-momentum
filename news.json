@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-31T09:56:48.256Z",
+ "updated": "2026-12-31T13:02:49.028Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T12:40:29.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T12:30:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T10:25:50.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -149,7 +167,7 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
    "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-30T10:25:56.000Z",
    "source": "Cointelegraph"
@@ -203,28 +221,10 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T21:59:45.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
    "date": "2026-12-29T21:36:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-   "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T21:25:13.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Ethereum to pause attester slashing amid AI security concerns",
-   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T20:35:54.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
