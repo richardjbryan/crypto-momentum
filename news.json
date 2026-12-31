@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-31T07:20:18.022Z",
+ "updated": "2026-12-31T09:56:48.256Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T08:38:29.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Here’s what happened in crypto today",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -237,12 +243,6 @@
    "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
    "date": "2026-12-29T19:16:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T19:07:10.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
