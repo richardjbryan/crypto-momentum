@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-31T18:54:58.088Z",
+ "updated": "2027-01-01T13:01:33.444Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-01T12:20:41.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-01T11:43:13.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
    "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
@@ -224,18 +236,6 @@
    "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
    "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2026-12-30T07:44:17.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T03:58:16.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T01:54:18.000Z",
    "source": "Cointelegraph"
   },
   {
