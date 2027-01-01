@@ -1,9 +1,33 @@
 {
- "updated": "2027-01-01T15:55:13.589Z",
+ "updated": "2027-01-01T18:56:30.454Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "date": "2027-01-01T18:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Where crypto’s biggest predictions went wrong in 2026",
+   "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-01T17:13:39.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-01T16:14:13.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+   "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+   "date": "2027-01-01T16:01:04.000Z",
+   "source": "Decrypt"
+  },
   {
    "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
    "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
@@ -233,18 +257,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-   "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T10:01:06.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-   "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T08:09:35.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
    "date": "2026-12-29T21:36:03.000Z",
@@ -368,18 +380,6 @@
    "title": "Every AI Tool You Need in 2027",
    "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
    "date": "2026-12-26T15:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The 10 Most-Hyped Crypto Projects of 2026",
-   "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-   "date": "2026-12-25T18:01:02.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-   "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-   "date": "2026-12-25T16:01:04.000Z",
    "source": "Decrypt"
   }
  ],
