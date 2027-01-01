@@ -1,9 +1,27 @@
 {
- "updated": "2027-01-01T13:01:33.444Z",
+ "updated": "2027-01-01T15:55:13.589Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+   "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+   "date": "2027-01-01T14:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-01T13:33:03.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-01T13:31:03.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
    "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -45,12 +63,6 @@
    "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
    "date": "2026-12-31T16:01:03.000Z",
    "source": "Decrypt"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-31T14:10:18.000Z",
-   "source": "Cointelegraph"
   },
   {
    "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
@@ -233,12 +245,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-   "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T07:44:17.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
    "date": "2026-12-29T21:36:03.000Z",
@@ -374,12 +380,6 @@
    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
    "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
    "date": "2026-12-25T16:01:04.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
-   "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-   "date": "2026-12-25T14:01:03.000Z",
    "source": "Decrypt"
   }
  ],
