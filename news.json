@@ -1,9 +1,39 @@
 {
- "updated": "2027-01-02T10:20:14.992Z",
+ "updated": "2027-01-02T18:22:47.668Z",
  "failed": [
   "CoinDesk"
  ],
  "crypto": [
+  {
+   "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
+   "link": "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-02T18:00:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+   "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+   "date": "2027-01-02T16:01:04.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained",
+   "link": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+   "date": "2027-01-02T14:01:03.000Z",
+   "source": "Decrypt"
+  },
+  {
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-02T13:53:00.000Z",
+   "source": "Cointelegraph"
+  },
+  {
+   "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+   "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2027-01-02T13:38:00.000Z",
+   "source": "Cointelegraph"
+  },
   {
    "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
    "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -50,12 +80,6 @@
    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
    "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "date": "2027-01-01T13:33:03.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Here’s what happened in crypto today",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2027-01-01T13:31:03.000Z",
    "source": "Cointelegraph"
   },
   {
@@ -239,18 +263,6 @@
    "source": "Cointelegraph"
   },
   {
-   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T13:03:00.000Z",
-   "source": "Cointelegraph"
-  },
-  {
-   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T11:44:23.000Z",
-   "source": "Cointelegraph"
-  },
-  {
    "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
    "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
    "date": "2026-12-30T11:01:03.000Z",
@@ -368,18 +380,6 @@
    "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
    "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
    "date": "2026-12-27T15:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-   "date": "2026-12-26T17:01:03.000Z",
-   "source": "Decrypt"
-  },
-  {
-   "title": "Every AI Tool You Need in 2027",
-   "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-   "date": "2026-12-26T15:01:03.000Z",
    "source": "Decrypt"
   }
  ],
